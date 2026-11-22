@@ -28,6 +28,12 @@ export default function Page() {
         Standard-WE offen, Penthouse auf Anfrage. Nebenkosten und Stellplatz
         daneben, nicht im Erstgespräch als Überraschung.
       </p>
+      <p>
+        Zum Vergleich mit dem Umfeld: Das Verzeichnis{" "}
+        <a href="https://neubaukarte.de" target="_blank" rel="noopener">neubaukarte.de</a>{" "}
+        (ein Projekt der Immowoo Group) listet Wohnungsneubau-Projekte in
+        Deutschland mit Bauträger, Status und Quelle.
+      </p>
 
       <h2>Treppe</h2>
       <p>

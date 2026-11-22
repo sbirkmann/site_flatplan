@@ -41,6 +41,12 @@ export default function Page() {
         wenn das Budget die Sequenz der Fassade zuerst braucht.
       </p>
       <p>
+        Wann die Sonne an einer Adresse in Wohnung, Fassade und Balkon
+        ankommt, zeigt{" "}
+        <a href="https://lichtlage.de" target="_blank" rel="noopener">lichtlage.de</a>,
+        ein Projekt der Immowoo Group.
+      </p>
+      <p>
         Quelle und Pflege: Modell und Bilder von uns, oder Ihr Material
         aufbereitet. Hotspots bleiben. Neue Sequenz nach Umplanung gesondert.{" "}
         <Link href="/use-cases/virtuelle-besichtigung">360° vor der Fertigstellung</Link>.
