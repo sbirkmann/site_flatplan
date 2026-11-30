@@ -11,8 +11,8 @@ function I({ size = 24, children, ...rest }: IconProps & { children: React.React
       fill="none"
       stroke="currentColor"
       strokeWidth="1.6"
-      strokeLinecap="square"
-      strokeLinejoin="miter"
+      strokeLinecap="round"
+      strokeLinejoin="round"
       aria-hidden
       {...rest}
     >

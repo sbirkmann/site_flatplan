@@ -1,16 +1,23 @@
 import type { Metadata } from "next";
-import LeadForm from "@/components/LeadForm";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import SheetHead from "@/components/plan/SheetHead";
+import LeadForm from "@/components/LeadForm";
+import { StageHero } from "@/components/site/StageHero";
+import { Section, StepRail } from "@/components/site/blocks";
+import { IconCalendar, IconMail, IconPhone, IconPin } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
   title: "Kontakt: Demo des Wohnungsfinders anfragen",
   description:
-    "Demo-Termin in Grünwald oder per Video: Wir zeigen den Wohnungsfinder an einem echten Projekt. Antwort in einem Werktag. info@flatplan.de · +49 931 30194458.",
+    "Demo des Wohnungsfinders anfragen: etwa 30 Minuten per Video oder in Grünwald, an einem laufenden Projekt. Telefon, E-Mail oder Formular, Antwort meist am nächsten Werktag.",
   path: "/kontakt",
 });
+
+const steps = [
+  { title: "Anfrage", text: "Formular, E-Mail oder Anruf. Ein paar Eckdaten zum Projekt genügen." },
+  { title: "Demo", text: "Etwa 30 Minuten per Video oder in Grünwald, am laufenden Finder." },
+  { title: "Angebot", text: "Nach Einheiten und Ansichten, mit klarem Setup- und Lizenzanteil." },
+];
 
 export default function Kontakt() {
   return (
@@ -18,39 +25,100 @@ export default function Kontakt() {
       <JsonLd
         data={[
           { "@context": "https://schema.org", "@type": "ContactPage", name: "Kontakt | flatplan.de", url: `${site.url}/kontakt` },
-          breadcrumbs([{ name: "Start", path: "/" }, { name: "Kontakt", path: "/kontakt" }]),
+          breadcrumbs([
+            { name: "Start", path: "/" },
+            { name: "Kontakt", path: "/kontakt" },
+          ]),
         ]}
       />
-      <PageHero
-        eyebrow="Kontakt"
-        blatt="K-01"
-        title="Wir zeigen den Finder an einem echten Projekt."
-        lead="Etwa dreißig Minuten, in Grünwald oder per Video — am Bildschirm, nicht an Folien. Die Wohnungsliste reicht, wenn Sie Ihr Vorhaben besprechen wollen."
-        measure={`${site.company.city} · ${site.company.email} · Antwort in einem Werktag`}
+      <StageHero
+        id="kontakt-title"
+        crumbs={[{ name: "Start", href: "/" }, { name: "Kontakt" }]}
+        eyebrow="Demo anfragen"
+        title="Sehen Sie den Finder an einem laufenden Projekt."
+        lead={
+          <p>
+            Etwa dreißig Minuten, per Video oder bei uns in Grünwald. Wir zeigen den Wohnungsfinder am Bildschirm, besprechen Ihr Vorhaben und sagen ehrlich, ob er
+            dazu passt.
+          </p>
+        }
+        actions={
+          <>
+            <a href="#formular" className="btn btn-primary">
+              Zum Formular <span aria-hidden="true" className="arrow-nudge">→</span>
+            </a>
+            <a href={site.company.phoneHref} className="btn btn-secondary">
+              <IconPhone size={18} className="text-brand" /> {site.company.phone}
+            </a>
+          </>
+        }
+        scene="/images/verkaufsgespraech-tablet.webp"
+        sceneAlt="Zwei Personen betrachten im Verkaufsbüro die Fassade eines Neubaus auf einem Tablet"
+        scenePosition="60% center"
       />
 
-      <section className="section">
-        <div className="container grid grid-2" style={{ alignItems: "start", gap: "3.5rem" }}>
+      <Section id="formular" labelledBy="kontaktwege-title">
+        <div className="split">
           <div>
-            <SheetHead blatt="K-02" titel="Plankopf" />
-            <h2>Telefon, Mail, Formular.</h2>
-            <ul style={{ listStyle: "none", padding: 0, marginTop: "2rem" }}>
-              {[
-                { k: "Telefon", v: <a href={site.company.phoneHref}>{site.company.phone}</a> },
-                { k: "E-Mail", v: <a href={`mailto:${site.company.email}`}>{site.company.email}</a> },
-                { k: "Adresse", v: <span>{site.company.legalName}, {site.company.street}, {site.company.zip} {site.company.city}</span> },
-                { k: "Ablauf", v: <span>Nachricht · Demo · Angebot nach Zahl der Wohneinheiten</span> },
-              ].map((row) => (
-                <li key={row.k} style={{ marginBottom: "1.35rem", paddingBottom: "1.15rem", borderBottom: "1px solid var(--linie)" }}>
-                  <span className="mono" style={{ display: "block", marginBottom: "0.25rem", color: "var(--rot)" }}>{row.k}</span>
-                  <span style={{ color: "var(--tinte)", fontWeight: 600, fontSize: "1.1rem" }}>{row.v}</span>
-                </li>
-              ))}
+            <p className="eyebrow">Kontaktwege</p>
+            <h2 id="kontaktwege-title" className="type-section">
+              Schreiben Sie uns, wie es Ihnen passt.
+            </h2>
+            <ul className="contact-list" style={{ marginTop: "2rem" }}>
+              <li>
+                <span className="icon-dot" aria-hidden="true">
+                  <IconPhone size={18} />
+                </span>
+                <span>
+                  <strong>Telefon</strong>
+                  <a href={site.company.phoneHref}>{site.company.phone}</a>
+                </span>
+              </li>
+              <li>
+                <span className="icon-dot" aria-hidden="true">
+                  <IconMail size={18} />
+                </span>
+                <span>
+                  <strong>E-Mail</strong>
+                  <a href={`mailto:${site.company.email}`}>{site.company.email}</a>
+                </span>
+              </li>
+              <li>
+                <span className="icon-dot" aria-hidden="true">
+                  <IconPin size={18} />
+                </span>
+                <span>
+                  <strong>Adresse</strong>
+                  <span className="v">
+                    {site.company.legalName}
+                    <br />
+                    {site.company.street}, {site.company.zip} {site.company.city}
+                  </span>
+                </span>
+              </li>
+              <li>
+                <span className="icon-dot" aria-hidden="true">
+                  <IconCalendar size={18} />
+                </span>
+                <span>
+                  <strong>Antwortzeit</strong>
+                  <span className="v">in der Regel innerhalb eines Werktags</span>
+                </span>
+              </li>
             </ul>
           </div>
           <LeadForm />
         </div>
-      </section>
+      </Section>
+
+      <Section tone="page" labelledBy="ablauf-kontakt-title">
+        <h2 id="ablauf-kontakt-title" className="type-section">
+          So geht es nach Ihrer Anfrage weiter.
+        </h2>
+        <div className="panel-body" style={{ marginTop: "3rem" }}>
+          <StepRail steps={steps} />
+        </div>
+      </Section>
     </main>
   );
 }

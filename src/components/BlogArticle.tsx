@@ -1,8 +1,10 @@
-import Link from "next/link";
+import Image from "next/image";
+import { ButtonLink, Crumbs, PanelHead, Section } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
+import { PostCard } from "@/components/BlogIndex";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { blogPosts, formatDate, type BlogPost } from "@/lib/blog";
 import { site } from "@/lib/site";
-import CtaBand from "@/components/ui/CtaBand";
 
 export default function BlogArticle({
   post,
@@ -41,59 +43,49 @@ export default function BlogArticle({
         ]}
       />
 
-      <section className="page-hero border-b" style={{ paddingBottom: 0 }}>
-        <div className="container" style={{ maxWidth: "52rem" }}>
-          <div className="sheet-head" aria-hidden="true">
-            <span>
-              <Link href="/blog" style={{ color: "inherit" }}>← Blog</Link>
-              {" · "}{post.tag} · {formatDate(post.date)} · {post.readingMinutes} Min.
-            </span>
-            <span className="sheet-blatt">Artikel</span>
+      <header className="article-head">
+        <div className="container narrow">
+          <Crumbs items={[{ name: "Start", href: "/" }, { name: "Blog", href: "/blog" }, { name: post.title }]} />
+          <p className="post-meta">
+            {post.tag} · {formatDate(post.date)} · {post.readingMinutes} Min. Lesezeit
+          </p>
+          <h1 className="type-hero-md" style={{ marginTop: "0.75rem" }}>
+            {post.title}
+          </h1>
+          <p className="type-lead">{post.description}</p>
+          <div className="article-hero-img">
+            <Image src={post.image} alt={post.imageAlt} fill priority sizes="(min-width:900px) 52rem, 100vw" />
           </div>
-          <h1 style={{ maxWidth: "18ch" }}>{post.title}</h1>
-          <p className="lead" style={{ maxWidth: "38rem" }}>{post.description}</p>
-          <figure className="photo-frame" style={{ margin: "2rem 0 0" }}>
-            <img src={post.image} alt={post.imageAlt} width={1200} height={750} style={{ width: "100%", aspectRatio: "16/10", objectFit: "cover", display: "block" }} />
-            <figcaption>
-              <span>{post.tag}</span>
-              <span>{formatDate(post.date)}</span>
-            </figcaption>
-          </figure>
         </div>
-      </section>
+      </header>
 
-      <article className="section border-b">
-        <div className="container" style={{ maxWidth: "52rem" }}>
-          <div className="prose" style={{ margin: 0, maxWidth: "66ch" }}>{children}</div>
+      <article className="section" style={{ borderTop: 0, paddingTop: "3rem" }}>
+        <div className="container narrow">
+          <div className="prose">{children}</div>
         </div>
       </article>
 
       {relatedPosts.length > 0 && (
-        <section className="section bg-soft border-b">
-          <div className="container">
-            <div className="sheet-head" aria-hidden="true">
-              <span>flatplan.de — Weiterlesen</span>
-              <span className="sheet-blatt">Anhang</span>
-            </div>
-            <h2 className="mb-8">Weitere Artikel.</h2>
-            <div className="blog-board blog-board--related">
-              {relatedPosts.map((p) => (
-                <Link key={p.slug} href={`/blog/${p.slug}`} className="blog-card">
-                  <div className="blog-card-frame">
-                    <img src={p.image} alt={p.imageAlt} width={1200} height={750} />
-                  </div>
-                  <div className="blog-card-plate">
-                    <span className="mono">{p.tag} · {formatDate(p.date)}</span>
-                    <strong>{p.title}</strong>
-                  </div>
-                </Link>
-              ))}
-            </div>
+        <Section tone="page" labelledBy="related-title">
+          <PanelHead
+            id="related-title"
+            eyebrow="Weiterlesen"
+            title="Passende Artikel"
+            aside={
+              <ButtonLink href="/blog" variant="text">
+                Alle Artikel
+              </ButtonLink>
+            }
+          />
+          <div className="panel-body grid grid-3">
+            {relatedPosts.map((p) => (
+              <PostCard key={p.slug} post={p} />
+            ))}
           </div>
-        </section>
+        </Section>
       )}
 
-      <CtaBand />
+      <CtaSection />
     </main>
   );
 }

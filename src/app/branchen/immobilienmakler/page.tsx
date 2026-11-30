@@ -1,86 +1,104 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import JsonLd, { breadcrumbs } from "@/components/JsonLd";
+import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import CtaBand from "@/components/ui/CtaBand";
-import SheetHead from "@/components/plan/SheetHead";
-import { IconArrow } from "@/components/icons";
+import { trail } from "@/lib/crumbs";
+import { StageHero } from "@/components/site/StageHero";
+import { ButtonLink, CheckList, PointList, Section, SplitImage } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
+import { IconAward, IconFacade, IconGlobe, IconLeads, IconPalette } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
   title: "Wohnungsfinder für Makler im Neubauvertrieb",
   description:
-    "Wohnungsfinder für Immobilienmakler: das Argument für den Alleinauftrag im Neubau. Fassade, Grundriss, Anfrage mit Wohnungsnummer. Dashboard, optional onOffice. Marke des Bauträgers oder Ihres Büros.",
+    "Für Makler im Neubau: Bauträgern im Pitch einen fertigen Wohnungsfinder zeigen, in der Marke des Bauträgers oder des Büros. Anfragen mit Wohnungsnummer, Dashboard, CRM-Anbindung optional.",
   path: "/branchen/immobilienmakler",
 });
 
-export default function ImmobilienmaklerPage() {
+const t = trail([{ name: "Makler", path: "/branchen/immobilienmakler" }]);
+
+const points = [
+  {
+    icon: <IconPalette size={18} />,
+    title: "Ein Projekt, ein Finder",
+    text: "In der Marke des Bauträgers oder Ihres Büros, auf Wunsch mit eigener Domain je Projekt. Der Finder zeigt, dass Sie Neubau können.",
+  },
+  {
+    icon: <IconLeads size={18} />,
+    title: "Die Wohnung in jeder Anfrage",
+    text: "Merkliste, Exposé-Gate und Board im Dashboard. onOffice, Propstack oder Flowfact binden wir an, wenn Ihr Büro eines nutzt.",
+  },
+  {
+    icon: <IconGlobe size={18} />,
+    title: "Dieselbe Ansicht überall",
+    text: "Am Besprechungstisch, am Bauzaun und auf dem Smartphone des Käufers. Kein Medienbruch zwischen Pitch, Vermarktung und Besichtigung.",
+  },
+];
+
+export default function MaklerPage() {
   return (
     <main>
-      <JsonLd
-        data={breadcrumbs([
-          { name: "Start", path: "/" },
-          { name: "Makler", path: "/branchen/immobilienmakler" },
-        ])}
-      />
-      <PageHero
-        eyebrow="Makler"
-        blatt="B-10"
-        title="Was Sie dem Bauträger im Pitch vorlegen."
-        lead="Bauträger vergleichen, wer den Vorverkauf führen kann. Sie bringen den Wohnungsfinder mit — auf der Projektseite oder unter eigener Domain, in der Marke des Bauträgers oder in Ihrer. Damit ist das Mandat kein Versprechen mehr, sondern eine Ansicht."
-        actions={
-          <Link href="/kontakt" className="btn btn-primary btn-lg">Demo anfragen <IconArrow size={16} /></Link>
+      <JsonLd data={t.schema} />
+      <StageHero
+        id="makler-title"
+        crumbs={t.visible}
+        eyebrow="Für Makler"
+        title="Neubaumandate mit einer Ansicht gewinnen, nicht mit einem Versprechen."
+        lead={
+          <p>
+            Bauträger vergleichen, wer den Vorverkauf führen kann. Sie bringen den Wohnungsfinder mit: eine fertige Projektansicht, in der jede Wohnung ihren Status hat.
+          </p>
         }
+        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        scene="/images/verkaufsgespraech-tablet.webp"
+        sceneAlt="Beratungsgespräch am Tablet mit der Fassade eines Neubaus"
+        scenePosition="60% center"
+        cards={[
+          { title: "Im Pitch zeigen", text: "Statt Konzept auf Papier.", icon: <IconAward size={28} /> },
+          { title: "Ihre Marke", text: "Oder die des Bauträgers.", icon: <IconPalette size={28} /> },
+          { title: "Anfragen mit WE", text: "Direkt im Dashboard.", icon: <IconFacade size={28} /> },
+        ]}
       />
 
-      <section className="section border-b">
-        <div className="container">
-          <SheetHead blatt="B-11" titel="Mandat und Betrieb" />
-          <div className="overlap-fassade" style={{ padding: 0 }}>
-            <figure className="photo-frame">
-              <img src="/photos/neubau-wohnen.jpg" alt="Wohnzimmer im Neubau mit Blick auf die Süd-Loggia" width={1536} height={1024} />
-              <figcaption>
-                <span>WE 2.03 · Wohnen</span>
-                <span>Ansicht aus dem Finder</span>
-              </figcaption>
-            </figure>
-            <div className="overlap-plate">
-              <h2>Dieselbe Ansicht am Tisch und am Zaun.</h2>
-              <p className="lead">
-                Jedes Mandat hat seinen eigenen Finder. Im Verkaufsgespräch
-                öffnen Sie die Wohnung auf dem Tablet, der Interessent am
-                Bauzaun scannt denselben Stand auf dem Handy.
-              </p>
-              <p style={{ color: "var(--tinte-70)" }}>
-                Die Anfrage kommt mit Wohnungsnummer ins Dashboard — Sie
-                rufen zurück und wissen, welche Einheit, welche Etage, welcher
-                Preis. Kein „Interesse am Objekt“, kein Rätselraten.
-              </p>
+      <Section labelledBy="vorteil-title">
+        <div className="split">
+          <div>
+            <p className="eyebrow">Im Mandat</p>
+            <h2 id="vorteil-title" className="type-section">
+              Vom Pitch bis zur letzten Wohnung mit demselben Werkzeug.
+            </h2>
+            <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+              Für Büros mit mehreren Neubauprojekten gibt es den Tarif Mandate: ein Finder je Mandat, Rollen über alle Projekte und eine lesende API für Ihre Systeme.
+            </p>
+            <div className="actions">
+              <ButtonLink href="/preise" variant="text">
+                Tarife ansehen
+              </ButtonLink>
             </div>
           </div>
+          <PointList items={points} />
         </div>
-      </section>
+      </Section>
 
-      <section className="section bg-soft border-b">
-        <div className="container">
-          <SheetHead blatt="B-12" titel="Drei Gründe für das Büro" />
-          <div className="walk">
-            {[
-              { room: "Mandat", title: "Ein Projekt, ein Finder", copy: "Marke des Bauträgers oder des Büros, eigene Domain je Projekt, wenn gewünscht. Der Finder ist Ihr Nachweis, dass Sie Neubau können." },
-              { room: "Anfrage", title: "Die Wohnung im Datensatz", copy: "Merkliste, Exposé-Gate, Board im Dashboard. onOffice, Propstack oder Flowfact binden wir an, wenn das Büro eines nutzt — Pflicht ist es nicht." },
-              { room: "Büro", title: "Kein zweites Portal", copy: "Dieselbe Ansicht am Tisch, am Bauzaun und auf dem Handy. Wenige Leute, ein Gerät, kein Medienbruch zwischen Pitch und Besichtigung." },
-            ].map((row) => (
-              <div key={row.room} className="walk-row">
-                <p className="room">{row.room}</p>
-                <h3>{row.title}</h3>
-                <p>{row.copy}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <SplitImage
+        id="praxis-title"
+        tone="page"
+        eyebrow="Aus der Praxis"
+        title="Wie ein Maklerbüro damit Mandate gewinnt."
+        image="/images/neubau-fassade-sued.webp"
+        imageAlt="Fassade eines Neubaus mit Loggien"
+        objectPosition="center 30%"
+        reverse
+      >
+        <p>Auf der Referenzseite beschreiben wir, wie ein Münchner Maklerbüro den Finder Bauträgern vorlegt und welche Rolle er bei neuen Exklusivmandaten spielte.</p>
+        <CheckList items={["Projektansicht als Teil der Präsentation", "Anfragen mit Merkliste im Dashboard"]} />
+        <p>
+          <ButtonLink href="/referenzen#hm" variant="text">
+            Zur Referenz
+          </ButtonLink>
+        </p>
+      </SplitImage>
 
-      <CtaBand />
+      <CtaSection />
     </main>
   );
 }

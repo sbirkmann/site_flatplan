@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import CtaBand from "@/components/ui/CtaBand";
-import SheetHead from "@/components/plan/SheetHead";
+import { PageHead } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
+import { Faq as FaqList } from "@/components/site/Faq";
 
 export const metadata: Metadata = pageMetadata({
   title: "FAQ zum Wohnungsfinder",
@@ -14,12 +14,11 @@ export const metadata: Metadata = pageMetadata({
 });
 
 type Faq = { q: string; a: string };
-type FaqGroup = { blatt: string; title: string; items: Faq[] };
+type FaqGroup = { title: string; items: Faq[] };
 
 const groups: FaqGroup[] = [
   {
-    blatt: "Q-01",
-    title: "Technik.",
+    title: "Technik und Betrieb",
     items: [
       {
         q: "Was ist der Wohnungsfinder?",
@@ -44,8 +43,7 @@ const groups: FaqGroup[] = [
     ],
   },
   {
-    blatt: "Q-02",
-    title: "Einrichtung.",
+    title: "Einrichtung und Material",
     items: [
       {
         q: "Wie schnell ist ein Projekt online?",
@@ -62,8 +60,7 @@ const groups: FaqGroup[] = [
     ],
   },
   {
-    blatt: "Q-03",
-    title: "Anfragen.",
+    title: "Anfragen und Dashboard",
     items: [
       {
         q: "Brauchen wir ein CRM?",
@@ -80,8 +77,7 @@ const groups: FaqGroup[] = [
     ],
   },
   {
-    blatt: "Q-04",
-    title: "Recht und Datenschutz.",
+    title: "Recht und Datenschutz",
     items: [
       {
         q: "Cookie-Banner?",
@@ -124,46 +120,31 @@ export default function FaqPage() {
         ]}
       />
 
-      <PageHero
-        eyebrow="FAQ"
-        blatt="Q-00"
-        title="Was vor dem ersten Projekt geklärt sein will."
-        lead="Technik, Unterlagen, Dashboard und Datenschutz — die Fragen, die im ersten Gespräch kommen, hier beantwortet. Für alles andere: dreißig Minuten Demo an einem echten Projekt."
-        measure="Vier Abschnitte · 15 Antworten"
+      <PageHead
+        crumbs={[{ name: "Start", href: "/" }, { name: "Häufige Fragen" }]}
+        title="Häufige Fragen zum Wohnungsfinder."
+        lead="Technik, Einrichtung, Anfragen und Datenschutz: die Fragen, die vor dem ersten Projekt meist gestellt werden. Was hier fehlt, klären wir gern in der Demo."
       />
 
-      {groups.map((group, i) => (
-        <section
-          key={group.title}
-          className={`section ${i < groups.length - 1 ? "border-b" : ""} ${i % 2 === 1 ? "bg-soft" : ""}`}
-        >
-          <div className="container max-w-3xl">
-            <SheetHead blatt={group.blatt} titel={group.title.replace(".", "")} />
-            <h2 className="mb-8">{group.title}</h2>
-            {group.items.map((f) => (
-              <details key={f.q} className="faq-item">
-                <summary>{f.q}</summary>
-                <p>{f.a}</p>
-              </details>
-            ))}
-          </div>
-        </section>
-      ))}
-
-      <section className="section border-t">
-        <div className="container" style={{ maxWidth: "40rem" }}>
-          <h2>Weiterlesen.</h2>
-          <p className="lead">
-            <Link href="/wissen/glossar" style={{ fontWeight: 700 }}>Glossar</Link>
-            {" · "}
-            <Link href="/features" style={{ fontWeight: 700 }}>Funktionen</Link>
-            {" · "}
-            <Link href="/preise" style={{ fontWeight: 700 }}>Preise</Link>
+      <section className="section" style={{ borderTop: 0, paddingTop: "2.5rem" }}>
+        <div className="container">
+          {groups.map((group, i) => (
+            <div key={group.title} className="split split-4-8" style={{ marginTop: i ? "4rem" : 0 }}>
+              <h2 className="type-section" style={{ fontSize: "clamp(1.4rem, 1.1rem + 1vw, 1.9rem)" }}>
+                {group.title}
+              </h2>
+              <FaqList items={group.items} />
+            </div>
+          ))}
+          <p className="note-box" style={{ marginTop: "4rem" }}>
+            Begriffe wie WE, Exposé-Gate oder OpenImmo erklärt das{" "}
+            <Link href="/wissen/glossar" className="inline-link">Glossar</Link>. Was die Lizenz umfasst, steht unter{" "}
+            <Link href="/preise" className="inline-link">Preise</Link>.
           </p>
         </div>
       </section>
 
-      <CtaBand title="Noch eine Frage?" lead="Wir zeigen den Finder an einem echten Projekt. Bildschirm, keine Folien." />
+      <CtaSection title="Ihre Frage war nicht dabei?" text="Fragen Sie uns direkt oder sehen Sie sich den Wohnungsfinder in einer Demo an einem laufenden Projekt an." />
     </main>
   );
 }

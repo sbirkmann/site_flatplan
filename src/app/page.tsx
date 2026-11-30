@@ -1,24 +1,43 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
 import { blogPosts, formatDate } from "@/lib/blog";
-import { IconArrow } from "@/components/icons";
-import PlanFinder from "@/components/plan/PlanFinder";
-import DemoFrame from "@/components/plan/DemoFrame";
-import SheetHead from "@/components/plan/SheetHead";
-import Masskette from "@/components/plan/Masskette";
-import AblaufPlan from "@/components/plan/AblaufPlan";
-import Datenfluss from "@/components/plan/Datenfluss";
-import StatusKreislauf from "@/components/plan/StatusKreislauf";
-import ShotSlot from "@/components/plan/ShotSlot";
-import CtaBand from "@/components/ui/CtaBand";
+import { StageHero, HeroStrip } from "@/components/site/StageHero";
+import {
+  BrandCard,
+  ButtonLink,
+  CheckList,
+  PanelHead,
+  PointList,
+  Section,
+  ServiceCard,
+  SplitImage,
+  StepRail,
+  ThumbRow,
+  btnClass,
+} from "@/components/site/blocks";
+import { Faq } from "@/components/site/Faq";
+import { faqSchema, type FaqItem } from "@/lib/faq";
+import { CtaSection } from "@/components/site/CtaSection";
+import DemoFrame from "@/components/site/DemoFrame";
+import {
+  IconBuilding,
+  IconChart,
+  IconExpose,
+  IconFacade,
+  IconGlobe,
+  IconLeads,
+  IconLayers,
+  IconShield,
+} from "@/components/icons";
 
 export const metadata: Metadata = {
   ...pageMetadata({
     title: "flatplan.de | Wohnungsfinder für den Neubau-Vorverkauf",
     description:
-      "Interaktiver Wohnungsfinder für Bauträger und Makler: Wohnungen direkt auf der Fassade wählen, Live-Status frei/reserviert/verkauft, 3D-Grundriss und 360°-Rundgang. Anfragen mit Wohnungsnummer, Dashboard, CRM-Anbindung. Made in Germany.",
+      "Käufer wählen die Wohnung direkt auf der Fassade: Grundriss, Preis, Live-Status und 360°-Rundgang. Anfragen kommen mit Wohnungsnummer. Für Bauträger, Projektentwickler und Makler.",
     path: "/",
   }),
   title: { absolute: "flatplan.de | Wohnungsfinder für den Neubau-Vorverkauf" },
@@ -32,44 +51,90 @@ const softwareSchema = {
   operatingSystem: "Web",
   url: site.url,
   description:
-    "Wohnungsfinder für den Vorverkauf: Fassade mit Live-Status, 3D-Grundrisse, 360°-Rundgänge, Anfragen mit Wohnungsnummer. Dashboard für Editor und Auswertung. CRM optional (onOffice, Propstack, Flowfact).",
+    "Wohnungsfinder für den Vorverkauf: Fassade mit Live-Status, 3D-Grundrisse, 360°-Rundgänge, Anfragen mit Wohnungsnummer. Dashboard für Pflege und Auswertung, CRM-Anbindung optional.",
   publisher: { "@id": `${site.url}/#organization` },
-  offers: {
-    "@type": "Offer",
-    availability: "https://schema.org/InStock",
-    price: "0",
-    priceCurrency: "EUR",
-    description: "Kostenlose Demo",
-  },
 };
 
-const deskUnits = [
-  { id: "WE 4.02", rooms: "4", area: "112,8 m²", price: "910.000 €", status: "frei" },
-  { id: "WE 2.03", rooms: "3", area: "84,3 m²", price: "689.000 €", status: "frei" },
-  { id: "WE 3.02", rooms: "2", area: "61,0 m²", price: "498.000 €", status: "reserviert" },
-  { id: "WE 1.04", rooms: "2", area: "54,2 m²", price: "—", status: "verkauft" },
+const problems = [
+  {
+    icon: <IconExpose size={18} />,
+    title: "Die Preisliste ist schon wieder alt.",
+    text: "Sobald eine Wohnung reserviert ist, stimmt das PDF im Postfach der Interessenten nicht mehr. Korrigierte Fassungen gehen hinterher, oft nicht an alle.",
+  },
+  {
+    icon: <IconLeads size={18} />,
+    title: "„Ist die noch frei?“ kostet den Vertrieb Stunden.",
+    text: "Die häufigste Frage im Vorverkauf lässt sich nur per Rückruf beantworten. Und die Anfrage selbst sagt selten, um welche Wohnung es eigentlich geht.",
+  },
+  {
+    icon: <IconBuilding size={18} />,
+    title: "Es gibt noch nichts zu besichtigen.",
+    text: "Käufer sollen sich für eine Wohnung entscheiden, die es nur auf dem Plan gibt. Eine Musterwohnung kommt, wenn überhaupt, erst mit dem Rohbau.",
+  },
 ];
 
-const capabilities = [
+const features = [
   {
-    nr: "F-01",
-    title: "Status ohne Nachfrage",
-    copy: "Frei, reserviert, verkauft — direkt auf der Ansicht, farblich und als Schraffur. Sie pflegen den Stand einmal im Dashboard, Fassade, Preisliste, Exposé und QR-Code zeigen ihn sofort.",
+    title: "Wohnung auf der Fassade",
+    text: "Jede Einheit ist auf dem Rendering anklickbar, mit Grundriss, Fläche, Preis und Status.",
+    image: "/images/neubau-fassade-sued.webp",
+    href: "/funktionen/3d-grundrisse",
   },
   {
-    nr: "F-02",
-    title: "Grundriss und 360° je Einheit",
-    copy: "Zu jeder Wohnung: Fläche, Zimmer, Kaufpreis, Grundriss und ein Rundgang aus dem 3D-Modell — lange bevor eine Musterwohnung steht.",
+    title: "360°-Rundgang",
+    text: "Wohnen, Küche, Loggia: begehbar aus dem 3D-Modell, lange bevor eine Musterwohnung steht.",
+    image: "/images/neubau-wohnen.webp",
+    href: "/use-cases/virtuelle-besichtigung",
   },
   {
-    nr: "F-03",
-    title: "Anfragen mit Wohnungsnummer",
-    copy: "Kein „Interesse am Projekt“ mehr: Jede Anfrage trägt die WE, aus der sie kam. Exposé erst nach Double-Opt-in, Suchagent für Interessenten, deren Wohnung gerade vergeben ist.",
+    title: "Sonnenstand",
+    text: "Uhrzeit und Jahreszeit einstellen, der Schatten liegt auf Fassade und Loggia.",
+    image: "/images/neubau-abendlicht.webp",
+    href: "/funktionen/3d-grundrisse",
   },
   {
-    nr: "F-04",
-    title: "Ein Finder je Bauvorhaben",
-    copy: "Eingebettet in Ihre Website oder unter eigener Projektdomain. Hosting in Deutschland, Messung ohne Cookie-Banner, OpenImmo-Export für die Portale.",
+    title: "QR-Code am Bauzaun",
+    text: "Ein Code je Wohnung. Wer scannt, landet genau dort, und Sie sehen, woher die Anfrage kam.",
+    image: "/images/neubau-bauzaun.webp",
+    href: "/funktionen/pdf-expose",
+  },
+];
+
+const units = [
+  { id: "WE 1.02", rooms: "2", area: "58,4 m²", price: "472.000 €", status: "verkauft" },
+  { id: "WE 2.03", rooms: "3", area: "84,3 m²", price: "689.000 €", status: "frei" },
+  { id: "WE 3.01", rooms: "3", area: "79,6 m²", price: "671.000 €", status: "reserviert" },
+  { id: "WE 4.02", rooms: "4", area: "112,8 m²", price: "910.000 €", status: "frei" },
+];
+
+const steps = [
+  { title: "Unterlagen sichten", text: "Pläne, Wohnungsliste und vorhandene Bilder. Wir sagen, was verwertbar ist." },
+  { title: "Modell und Bilder", text: "3D-Modell, Renderings, bei Bedarf Grundrisse und 360°-Panoramen." },
+  { title: "Finder einrichten", text: "Wohnungen auf der Fassade, Etagen, Texte, Exposé-Gate, Domain." },
+  { title: "Vertriebsstart", text: "Projektseite, Portale, Bauzaun-QR. Anfragen kommen ins Dashboard." },
+  { title: "Laufender Betrieb", text: "Sie pflegen Status und Preise. Hosting und Updates übernehmen wir." },
+];
+
+const faq: FaqItem[] = [
+  {
+    q: "Was brauchen Sie von uns für den Start?",
+    a: "Die Wohnungsliste mit Flächen, Zimmern und Preisen sowie die Pläne. 3D-Modell und Renderings erstellen wir, Grundrisse ebenfalls, wenn sie fehlen. Vorhandenes Material bereiten wir auf.",
+  },
+  {
+    q: "Brauchen wir ein CRM?",
+    a: "Nein. Anfragen, Status und Auswertung liegen im Dashboard. Nutzen Sie onOffice, Propstack oder Flowfact, binden wir es an. Zusätzlich gibt es Webhook, lesende REST-API und OpenImmo-Export.",
+  },
+  {
+    q: "Wo läuft der Wohnungsfinder?",
+    a: "Im Browser, auf Desktop, Tablet und Smartphone, ohne App. Sie binden ihn in Ihre Website ein oder betreiben ihn unter einer eigenen Projektdomain. Gehostet wird in Deutschland.",
+  },
+  {
+    q: "Wer pflegt Status und Preise?",
+    a: "Ihr Team, im Dashboard. Eine Änderung erscheint sofort auf Fassade, Etagenplan, Preisliste, Exposé und QR-Seite. Über Rollen legen Sie fest, wer was ändern darf.",
+  },
+  {
+    q: "Wie wird abgerechnet?",
+    a: "Einmalig für das Setup mit Modell, Renderings und Einrichtung, danach monatlich nach Zahl der Wohneinheiten und Ansichten, nicht nach Klicks oder Anfragen. Ein konkretes Angebot erhalten Sie nach der Demo.",
   },
 ];
 
@@ -78,258 +143,183 @@ export default function Home() {
 
   return (
     <main>
-      <JsonLd data={softwareSchema} />
+      <JsonLd data={[softwareSchema, faqSchema(faq)]} />
 
-      {/* ---------- Blatt 01 · Hero ---------- */}
-      <section className="section" style={{ paddingTop: "clamp(2.5rem, 5vw, 4rem)" }}>
-        <div className="container">
-          <SheetHead blatt="01" titel="Wohnungsfinder Vorverkauf" />
-          <div className="plan-split" style={{ alignItems: "start" }}>
-            <div>
-              <h1>Der Vorverkauf beginnt vor dem ersten Spatenstich.</h1>
-              <p className="lead" style={{ marginTop: "1.5rem" }}>
-                Ihre Käufer wählen die Wohnung direkt auf der Fassade: Grundriss,
-                Fläche, Preis und ob sie noch zu haben ist. Die Anfrage erreicht
-                Sie mit der Wohnungsnummer — nicht als „Interesse am Projekt“.
-              </p>
-              <div className="flex gap-4 flex-wrap items-center" style={{ marginTop: "2rem" }}>
-                <Link href="/kontakt" className="btn btn-primary btn-lg">
-                  Demo anfragen <IconArrow size={16} />
-                </Link>
-                <a
-                  href={site.demoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="link-arrow"
-                >
-                  Live-Projekt öffnen <IconArrow size={14} />
-                </a>
-              </div>
-              <p className="mono" style={{ marginTop: "1.75rem" }}>
-                Im Browser · Server in Deutschland · eigene Domain oder Einbettung
-              </p>
-            </div>
-            <PlanFinder />
-          </div>
-          <Masskette />
-        </div>
-      </section>
-
-      {/* ---------- Blatt 02 · Live-Demo ---------- */}
-      <section className="section bg-soft border-t border-b">
-        <div className="container">
-          <SheetHead blatt="02" titel="Live-Demo" />
-          <h2>Kein Versprechen. Ein laufender Finder.</h2>
-          <p className="lead" style={{ marginBottom: "2rem" }}>
-            Klicken Sie sich durch ein echtes Projekt: Wohnung auf der Fassade
-            wählen, Grundriss öffnen, Status prüfen, anfragen. Genau so sieht es
-            für Ihre Käufer aus.
+      <StageHero
+        id="hero-title"
+        size="lg"
+        eyebrow="Wohnungsfinder für den Neubau-Vorverkauf"
+        title={
+          <>
+            Ihre Käufer wählen die Wohnung <span className="text-brand">direkt auf der <span className="mark-brush">Fassade</span>.</span>
+          </>
+        }
+        lead={
+          <p>
+            Grundriss, Preis, 360°-Rundgang und ob sie noch frei ist: alles mit einem Klick auf das Rendering. Die Anfrage erreicht Sie mit der Wohnungsnummer, nicht als
+            „Interesse am Projekt“.
           </p>
+        }
+        actions={
+          <>
+            <ButtonLink href="/kontakt">Demo anfragen</ButtonLink>
+            <Link href="#live-demo" className={btnClass("secondary")}>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" className="text-brand">
+                <circle cx="12" cy="12" r="9" />
+                <path d="m10 8.5 5 3.5-5 3.5v-7Z" />
+              </svg>
+              Live-Demo ansehen
+            </Link>
+          </>
+        }
+        scene="/images/finder-3d-fassade.webp"
+        sceneAlt="3D-Ansicht eines Wohnprojekts im Wohnungsfinder, aus der Vogelperspektive"
+        cards={[
+          { title: "Wohnung anklicken", text: "Auf der Fassade, im Etagenplan oder über Filter.", icon: <IconFacade size={30} /> },
+          { title: "Status live sehen", text: "Frei, reserviert, verkauft, ohne Rückfrage.", icon: <IconLayers size={30} /> },
+          { title: "Anfrage mit WE-Nummer", text: "Sie wissen sofort, worum es geht.", icon: <IconLeads size={30} /> },
+        ]}
+        badge={
+          <a href={site.demoUrl} target="_blank" rel="noopener noreferrer" className="stage-badge">
+            <span aria-hidden="true" className="dot" />
+            Live-Projekt
+            <span aria-hidden="true" className="sep" />
+            <strong>Demo öffnen</strong>
+            <span aria-hidden="true" className="arrow-up">
+              ↗
+            </span>
+            <span className="sr-only"> (öffnet in neuem Tab)</span>
+          </a>
+        }
+      />
+      <HeroStrip
+        items={[
+          { title: "Im Browser", text: "Ohne App, auf jedem Gerät.", icon: <IconGlobe size={24} /> },
+          { title: "Hosting in Deutschland", text: "Messung ohne Cookie-Banner.", icon: <IconShield size={24} /> },
+          { title: "Bilder inklusive", text: "Modelle und Renderings im Setup.", icon: <IconBuilding size={24} /> },
+          { title: "Ein Datenstand", text: "Fassade, Exposé, Preisliste, QR.", icon: <IconChart size={24} /> },
+        ]}
+      />
+
+      {/* Ausgangslage */}
+      <div className="section tone-page">
+        <div className="container split">
+          <section aria-labelledby="problem-title">
+            <p className="eyebrow">Vorverkauf heute</p>
+            <h2 id="problem-title" className="type-section">
+              Verkauft wird, bevor es etwas zu sehen gibt.
+            </h2>
+            <p className="type-lead mt-s" style={{ marginTop: "1.25rem" }}>
+              Die Bank verlangt eine Vorverkaufsquote, Käufer wollen ihre Wohnung sehen. Beides fällt in eine Phase, in der das Haus nur auf dem Plan existiert.
+            </p>
+            <p className="note-box">
+              Der Wohnungsfinder macht aus Plänen eine Ansicht, in der jede Wohnung ihren Platz, ihren Preis und ihren aktuellen Status hat.
+            </p>
+          </section>
+          <PointList items={problems} />
+        </div>
+      </div>
+
+      {/* Live-Demo */}
+      <Section id="live-demo" labelledBy="demo-title">
+        <PanelHead
+          id="demo-title"
+          eyebrow="Live-Demo"
+          title="Klicken Sie sich durch ein laufendes Projekt."
+          aside={<p>Wohnung auf der Fassade wählen, Etagenansicht öffnen, Filter setzen. So sieht es für Ihre Käufer aus.</p>}
+        />
+        <div className="panel-body">
           <DemoFrame />
         </div>
-      </section>
+      </Section>
 
-      {/* ---------- Blatt 03 · Leistungen ---------- */}
-      <section className="section">
-        <div className="container">
-          <SheetHead blatt="03" titel="Leistungsverzeichnis" />
-          <h2>Alles, was ein Interessent wissen will — auf einer Ansicht.</h2>
-          <p className="lead" style={{ marginBottom: "2.5rem" }}>
-            Der Finder ersetzt die veraltete PDF-Preisliste, die Rückfrage per
-            Telefon und das Exposé aus der Schublade. Vier Bausteine, ein Stand.
-          </p>
-          <div className="stack-grid stack-grid-4">
-            {capabilities.map((c) => (
-              <div key={c.nr} className="stack-item">
-                <span className="cell-nr">{c.nr}</span>
-                <h3>{c.title}</h3>
-                <p>{c.copy}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 04 · Datenfluss ---------- */}
-      <section className="section bg-soft border-t border-b">
-        <div className="container">
-          <SheetHead blatt="04" titel="Datenfluss" />
-          <div className="plan-split">
-            <div>
-              <h2>Ein Stand, den alle Kanäle sehen.</h2>
-              <p className="lead">
-                Preis geändert? Status auf reserviert? Einmal im Dashboard
-                gepflegt, ziehen Fassade, Etagenplan, Preisliste, Exposé,
-                QR-Code und der Export an die Portale nach. Niemand verschickt
-                mehr eine korrigierte PDF.
-              </p>
-              <Link href="/funktionen/integrationen" className="link-arrow" style={{ marginTop: "1rem" }}>
-                Dashboard und Schnittstellen <IconArrow size={14} />
-              </Link>
-            </div>
-            <Datenfluss />
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 05 · Fassade ---------- */}
-      <section className="section">
-        <div className="container">
-          <SheetHead blatt="05" titel="Ansicht Südfassade" />
-          <div className="overlap-fassade" style={{ padding: 0 }}>
-            <figure className="photo-frame">
-              <img
-                src="/photos/neubau-fassade-sued.jpg"
-                alt="Südfassade eines Neubaus — im Finder trägt jede Loggia eine anklickbare Wohnung"
-                width={1024}
-                height={1536}
-              />
-              <figcaption>
-                <span>Ansicht Süd · M 1:100</span>
-                <span>20 WE · 5 Geschosse</span>
-              </figcaption>
-            </figure>
-            <div className="overlap-plate">
-              <h2>Jede Wohnung sichtbar. Der Status stimmt.</h2>
-              <p className="lead">
-                Kein PDF von letzter Woche, keine Rückfrage im Vertrieb. Ein
-                Klick auf die Fassade öffnet Grundriss, Fläche und Preis — und
-                zeigt sofort, ob die Einheit noch frei ist.
-              </p>
-              <p style={{ color: "var(--tinte-70)" }}>
-                Die Ansicht kommt aus Ihrem Projekt: Renderings und Modelle
-                erstellen wir von Immowoo, vorhandenes Material bereiten wir
-                auf. Fassade, Etagenplan und Grundriss sind immer derselbe
-                Datenstand.
-              </p>
-              <Link href="/funktionen/3d-grundrisse" className="link-arrow">
-                Zum Wohnungsfinder <IconArrow size={14} />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 06 · Sonnenstand ---------- */}
-      <section className="bg-soft border-t border-b">
-        <img
-          className="overlap-licht-bleed"
-          src="/photos/neubau-abendlicht.jpg"
-          alt="Südfassade im Abendlicht, lange Schatten auf den Loggien"
-          width={1536}
-          height={1024}
+      {/* Funktionen */}
+      <Section tone="page" labelledBy="funktionen-title">
+        <PanelHead
+          id="funktionen-title"
+          eyebrow="Was Käufer sehen"
+          title="Alles, was Interessenten fragen, auf einer Ansicht."
+          aside={<p>Der Finder ersetzt die PDF-Preisliste, das Exposé aus der Schublade und den Anruf mit der Frage, ob die Wohnung noch zu haben ist.</p>}
         />
-        <div className="container section">
-          <SheetHead blatt="06" titel="Sonnenstands-Simulation" />
-          <div style={{ maxWidth: "40rem" }}>
-            <h2>Die Lagefrage, beantwortet vor dem Aushub.</h2>
-            <p className="lead" style={{ marginBottom: 0 }}>
-              „Wie viel Sonne hat die Loggia im Juni um sechs?“ Uhrzeit und
-              Jahreszeit einstellen, der Schattenwurf steht auf der Fassade.
-              Die schwierigste Frage im Verkaufsgespräch beantwortet das Modell,
-              nicht das Bauchgefühl.
+        <div className="panel-body grid grid-4">
+          {features.map((f) => (
+            <ServiceCard key={f.title} {...f} />
+          ))}
+        </div>
+        <div className="section-foot">
+          <p>
+            <strong>Für jedes Bauvorhaben ein eigener Finder:</strong> eingebettet in Ihre Website oder unter eigener Projektdomain.
+          </p>
+          <ButtonLink href="/features" variant="text">
+            Alle Funktionen
+          </ButtonLink>
+        </div>
+      </Section>
+
+      {/* Anfragen */}
+      <SplitImage
+        id="anfragen-title"
+        eyebrow="Was Ihr Vertrieb bekommt"
+        title="Jede Anfrage weiß, um welche Wohnung es geht."
+        image="/images/neubau-loggien.webp"
+        imageAlt="Loggien eines Neubaus im warmen Abendlicht"
+      >
+        <p>Wer anfragt, hatte eine konkrete Wohnung offen. Genau diese Wohnungsnummer steht in der Anfrage, dazu die Merkliste des Interessenten.</p>
+        <CheckList
+          items={[
+            "Exposé erst nach bestätigter E-Mail-Adresse (Double-Opt-in)",
+            "Suchagent für alle, deren Wunschwohnung gerade vergeben ist",
+            "Anfragen, Termine und Auswertung im Dashboard",
+            "onOffice, Propstack oder Flowfact nur, wenn Sie es nutzen",
+          ]}
+        />
+        <p>
+          <Link href="/funktionen/lead-generierung" className="inline-link">
+            Mehr zu Anfragen und Exposé-Gate
+          </Link>
+        </p>
+      </SplitImage>
+
+      {/* Ein Datenstand */}
+      <Section labelledBy="stand-title">
+        <div className="split center">
+          <div>
+            <p className="eyebrow">Ein Datenstand</p>
+            <h2 id="stand-title" className="type-section">
+              Einmal gepflegt, überall aktuell.
+            </h2>
+            <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+              Preis geändert, Wohnung reserviert: Sie setzen den Stand im Dashboard. Fassade, Etagenplan, Preisliste, Exposé, QR-Seite und der Export an die Portale ziehen
+              sofort nach.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 07 · 360° ---------- */}
-      <section className="section">
-        <div className="container">
-          <SheetHead blatt="07" titel="Virtuelle Besichtigung" />
-          <div className="overlap-interior" style={{ padding: 0 }}>
-            <div className="overlap-plate">
-              <h2>Vom Klick auf die Fassade in die Wohnung.</h2>
-              <p className="lead">
-                Dieselbe Einheit, die eben noch eine Fläche auf der Ansicht war:
-                Wohnen, Küche, Loggia als 360°-Rundgang aus dem Modell. Solange
-                es keine Musterwohnung gibt, ist das die Besichtigung.
-              </p>
-              <p style={{ color: "var(--tinte-70)" }}>
-                Termine buchen Interessenten direkt in der Wohnungsansicht —
-                Kapazität, Bestätigung und iCal-Datei inklusive. Weniger
-                Telefonate, weniger No-Shows.
-              </p>
-              <Link href="/use-cases/virtuelle-besichtigung" className="link-arrow">
-                Zum 360°-Rundgang <IconArrow size={14} />
-              </Link>
+            <div className="actions">
+              <ButtonLink href="/funktionen/integrationen" variant="text">
+                Dashboard und Schnittstellen
+              </ButtonLink>
             </div>
-            <figure className="photo-frame overlap-interior-main">
-              <img
-                src="/photos/neubau-wohnen.jpg"
-                alt="Wohnzimmer im Rohbau-Zustand mit Blick auf die Süd-Loggia"
-                width={1536}
-                height={1024}
-              />
-              <figcaption>
-                <span>WE 2.03 · Wohnen</span>
-                <span>360° · Rundblick</span>
-              </figcaption>
-            </figure>
           </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 08 · Anfragen ---------- */}
-      <section className="section bg-soft border-t border-b">
-        <div className="container">
-          <SheetHead blatt="08" titel="Anfragen und Exposé" />
-          <div className="plan-split">
-            <div>
-              <h2>Sie wissen, wonach gefragt wurde.</h2>
-              <p className="lead">
-                Jede Anfrage kommt mit der Wohnungsnummer. Das Exposé geht erst
-                nach Double-Opt-in raus, der Suchagent fängt alle auf, deren
-                Wunschwohnung gerade vergeben ist.
-              </p>
-              <p style={{ color: "var(--tinte-70)" }}>
-                Alles liegt im Dashboard: Wohnungsliste, Preise, Anfragen,
-                Auswertung. Ein CRM — onOffice, Propstack, Flowfact — binden
-                wir an, wenn Sie eines nutzen. Pflicht ist es nicht.
-              </p>
-              <Link href="/funktionen/lead-generierung" className="link-arrow">
-                Anfragen und Exposé <IconArrow size={14} />
-              </Link>
-            </div>
-            <ShotSlot label="Dashboard · Anfragen" note="Screenshot folgt — Platzhalter M 1:2" />
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 09 · Preisliste ---------- */}
-      <section className="section">
-        <div className="container">
-          <SheetHead blatt="09" titel="Preisliste Haus A" />
-          <div className="plan-split" style={{ alignItems: "start" }}>
-            <div>
-              <h2>Ein Stand, den alle sehen.</h2>
-              <p className="lead">
-                Sie pflegen Preis und Status im Dashboard. Fassade, Etagenplan,
-                Exposé und QR-Code ziehen nach — ohne dass jemand eine neue PDF
-                verschickt.
-              </p>
-              <StatusKreislauf />
-            </div>
-            <div className="price-table-wrap">
-              <table className="price-table">
+          <div className="card reveal" style={{ padding: "0.5rem 0.5rem 1rem" }}>
+            <div className="table-wrap">
+              <table className="unit-table">
+                <caption className="sr-only">Beispiel einer Preisliste mit Live-Status</caption>
                 <thead>
                   <tr>
                     <th scope="col">Einheit</th>
-                    <th scope="col">Zi.</th>
+                    <th scope="col">Zimmer</th>
                     <th scope="col">Fläche</th>
                     <th scope="col">Kaufpreis</th>
                     <th scope="col">Status</th>
                   </tr>
                 </thead>
                 <tbody>
-                  {deskUnits.map((u) => (
+                  {units.map((u) => (
                     <tr key={u.id}>
-                      <td className="price-unit">{u.id}</td>
+                      <td>{u.id}</td>
                       <td>{u.rooms}</td>
                       <td>{u.area}</td>
-                      <td>{u.price}</td>
+                      <td>{u.status === "verkauft" ? "–" : u.price}</td>
                       <td>
-                        <span className="unit-chip" data-status={u.status}>
+                        <span className="chip" data-status={u.status}>
                           {u.status}
                         </span>
                       </td>
@@ -337,159 +327,150 @@ export default function Home() {
                   ))}
                 </tbody>
               </table>
-              <p className="mono" style={{ marginTop: "1rem" }}>
-                Haus A · Auszug · Stand live aus dem Dashboard
-              </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 10 · Ablauf ---------- */}
-      <section className="section bg-soft border-t border-b">
-        <div className="container">
-          <SheetHead blatt="10" titel="Ablaufplan" />
-          <h2>Vom Modell bis zur ersten Anfrage.</h2>
-          <p className="lead" style={{ marginBottom: "2.5rem" }}>
-            Drei Stationen, drei Wochen. Sie liefern Pläne und Vorhaben, wir
-            liefern Modell, Finder und Vertriebsstand.
-          </p>
-          <AblaufPlan />
-          <div className="walk" style={{ marginTop: "2rem" }}>
-            {[
-              {
-                room: "Material",
-                title: "Modell, Rendering, Grundriss",
-                copy: "Wir erstellen 3D-Modell und Renderings, fehlende Grundrisse ergänzen wir. Vorhandene Pläne und Bilder übernehmen wir — meist müssen wir sie aufbereiten.",
-              },
-              {
-                room: "Finder",
-                title: "Projektseite oder eigene Domain",
-                copy: "Wohnungen auf der Fassade, Statusfarben, Etagenpläne, 360°. Jedes Bauvorhaben bekommt seinen eigenen Finder — eingebettet in Ihre Seite oder unter eigener Adresse.",
-              },
-              {
-                room: "Vertrieb",
-                title: "Dashboard, Anfragen, Auswertung",
-                copy: "Editor für Wohnungen und Preise, Rollen für Ihr Team, Statistiken über Aufrufe und Anfragen. onOffice, Propstack oder Flowfact binden wir an, wenn Sie es brauchen.",
-              },
-            ].map((step) => (
-              <div key={step.room} className="walk-row">
-                <p className="room">{step.room}</p>
-                <h3>{step.title}</h3>
-                <p>{step.copy}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- Blatt 11 · Bauzaun ---------- */}
-      <section className="border-b">
-        <img
-          className="overlap-fence-bleed"
-          src="/photos/neubau-bauzaun.jpg"
-          alt="Bauzaun vor dem Neubau mit Projekttafel und QR-Code"
-          width={1536}
-          height={1024}
-        />
-        <div className="container section">
-          <SheetHead blatt="11" titel="Digitaler Bauzaun" />
-          <div style={{ maxWidth: "40rem" }}>
-            <h2>Ein QR-Code am Bauzaun, eine Wohnung pro Code.</h2>
-            <p className="lead" style={{ marginBottom: 0 }}>
-              Wer vor dem Zaun steht, scannt und landet in genau dieser Wohnung.
-              Über UTM sehen Sie später, welche Anfragen von der Straße kamen —
-              die Baustelle wird zum Vertriebskanal mit Messwert.
+            <p className="small text-body" style={{ padding: "0.75rem 1rem 0" }}>
+              Beispieldaten. Im Finder kommt dieser Stand live aus dem Dashboard.
             </p>
           </div>
         </div>
-      </section>
+      </Section>
 
-      {/* ---------- Blatt 12 · Zitat ---------- */}
-      <section className="sec-quote">
-        <div className="container">
-          <SheetHead blatt="12" titel="Aus der Praxis" />
-          <blockquote>
-            Die Quote für die Bankfinanzierung stand nach drei Wochen. 48
-            Einheiten in Riem — der Finder in der Ansicht.
-          </blockquote>
-          <p className="mono" style={{ margin: 0 }}>
-            Thomas Z. · Zinn Architektur, München-Riem
-          </p>
+      {/* Zielgruppen */}
+      <Section tone="page" labelledBy="zielgruppen-title">
+        <PanelHead
+          id="zielgruppen-title"
+          eyebrow="Für wen"
+          title="Gebaut für alle, die Neubau vor der Fertigstellung verkaufen."
+          aside={
+            <ButtonLink href="/referenzen" variant="text">
+              Referenzen ansehen
+            </ButtonLink>
+          }
+        />
+        <div className="panel-body stack-rows">
+          <ThumbRow
+            href="/branchen/bautraeger"
+            image="/images/neubau-bauzaun.webp"
+            title="Bauträger"
+            sub="Vorverkaufsquote vor dem Baustart"
+            text="Den Verkauf starten, sobald die Pläne stehen. Mit einer Ansicht, die Käufer und Bank verstehen."
+          />
+          <ThumbRow
+            href="/branchen/projektentwicklung"
+            image="/images/neubau-abendlicht.webp"
+            title="Projektentwicklung"
+            sub="Quartiere, Häuser, Bauabschnitte"
+            text="Mehrere Häuser und Ansichten in einem Finder, Status und Preise an einer Stelle gepflegt."
+          />
+          <ThumbRow
+            href="/branchen/immobilienmakler"
+            image="/images/verkaufsgespraech-tablet.webp"
+            title="Makler"
+            sub="Neubaumandate gewinnen und führen"
+            text="Bauträgern im Pitch eine fertige Projektansicht zeigen statt eines Vertriebskonzepts auf Papier."
+          />
         </div>
-      </section>
+      </Section>
 
-      {/* ---------- Kennzahlen ---------- */}
-      <section className="bg-soft border-t border-b">
-        <div className="container">
-          <div className="stat-line">
-            <div>
-              <strong>Browser</strong>
-              <br />
-              <span>ohne App</span>
-            </div>
-            <div>
-              <strong>Dashboard</strong>
-              <br />
-              <span>Editor · Auswertung</span>
-            </div>
-            <div>
-              <strong>CRM</strong>
-              <br />
-              <span>Anbindung optional</span>
-            </div>
-            <div>
-              <strong>ohne Cookie</strong>
-              <br />
-              <span>Messung ohne Banner</span>
-            </div>
-            <div>
-              <strong>QR je WE</strong>
-              <br />
-              <span>Bauzaun in die Wohnung</span>
-            </div>
-          </div>
+      {/* Ablauf */}
+      <Section labelledBy="ablauf-title">
+        <PanelHead
+          id="ablauf-title"
+          eyebrow="Ablauf"
+          title="Vom Plan zum laufenden Finder."
+          aside={<p>Sie liefern Pläne und Wohnungsliste. Bilder, Modell und Einrichtung übernehmen wir. Die Dauer hängt von der Zahl der Einheiten und Ansichten ab.</p>}
+        />
+        <div className="panel-body" style={{ marginTop: "3rem" }}>
+          <StepRail steps={steps} />
         </div>
-      </section>
+        <div className="actions" style={{ marginTop: "2.5rem" }}>
+          <ButtonLink href="/use-cases/neubauvertrieb" variant="text">
+            Den Ablauf im Detail
+          </ButtonLink>
+        </div>
+      </Section>
 
-      {/* ---------- Blatt 13 · Blog ---------- */}
-      <section className="section">
-        <div className="container">
-          <SheetHead blatt="13" titel="Fachartikel" />
-          <h2>Aus dem Neubauvertrieb.</h2>
-          <div className="blog-board" style={{ marginTop: "2.5rem" }}>
-            <Link href={`/blog/${featured.slug}`} className="blog-card">
-              <div className="blog-card-frame">
-                <img src={featured.image} alt={featured.imageAlt} width={1200} height={750} />
-              </div>
-              <div className="blog-card-plate">
-                <span className="mono">
-                  {featured.tag} · {formatDate(featured.date)}
-                </span>
-                <strong>{featured.title}</strong>
-                <span className="blog-card-desc">{featured.description}</span>
-              </div>
-            </Link>
-          </div>
-          <ul className="blog-list" style={{ marginTop: "3rem" }}>
-            {rest.slice(0, 4).map((post) => (
-              <li key={post.slug}>
-                <Link href={`/blog/${post.slug}`}>
-                  <span className="mono">
-                    {formatDate(post.date)} · {post.tag}
-                  </span>
-                  <strong>{post.title}</strong>
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <Link href="/blog" className="link-arrow" style={{ marginTop: "2rem" }}>
-            Alle Artikel <IconArrow size={14} />
+      <BrandCard
+        id="setup-title"
+        eyebrow="Aus einer Hand"
+        title="Bilder und Software kommen vom selben Team."
+        items={[
+          "3D-Modell und Renderings der Fassade",
+          "Grundrisse, wenn sie fehlen",
+          "360°-Panoramen aus dem Modell",
+          "Einrichtung, Hosting und Updates",
+        ]}
+      >
+        Die Immowoo Group in Grünwald erstellt Modelle und Renderings und entwickelt den Wohnungsfinder selbst. Sie brauchen keine zweite Agentur für die Bilder.
+      </BrandCard>
+
+      {/* Blog */}
+      <Section labelledBy="blog-title">
+        <PanelHead
+          id="blog-title"
+          eyebrow="Aus der Praxis"
+          title="Wissen für den Neubauvertrieb."
+          aside={
+            <ButtonLink href="/blog" variant="text">
+              Alle Artikel
+            </ButtonLink>
+          }
+        />
+        <div className="panel-body">
+          <Link href={`/blog/${featured.slug}`} className="post-featured reveal">
+            <div className="media">
+              <Image src={featured.image} alt={featured.imageAlt} fill sizes="(min-width:1024px) 55vw, 100vw" />
+            </div>
+            <div className="body">
+              <p className="post-meta">
+                {featured.tag} · {formatDate(featured.date)}
+              </p>
+              <h3>{featured.title}</h3>
+              <p>{featured.description}</p>
+              <span className="go">
+                Artikel lesen <span aria-hidden="true" className="arrow-nudge">→</span>
+              </span>
+            </div>
           </Link>
+          <div className="grid grid-3" style={{ marginTop: "1.25rem" }}>
+            {rest.slice(0, 3).map((post) => (
+              <Link key={post.slug} href={`/blog/${post.slug}`} className="card post-card reveal">
+                <div className="media">
+                  <Image src={post.image} alt={post.imageAlt} fill sizes="(min-width:1024px) 24rem, 100vw" />
+                </div>
+                <div className="body">
+                  <p className="post-meta">
+                    {post.tag} · {formatDate(post.date)}
+                  </p>
+                  <h3>{post.title}</h3>
+                </div>
+              </Link>
+            ))}
+          </div>
         </div>
-      </section>
+      </Section>
 
-      <CtaBand />
+      {/* FAQ */}
+      <Section tone="page" labelledBy="faq-title">
+        <div className="split split-4-8">
+          <div>
+            <p className="eyebrow">Häufige Fragen</p>
+            <h2 id="faq-title" className="type-section">
+              Kurz beantwortet.
+            </h2>
+            <p className="text-body" style={{ marginTop: "1rem", lineHeight: 1.7 }}>
+              Mehr zu Technik, Datenschutz und Ablauf finden Sie in den{" "}
+              <Link href="/faq" className="inline-link">
+                ausführlichen FAQ
+              </Link>
+              .
+            </p>
+          </div>
+          <Faq items={faq} />
+        </div>
+      </Section>
+
+      <CtaSection />
     </main>
   );
 }

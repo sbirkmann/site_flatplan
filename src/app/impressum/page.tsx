@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageHead } from "@/components/site/blocks";
 import { pageMetadata, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -13,11 +14,11 @@ export const metadata: Metadata = {
 export default function Impressum() {
   return (
     <main>
-      <section className="page-hero bg-soft" style={{ minHeight: "70vh" }}>
-        <div className="container max-w-3xl mx-auto">
-          <h1 style={{ fontSize: "clamp(2rem, 3.5vw, 2.75rem)" }}>Impressum</h1>
-          <div className="overlap-plate prose" style={{ margin: 0, maxWidth: "none" }}>
-            <h2 style={{ marginTop: 0 }}>Angaben gemäß § 5 TMG</h2>
+      <PageHead title="Impressum" crumbs={[{ name: "Start", href: "/" }, { name: "Impressum" }]} />
+      <section className="section">
+        <div className="container">
+          <div className="prose">
+            <h2>Angaben gemäß § 5 TMG</h2>
             <p>
               <strong>Immowoo Group GmbH</strong>
             </p>

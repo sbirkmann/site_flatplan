@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import JsonLd, { breadcrumbs } from "@/components/JsonLd";
+import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import CtaBand from "@/components/ui/CtaBand";
-import PlanFinder from "@/components/plan/PlanFinder";
-import SheetHead from "@/components/plan/SheetHead";
+import { trail } from "@/lib/crumbs";
+import { ButtonLink, PageHead, Section, SplitImage, FactRow } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
 
 export const metadata: Metadata = pageMetadata({
   title: "Referenzen: Wohnungsfinder im Einsatz",
@@ -14,68 +12,80 @@ export const metadata: Metadata = pageMetadata({
   path: "/referenzen",
 });
 
-export default function Referenzen() {
+const t = trail([{ name: "Referenzen", path: "/referenzen" }]);
+
+export default function ReferenzenPage() {
   return (
     <main>
-      <JsonLd data={breadcrumbs([{ name: "Start", path: "/" }, { name: "Referenzen", path: "/referenzen" }])} />
-      <PageHero
-        eyebrow="Referenzen"
-        blatt="R-01"
+      <JsonLd data={t.schema} />
+      <PageHead
+        crumbs={t.visible}
         title="Drei Projekte, drei Wege in den Vorverkauf."
-        lead="Ein Bauträger in München-Riem, ein Sparkassen-Vertrieb, ein Maklerbüro. Drei Projekte, wie sie im Alltag laufen — ohne Kampagnenbilder."
-        measure="München-Riem · Sparkasse · München"
+        lead="Ein Bauträgerprojekt in München-Riem, ein Sparkassen-Vertrieb und ein Maklerbüro. So setzen sie den Wohnungsfinder ein."
       />
 
-      <section id="zinn" className="section border-b">
-        <div className="container">
-          <SheetHead blatt="R-02" titel="Zinn Architektur" />
-          <div className="overlap-fassade" style={{ padding: 0 }}>
-            <div className="overlap-plate">
-              <h2>48 WE in Riem. Die Quote für die Bank in drei Wochen.</h2>
-              <p className="lead">
-                Das Quartier war Zeichnung. Fassade, Etage, Gate im Finder —
-                der Vertrieb sprach mit Menschen, die ihre Wohnung schon
-                kannten.
-              </p>
-              <div className="stat-line" style={{ marginBottom: 0 }}>
-                <div><strong>48</strong><br /><span>WE</span></div>
-                <div><strong>3 Wochen</strong><br /><span>Quote</span></div>
-                <div><strong>Riem</strong><br /><span>München</span></div>
-              </div>
-            </div>
-            <PlanFinder caption="Projekt in Riem · Beispielansicht" />
-          </div>
-        </div>
-      </section>
+      <SplitImage
+        id="zinn"
+        eyebrow="Zinn Architektur · München-Riem"
+        title="48 Wohnungen, die Quote für die Bank in drei Wochen."
+        image="/images/neubau-abendlicht.webp"
+        imageAlt="Wohnquartier mit Neubauten im Abendlicht"
+      >
+        <p>
+          Das Quartier existierte nur als Zeichnung. Mit Fassade, Etagenplänen und Exposé-Gate im Finder sprach der Vertrieb mit Interessenten, die ihre Wohnung schon
+          kannten.
+        </p>
+        <FactRow
+          items={[
+            { value: "48", text: "Wohneinheiten" },
+            { value: "3 Wochen", text: "bis zur Vorverkaufsquote" },
+            { value: "Riem", text: "München" },
+          ]}
+        />
+      </SplitImage>
 
-      <section id="sparkasse" className="section bg-soft border-b">
-        <div className="container" style={{ maxWidth: "40rem" }}>
-          <SheetHead blatt="R-03" titel="Sparkasse Immobilien" />
-          <h2>Anfrage mit Merkliste, optional nach onOffice.</h2>
-          <p className="lead">
-            Vorher: Portal-Landing, Formular, leere Termine. Seit der Finder in
-            der Seite sitzt, kommt die Wohnung mit. Anfragen liegen im
-            Dashboard; onOffice ist angebunden, weil das Büro es nutzt — nicht,
-            weil es müsste.
-          </p>
-        </div>
-      </section>
+      <SplitImage
+        id="sparkasse"
+        tone="page"
+        reverse
+        eyebrow="Sparkasse Immobilien"
+        title="Anfragen mit Merkliste, angebunden an onOffice."
+        image="/images/verkaufsgespraech-tablet.webp"
+        imageAlt="Beratungsgespräch am Tablet"
+        objectPosition="60% center"
+      >
+        <p>
+          Vorher führten Portal-Landingpages zu einem allgemeinen Formular. Seit der Finder in der Website sitzt, kommt die Wohnung mit der Anfrage. Anfragen liegen im
+          Dashboard, onOffice ist angebunden, weil das Haus es ohnehin nutzt.
+        </p>
+      </SplitImage>
 
-      <section className="section border-b">
-        <div className="container" style={{ maxWidth: "40rem" }}>
-          <SheetHead blatt="R-04" titel="HM Immobilien" />
-          <h2>Vier Exklusivmandate in einem Jahr.</h2>
-          <p className="lead">
-            Markus H. legt Bauträgern den Finder vor. Vorher: ein Mandat in
-            drei Jahren. Der Ablauf steht auf der Seite{" "}
-            <Link href="/branchen/immobilienmakler" style={{ fontWeight: 700 }}>
-              Makler
-            </Link>.
-          </p>
-        </div>
-      </section>
+      <SplitImage
+        id="hm"
+        eyebrow="HM Immobilien · München"
+        title="Vier Exklusivmandate in einem Jahr."
+        image="/images/neubau-fassade-sued.webp"
+        imageAlt="Fassade eines Neubaus mit Loggien"
+        objectPosition="center 30%"
+      >
+        <p>
+          Das Maklerbüro legt Bauträgern den Finder als Teil der Präsentation vor. Zuvor hatte es in drei Jahren ein Neubaumandat gewonnen, mit fertiger Projektansicht im
+          Pitch waren es vier in einem Jahr.
+        </p>
+        <p>
+          <ButtonLink href="/branchen/immobilienmakler" variant="text">
+            Wohnungsfinder für Makler
+          </ButtonLink>
+        </p>
+      </SplitImage>
 
-      <CtaBand />
+      <Section tone="page" tight>
+        <p className="text-body" style={{ maxWidth: "60ch" }}>
+          Sie möchten mit einem der Projekte sprechen oder einen laufenden Finder sehen? In der Demo zeigen wir Ihnen echte Projekte.
+        </p>
+      </Section>
+
+      <CtaSection />
     </main>
   );
 }

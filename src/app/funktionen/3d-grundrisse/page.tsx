@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { IconArrow } from "@/components/icons";
-import JsonLd, { breadcrumbs } from "@/components/JsonLd";
-import { pageMetadata, site } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import CtaBand from "@/components/ui/CtaBand";
-import PlanFinder from "@/components/plan/PlanFinder";
-import SheetHead from "@/components/plan/SheetHead";
-import ShotSlot from "@/components/plan/ShotSlot";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata } from "@/lib/site";
+import { trail } from "@/lib/crumbs";
+import { faqSchema } from "@/lib/faq";
+import { StageHero } from "@/components/site/StageHero";
+import { BrowserShot, ButtonLink, CheckList, PanelHead, PointList, Section, SplitImage } from "@/components/site/blocks";
+import { Faq } from "@/components/site/Faq";
+import { CtaSection } from "@/components/site/CtaSection";
+import { IconFacade, IconLayers, IconOrbit, IconSun } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
   title: "Wohnungsfinder: Fassade, 3D-Grundriss, 360°",
@@ -19,11 +19,11 @@ export const metadata: Metadata = pageMetadata({
 const faqs = [
   {
     q: "Welche Unterlagen braucht die Einrichtung?",
-    a: "Zum Start reicht die Wohnungsliste mit Fläche, Zimmer und Preis. Modelle und Renderings erstellen wir, Grundrisse machen wir bei Bedarf. Haben Sie schon Pläne oder Bilder, schicken Sie sie uns — oft müssen wir sie aufbereiten.",
+    a: "Zum Start reicht die Wohnungsliste mit Fläche, Zimmer und Preis. Modelle und Renderings erstellen wir, Grundrisse machen wir bei Bedarf. Haben Sie schon Pläne oder Bilder, schicken Sie sie uns, oft müssen wir sie aufbereiten.",
   },
   {
     q: "Geht es ohne Rendering?",
-    a: "Für die Fassadenansicht brauchen wir Bilder — die machen wir, oder wir bereiten Ihre auf. Etage, Details, Merkliste und Anfragen laufen auch mit Grundrissen; den Rundgang hängen wir an, sobald die Bilder da sind.",
+    a: "Für die Fassadenansicht brauchen wir Bilder, die machen wir, oder wir bereiten Ihre auf. Etage, Details, Merkliste und Anfragen laufen auch mit Grundrissen; den Rundgang hängen wir an, sobald die Bilder da sind.",
   },
   {
     q: "Wie lange dauert die Einrichtung?",
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "Mehrere Ansichten desselben Hauses?",
-    a: "Ja: Vogelperspektive, Straße, Hof, Bauabschnitte — Wechsel per Klick, die Wohnungen bleiben dieselben. Es bleibt ein Finder für das Bauvorhaben.",
+    a: "Ja: Vogelperspektive, Straße, Hof, Bauabschnitte, Wechsel per Klick, die Wohnungen bleiben dieselben. Es bleibt ein Finder für das Bauvorhaben.",
   },
   {
     q: "Wie aktuell sind Status und Preis?",
@@ -51,94 +51,120 @@ const faqs = [
   },
 ];
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
-    "@type": "Question",
-    name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
-  })),
-};
+const t = trail([
+  { name: "Funktionen", path: "/features" },
+  { name: "Wohnungsfinder", path: "/funktionen/3d-grundrisse" },
+]);
+
+const layers = [
+  {
+    icon: <IconFacade size={18} />,
+    title: "Die Wohnung auf dem Rendering",
+    text: "Jede Einheit ist eine anklickbare Fläche. Farbe und Schraffur zeigen frei, reserviert oder verkauft. Zoom in die Ansicht, Wechsel zwischen Straße, Hof und Vogelperspektive.",
+  },
+  {
+    icon: <IconLayers size={18} />,
+    title: "Grundriss je Geschoss",
+    text: "Für Wohnungen, die man von außen nicht sieht: Etage wählen, Wohnung öffnen. Fläche, Balkonanrechnung, Energieklasse und Fertigstellung auf einen Blick.",
+  },
+  {
+    icon: <IconOrbit size={18} />,
+    title: "Standpunkt in der Wohnung",
+    text: "Verbundene 360°-Panoramen vom Wohnen bis auf die Loggia. Auf Wunsch mit Blickstatistik, damit Sie wissen, was Interessenten ansehen.",
+  },
+  {
+    icon: <IconSun size={18} />,
+    title: "Sonnenstand mit Nordwinkel",
+    text: "Regler über Tag und Jahr. Der Schatten liegt auf Fassade und Loggia, bevor der erste Stein gesetzt ist.",
+  },
+];
 
 export default function WohnungsfinderPage() {
   return (
     <main>
-      <JsonLd
-        data={breadcrumbs([
-          { name: "Start", path: "/" },
-          { name: "Funktionen", path: "/features" },
-          { name: "Wohnungsfinder", path: "/funktionen/3d-grundrisse" },
-        ])}
-      />
-      <JsonLd data={faqSchema} />
-
-      <PageHero
+      <JsonLd data={[t.schema, faqSchema(faqs)]} />
+      <StageHero
+        id="finder-title"
+        crumbs={t.visible}
         eyebrow="Wohnungsfinder"
-        blatt="F-10"
-        title="Von der Fassade in die Wohnung, in zwei Klicks."
-        lead="Der Klick auf die Loggia öffnet die Wohnung: Grundriss, Preis, frei oder verkauft. Modelle und Renderings machen wir; vorhandenes Material bereiten wir auf — Grundrisse auch, wenn sie fehlen."
-        illustration={<PlanFinder />}
+        title="Von der Fassade in die Wohnung, mit zwei Klicks."
+        lead={
+          <p>
+            Ein Klick auf die Loggia öffnet die Wohnung: Grundriss, Fläche, Preis und ob sie noch frei ist. Modelle und Renderings erstellen wir, fehlende Grundrisse
+            ebenfalls.
+          </p>
+        }
         actions={
           <>
-            <Link href="/kontakt" className="btn btn-primary btn-lg">Demo anfragen <IconArrow size={16} /></Link>
-            <a href={site.demoUrl} target="_blank" rel="noopener noreferrer" className="link-arrow">Live-Projekt öffnen</a>
+            <ButtonLink href="/kontakt">Demo anfragen</ButtonLink>
+            <ButtonLink href="/#live-demo" variant="secondary">
+              Live-Demo ansehen
+            </ButtonLink>
           </>
         }
+        scene="/images/finder-3d-fassade.webp"
+        sceneAlt="3D-Ansicht eines Wohnprojekts im Wohnungsfinder"
+        cards={[
+          { title: "Fassade", text: "Wohnung auf dem Rendering wählen.", icon: <IconFacade size={28} /> },
+          { title: "Etage und Grundriss", text: "Auch Einheiten, die man nicht sieht.", icon: <IconLayers size={28} /> },
+          { title: "360° und Sonnenstand", text: "Raum und Licht vor dem Bau erleben.", icon: <IconOrbit size={28} /> },
+        ]}
       />
 
-      <section className="section border-b">
-        <div className="container">
-          <SheetHead blatt="F-11" titel="Vier Ebenen der Ansicht" />
-          <div className="walk">
-            {[
-              { room: "Fassade", title: "Die Wohnung auf dem Rendering", copy: "Eine Fläche je Einheit, Farbe und Schraffur für frei, reserviert, verkauft. Zoom in die Ansicht, Wechsel zwischen Süd, Hof und Vogelperspektive." },
-              { room: "Etage", title: "Grundriss je Geschoss", copy: "Pins je Wohnung: Fläche, Balkon-Anrechnung, Energieklasse, Fertigstellung. Pläne von uns oder aus Ihrem Bestand, aufbereitet in einem Strichbild." },
-              { room: "360°", title: "Standpunkt in der Wohnung", copy: "Panorama mit verbundenen Räumen, vom Wohnen auf die Loggia. Blickstatistik, wenn Sie wissen wollen, was Interessenten anschauen." },
-              { room: "Licht", title: "Sonnenstand mit Nordwinkel", copy: "Regler über Tag und Jahr. Der Schatten liegt auf Fassade und Loggia, bevor der erste Stein steht." },
-            ].map((row) => (
-              <div key={row.room} className="walk-row">
-                <p className="room">{row.room}</p>
-                <h3>{row.title}</h3>
-                <p>{row.copy}</p>
-              </div>
-            ))}
+      <Section labelledBy="ebenen-title">
+        <div className="split">
+          <div>
+            <p className="eyebrow">Vier Ebenen</p>
+            <h2 id="ebenen-title" className="type-section">
+              Vom Haus bis zum Blick aus dem Fenster.
+            </h2>
+            <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+              Alle Ebenen greifen auf dieselben Wohnungsdaten zu. Wer auf der Fassade eine Wohnung öffnet, sieht im Grundriss und im Rundgang dieselbe Einheit.
+            </p>
           </div>
+          <PointList items={layers} />
         </div>
-      </section>
+      </Section>
 
-      <section className="section bg-soft border-b">
-        <div className="container">
-          <SheetHead blatt="F-12" titel="Grundriss-Ansicht" />
-          <div className="plan-split">
-            <ShotSlot label="Wohnungsfinder · Etagenansicht" note="Screenshot folgt — Platzhalter" />
-            <div>
-              <h2>Die Etage für Einheiten, die man nicht sieht.</h2>
-              <p className="lead">
-                Innenliegende Wohnungen, Staffelgeschosse, das Dach: Was auf der
-                Fassade keine Fläche hat, bekommt seinen Pin im Etagengrundriss.
-                Gleiche Daten, gleicher Status, gleiche Anfrage — nur eine
-                zweite Ansicht desselben Plans.
-              </p>
-            </div>
+      <Section tone="page" labelledBy="ui-title">
+        <PanelHead
+          id="ui-title"
+          eyebrow="Oberfläche"
+          title="Filter links, Modell rechts."
+          aside={<p>Interessenten filtern nach Kaufpreis, Fläche und Verfügbarkeit und wechseln zwischen 3D-Finder und Etagenansicht.</p>}
+        />
+        <div className="panel-body">
+          <BrowserShot src="/images/finder-3d-oberflaeche.webp" alt="Wohnungsfinder mit Projektübersicht, Preis- und Flächenfilter sowie 3D-Ansicht zweier Wohnhäuser" />
+        </div>
+      </Section>
+
+      <SplitImage
+        id="ansichten-title"
+        eyebrow="Ansichten"
+        title="Mehrere Blickwinkel, dieselben Wohnungen."
+        image="/images/neubau-loggien.webp"
+        imageAlt="Loggien eines Neubaus im Abendlicht"
+        reverse
+      >
+        <p>Vogelperspektive, Straßenraum, Hofseite oder einzelne Bauabschnitte: Interessenten wechseln per Klick, die Wohnungen bleiben dieselben Datensätze.</p>
+        <CheckList
+          items={["Bilder in Desktop- und Mobilvariante", "Einbettung per iframe, Link oder eigene Domain", "Auf Wunsch nur „x von y frei“, ganz ohne Preise"]}
+        />
+      </SplitImage>
+
+      <Section tone="page" labelledBy="faq-title">
+        <div className="split split-4-8">
+          <div>
+            <p className="eyebrow">Fragen</p>
+            <h2 id="faq-title" className="type-section">
+              Einrichtung und Betrieb.
+            </h2>
           </div>
+          <Faq items={faqs} />
         </div>
-      </section>
+      </Section>
 
-      <section className="section border-b">
-        <div className="container max-w-3xl">
-          <SheetHead blatt="F-13" titel="Einrichtung und Betrieb" />
-          <h2 className="mb-8">Einrichtung und Betrieb.</h2>
-          {faqs.map((f) => (
-            <details key={f.q} className="faq-item">
-              <summary>{f.q}</summary>
-              <p>{f.a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
-
-      <CtaBand />
+      <CtaSection />
     </main>
   );
 }

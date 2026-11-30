@@ -1,6 +1,7 @@
 "use client";
+import Link from "next/link";
 import { useState } from "react";
-import { IconCheck, IconLoader, IconSend } from "@/components/icons";
+import { IconCheck, IconLoader } from "@/components/icons";
 
 export default function LeadForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -12,8 +13,7 @@ export default function LeadForm() {
     setErrorMsg("");
 
     const form = e.currentTarget;
-    const fd = new FormData(form);
-    const payload = Object.fromEntries(fd.entries());
+    const payload = Object.fromEntries(new FormData(form).entries());
 
     try {
       const res = await fetch("/api/kontakt", {
@@ -35,69 +35,93 @@ export default function LeadForm() {
 
   if (status === "sent") {
     return (
-      <div className="overlap-plate" style={{ textAlign: "left", padding: "2.25rem 1.75rem" }}>
-        <IconCheck size={40} style={{ color: "var(--rot)", margin: "0 auto 1.25rem" }} />
-        <h3>Anfrage angekommen.</h3>
-        <p style={{ marginBottom: "1.5rem", fontFamily: "var(--font-sans)" }}>
-          Antwort in der Regel innerhalb eines Werktags, meist mit einem
-          Terminvorschlag für die Demo.
-        </p>
-        <button className="btn btn-outline btn-sm" onClick={() => setStatus("idle")}>
-          Weitere Nachricht
+      <div className="card form-card form-success" role="status">
+        <span className="icon-dot" aria-hidden="true">
+          <IconCheck size={20} />
+        </span>
+        <h3 className="type-card">Danke, Ihre Anfrage ist angekommen.</h3>
+        <p>Wir melden uns in der Regel innerhalb eines Werktags, meist mit einem Terminvorschlag für die Demo.</p>
+        <button className="btn btn-secondary btn-sm" onClick={() => setStatus("idle")}>
+          Weitere Nachricht schreiben
         </button>
       </div>
     );
   }
 
   return (
-    <form onSubmit={handleSubmit} className="overlap-plate" style={{ padding: "2rem 1.6rem 1.75rem", maxWidth: "none" }}>
-      <p className="measure" style={{ marginBottom: "1.25rem" }}>Nachricht an Grünwald</p>
-      <div className="grid grid-2" style={{ gap: "1.15rem", marginBottom: "1.15rem" }}>
-        <div className="form-field">
+    <form onSubmit={handleSubmit} className="card form-card" noValidate={false}>
+      <h2 className="type-card" style={{ fontSize: "1.3rem" }}>
+        Demo anfragen
+      </h2>
+      <p className="small text-body" style={{ marginTop: "0.4rem", marginBottom: "1.5rem" }}>
+        Pflichtfelder sind mit * markiert.
+      </p>
+      <div className="form-grid">
+        <div className="field">
           <label htmlFor="lead-name">Name *</label>
-          <input id="lead-name" name="name" type="text" required autoComplete="name" placeholder="Name" />
+          <input id="lead-name" name="name" type="text" required autoComplete="name" />
         </div>
-        <div className="form-field">
+        <div className="field">
           <label htmlFor="lead-firma">Firma</label>
-          <input id="lead-firma" name="firma" type="text" autoComplete="organization" placeholder="Firma" />
+          <input id="lead-firma" name="firma" type="text" autoComplete="organization" />
         </div>
-        <div className="form-field">
+        <div className="field">
           <label htmlFor="lead-email">E-Mail *</label>
           <input id="lead-email" name="email" type="email" required autoComplete="email" placeholder="name@firma.de" />
         </div>
-        <div className="form-field">
+        <div className="field">
           <label htmlFor="lead-telefon">Telefon</label>
-          <input id="lead-telefon" name="telefon" type="tel" autoComplete="tel" placeholder="+49 …" />
+          <input id="lead-telefon" name="telefon" type="tel" autoComplete="tel" />
         </div>
-        <div className="form-field">
+        <div className="field">
           <label htmlFor="lead-projekt">Projekt</label>
           <input id="lead-projekt" name="projekt" type="text" placeholder="z. B. Wohnquartier, 3 Häuser" />
         </div>
-        <div className="form-field">
-          <label htmlFor="lead-einheiten">Einheiten</label>
+        <div className="field">
+          <label htmlFor="lead-einheiten">Wohneinheiten</label>
           <select id="lead-einheiten" name="einheiten" defaultValue="">
-            <option value="" disabled>Bitte wählen</option>
+            <option value="" disabled>
+              Bitte wählen
+            </option>
             <option value="bis 10">bis 10</option>
             <option value="11–30">11–30</option>
             <option value="31–100">31–100</option>
             <option value="über 100">über 100</option>
           </select>
         </div>
+        <div className="field full">
+          <label htmlFor="lead-nachricht">Nachricht</label>
+          <textarea
+            id="lead-nachricht"
+            name="nachricht"
+            rows={5}
+            placeholder="Lage, Zahl der Wohnungen, geplanter Vertriebsstart. Gibt es schon Renderings und Grundrisse?"
+          />
+        </div>
       </div>
-      <div className="form-field" style={{ marginBottom: "1.5rem" }}>
-        <label htmlFor="lead-nachricht">Nachricht</label>
-          <textarea id="lead-nachricht" name="nachricht" rows={5} placeholder="Projekt, Lage, Zahl der Wohnungen. Material vorhanden — oder sollen wir Modelle, Renderings und Grundrisse machen?" style={{ resize: "vertical" }} />
-      </div>
-      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", height: 0, width: 0, opacity: 0 }} />
-      {status === "error" && (
-        <p role="alert" style={{ color: "var(--rot)", fontWeight: 600, marginBottom: "1rem" }}>{errorMsg}</p>
-      )}
-      <button type="submit" className="btn btn-primary btn-lg" disabled={status === "sending"} style={{ width: "100%" }}>
-        {status === "sending" ? <><IconLoader size={18} /> Wird gesendet</> : <><IconSend size={18} /> Nachricht senden</>}
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hp-field" />
+      {status === "error" ? (
+        <p role="alert" className="form-error">
+          {errorMsg}
+        </p>
+      ) : null}
+      <button type="submit" className="btn btn-primary btn-block" disabled={status === "sending"} style={{ marginTop: "1.5rem" }}>
+        {status === "sending" ? (
+          <>
+            <IconLoader size={18} /> Wird gesendet …
+          </>
+        ) : (
+          <>
+            Anfrage senden <span aria-hidden="true" className="arrow-nudge">→</span>
+          </>
+        )}
       </button>
-      <p className="measure" style={{ marginTop: "1rem", marginBottom: 0 }}>
-        Mit dem Senden willigen Sie in die Verarbeitung ein.{" "}
-        <a href="/datenschutz" style={{ textDecoration: "underline" }}>Datenschutz</a>.
+      <p className="form-note">
+        Mit dem Senden willigen Sie in die Verarbeitung Ihrer Angaben zur Bearbeitung der Anfrage ein. Details in der{" "}
+        <Link href="/datenschutz" className="inline-link">
+          Datenschutzerklärung
+        </Link>
+        .
       </p>
     </form>
   );

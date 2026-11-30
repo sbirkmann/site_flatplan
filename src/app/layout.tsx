@@ -1,29 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow_Condensed, Barlow, JetBrains_Mono } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 
-const display = Barlow_Condensed({
-  variable: "--font-display",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["500", "600", "700", "800"],
   display: "swap",
 });
 
-const sans = Barlow({
-  variable: "--font-sans",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
-const mono = JetBrains_Mono({
-  variable: "--font-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
   display: "swap",
 });
 
@@ -61,7 +54,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#faf9f4",
+  themeColor: "#ffffff",
 };
 
 const organizationSchema = {
@@ -103,13 +96,15 @@ export default function RootLayout({
     <html
       lang="de"
       data-scroll-behavior="smooth"
-      className={`${display.variable} ${sans.variable} ${mono.variable}`}
+      className={`${inter.variable} ${manrope.variable}`}
       suppressHydrationWarning
     >
-      <body className="antialiased" suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <JsonLd data={organizationSchema} />
         <Header />
-        {children}
+        <div id="main" tabIndex={-1}>
+          {children}
+        </div>
         <Footer />
       </body>
     </html>

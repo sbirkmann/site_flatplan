@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { blogPosts } from "@/lib/blog";
 import { pageMetadata, site } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
+import { PageHead } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
 import BlogIndex from "@/components/BlogIndex";
-import { IconArrow } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
   title: "Artikel zum Neubauvertrieb",
@@ -34,33 +33,22 @@ export default function Blog() {
   return (
     <main>
       <JsonLd data={[blogSchema, breadcrumbs([{ name: "Start", path: "/" }, { name: "Blog", path: "/blog" }])]} />
-      <PageHero
-        eyebrow="Artikel"
-        blatt="W-01"
-        title="Artikel zum Vorverkauf."
-        lead="Quote, Anfragen, Bauzaun, Datenschutz. Aus der Arbeit mit Bauträgern und Maklern — ohne Tutorial-Ton."
-        measure={`${blogPosts.length} Artikel`}
+      <PageHead
+        crumbs={[{ name: "Start", href: "/" }, { name: "Blog" }]}
+        title="Praxiswissen für den Neubauvertrieb."
+        lead="Vorverkaufsquote, Anfragen, Bauzaun-Marketing, Datenschutz und Schnittstellen: Artikel aus der Arbeit mit Bauträgern, Projektentwicklern und Maklern."
       />
 
-      <section className="section border-b" style={{ paddingTop: "3rem" }}>
+      <section className="section" style={{ borderTop: 0, paddingTop: "2.5rem" }}>
         <div className="container">
           <BlogIndex />
         </div>
       </section>
 
-      <section className="section bg-soft border-b">
-        <div className="container" style={{ maxWidth: "40rem" }}>
-          <h2>WE, Gate, OpenImmo.</h2>
-          <p className="lead">
-            Das{" "}
-            <Link href="/wissen/glossar" style={{ fontWeight: 700 }}>Glossar</Link>
-            {" "}zum Vorverkauf, wie am Tisch.
-          </p>
-          <Link href="/kontakt" className="btn btn-outline">
-            Demo anfragen <IconArrow size={16} />
-          </Link>
-        </div>
-      </section>
+      <CtaSection
+        title="Lieber direkt am eigenen Projekt sehen?"
+        text="In der Demo zeigen wir den Wohnungsfinder an einem laufenden Projekt und beantworten Ihre Fragen zu Material, Ablauf und Schnittstellen."
+      />
     </main>
   );
 }

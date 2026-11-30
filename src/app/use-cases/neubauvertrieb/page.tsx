@@ -1,73 +1,120 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import JsonLd, { breadcrumbs } from "@/components/JsonLd";
+import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import CtaBand from "@/components/ui/CtaBand";
-import PlanFinder from "@/components/plan/PlanFinder";
-import AblaufPlan from "@/components/plan/AblaufPlan";
-import SheetHead from "@/components/plan/SheetHead";
-import { IconArrow } from "@/components/icons";
+import { trail } from "@/lib/crumbs";
+import { StageHero } from "@/components/site/StageHero";
+import { ButtonLink, CheckList, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
+import { IconBuilding, IconChart, IconLeads, IconQr, IconClock } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
   title: "Ablauf im Neubauvertrieb mit Wohnungsfinder",
   description:
-    "Der Wohnungsfinder im Vorverkauf, Schritt für Schritt: 3D-Modell und Renderings, Finder auf der Projektseite oder eigener Domain, Anfragen mit Wohnungsnummer im Dashboard. CRM-Anbindung optional.",
+    "So läuft die Einführung: Unterlagen sichten, 3D-Modell und Renderings, Finder einrichten, Vertriebsstart mit Warteliste, Bauzaun-QR und Auswertung. CRM optional.",
   path: "/use-cases/neubauvertrieb",
 });
 
-export default function NeubauvertriebPage() {
+const t = trail([{ name: "Ablauf", path: "/use-cases/neubauvertrieb" }]);
+
+const steps = [
+  { title: "Unterlagen sichten", text: "Pläne, CAD, Fotos, Wohnungsliste. Nach der ersten Sichtung sagen wir, was verwertbar ist." },
+  { title: "Modell und Bilder", text: "3D-Modell, Renderings, fehlende Grundrisse, 360°-Panoramen." },
+  { title: "Finder einrichten", text: "Wohnungen auf der Fassade, Etagen, Texte, Exposé-Gate, Domain." },
+  { title: "Vertriebsstart", text: "Projektseite, Portale, Bauzaun-QR. Optional mit Warteliste vorab." },
+  { title: "Laufender Betrieb", text: "Sie pflegen Status und Preise, wir Hosting und Updates." },
+];
+
+const sales = [
+  {
+    icon: <IconClock size={18} />,
+    title: "Warteliste, wenn der Start später liegt",
+    text: "Countdown und Double-Opt-in auf der Projektseite. Am Starttag geht die Nachricht an eine bestätigte Liste.",
+  },
+  {
+    icon: <IconQr size={18} />,
+    title: "Alle Kanäle führen zur Wohnung",
+    text: "Bauzaun, Anzeige, Newsletter, Portal: Der Klick landet in derselben Wohnung, der Kanal steht an der Anfrage.",
+  },
+  {
+    icon: <IconLeads size={18} />,
+    title: "Anfragen mit Bezug",
+    text: "Merkliste, Exposé-Gate und Board im Dashboard. Jede Anfrage trägt die Wohnungsnummer.",
+  },
+  {
+    icon: <IconChart size={18} />,
+    title: "Auswertung ohne Cookie",
+    text: "Aufrufe, geöffnete Wohnungen und Anfragen je Kanal. Als Wochenbericht, ohne Banner und ohne IP-Speicherung.",
+  },
+];
+
+export default function AblaufPage() {
   return (
     <main>
-      <JsonLd
-        data={breadcrumbs([
-          { name: "Start", path: "/" },
-          { name: "Neubauvertrieb", path: "/use-cases/neubauvertrieb" },
-        ])}
-      />
-      <PageHero
+      <JsonLd data={t.schema} />
+      <StageHero
+        id="ablauf-title"
+        crumbs={t.visible}
         eyebrow="Ablauf"
-        blatt="A-01"
-        title="Vom Modell bis zur Anfrage."
-        lead="Wir bauen 3D-Modell und Renderings, bei Bedarf die Grundrisse. Daraus wird der Wohnungsfinder für dieses Bauvorhaben — auf Ihrer Projektseite oder unter eigener Domain. Anfragen liegen im Dashboard, ein CRM ist optional."
-        illustration={<PlanFinder />}
-        actions={
-          <>
-            <Link href="/kontakt" className="btn btn-primary btn-lg">Demo anfragen <IconArrow size={16} /></Link>
-            <Link href="/features" className="link-arrow">Funktionsüberblick</Link>
-          </>
+        title="Vom Plan zur ersten Anfrage."
+        lead={
+          <p>
+            Sie liefern Pläne und Wohnungsliste. Wir erstellen Modell und Renderings und richten den Finder für Ihr Bauvorhaben ein, auf Ihrer Website oder unter eigener
+            Domain.
+          </p>
         }
+        actions={<ButtonLink href="/kontakt">Projekt besprechen</ButtonLink>}
+        scene="/images/neubau-fassade-sued.webp"
+        sceneAlt="Fassade eines Neubaus mit regelmäßigen Loggien"
+        scenePosition="center 35%"
+        cards={[
+          { title: "Material", text: "Von uns erstellt oder aufbereitet.", icon: <IconBuilding size={28} /> },
+          { title: "Finder", text: "Ein Finder je Bauvorhaben.", icon: <IconChart size={28} /> },
+          { title: "Vertrieb", text: "Anfragen mit Wohnungsnummer.", icon: <IconLeads size={28} /> },
+        ]}
       />
 
-      <section className="section bg-soft border-b">
-        <div className="container">
-          <SheetHead blatt="A-02" titel="Ablaufplan" />
-          <h2 className="mb-8">Drei Stationen, drei Wochen.</h2>
-          <AblaufPlan />
+      <Section labelledBy="schritte-title">
+        <PanelHead
+          id="schritte-title"
+          eyebrow="Schritte"
+          title="Fünf Schritte bis zum laufenden Finder."
+          aside={<p>Wie lange es dauert, hängt von der Zahl der Einheiten und Ansichten und vom vorhandenen Material ab. Den Zeitplan legen wir nach der Sichtung fest.</p>}
+        />
+        <div className="panel-body" style={{ marginTop: "3rem" }}>
+          <StepRail steps={steps} />
         </div>
-      </section>
+      </Section>
 
-      <section className="section border-b">
-        <div className="container">
-          <SheetHead blatt="A-03" titel="Der Weg einer Anfrage" />
-          <div className="walk">
-            {[
-              { room: "Material", title: "Modell, Rendering, Grundriss", copy: "Von uns erstellt oder aus Ihrem Bestand aufbereitet. Pläne, CAD, Fotos — wir sagen Ihnen nach der ersten Sichtung ehrlich, was verwertbar ist." },
-              { room: "Start", title: "Warteliste, falls der Start später liegt", copy: "Countdown und Double-Opt-in auf der Projektseite. Am Launch-Tag geht die Mail an eine bestätigte Liste, nicht in die Leere." },
-              { room: "Kanal", title: "UTM, QR, Inserat", copy: "Bauzaun, Anzeige, Newsletter, Portal: Dieselbe Wohnung, egal woher der Klick kommt. Der Kanal steht an der Anfrage." },
-              { room: "Anfrage", title: "Bezug zur Wohnung", copy: "Merkliste, Exposé-Gate, Board im Dashboard. Jede Anfrage trägt die Wohnungsnummer — CRM nur, wenn Sie eines anbinden." },
-              { room: "Zahl", title: "Auswertung ohne Cookie", copy: "Aufrufe, geöffnete Wohnungen, Anfragen je UTM-Kanal. Im Dashboard, als Wochenbericht, ohne Banner und ohne IP-Speicherung." },
-            ].map((row) => (
-              <div key={row.room} className="walk-row">
-                <p className="room">{row.room}</p>
-                <h3>{row.title}</h3>
-                <p>{row.copy}</p>
-              </div>
-            ))}
+      <Section tone="page" labelledBy="vertrieb-title">
+        <div className="split">
+          <div>
+            <p className="eyebrow">Nach dem Start</p>
+            <h2 id="vertrieb-title" className="type-section">
+              Was im laufenden Vertrieb passiert.
+            </h2>
+            <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+              Der Finder wird zum Mittelpunkt der Vermarktung. Alle Wege führen zur konkreten Wohnung, alle Anfragen ins Dashboard.
+            </p>
           </div>
+          <PointList items={sales} />
         </div>
-      </section>
-      <CtaBand />
+      </Section>
+
+      <SplitImage
+        id="material-title"
+        eyebrow="Material"
+        title="Keine Renderings vorhanden? Kein Problem."
+        image="/images/neubau-loggien.webp"
+        imageAlt="Detail einer Neubaufassade mit Loggien"
+        reverse
+      >
+        <p>
+          Die Immowoo Group erstellt 3D-Modelle und Renderings selbst. Vorhandene Bilder und Pläne bereiten wir auf, damit Fassade, Etagen und Grundrisse zueinander passen.
+        </p>
+        <CheckList items={["Fassadenrenderings in Desktop- und Mobilvariante", "Grundrisse in einheitlichem Strichbild", "360°-Panoramen aus dem Modell"]} />
+      </SplitImage>
+
+      <CtaSection />
     </main>
   );
 }

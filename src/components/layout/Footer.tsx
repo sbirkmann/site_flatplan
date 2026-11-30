@@ -1,74 +1,87 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
 import { site } from "@/lib/site";
+import { produktNav, wissenNav, zielgruppenNav } from "@/lib/nav";
+
+const groups = [
+  { title: "Produkt", links: [...produktNav.items, { href: "/preise", label: "Preise" }] },
+  {
+    title: "Für wen",
+    links: [...zielgruppenNav.items, { href: "/use-cases/neubauvertrieb", label: "Ablauf" }, { href: "/referenzen", label: "Referenzen" }],
+  },
+  { title: "Wissen", links: [...wissenNav.items, { href: "/kontakt", label: "Kontakt" }] },
+];
 
 export default function Footer() {
   return (
-    <footer className="global-footer">
-      <div className="container">
-        <div className="global-footer-grid">
-          <div className="brand-col">
-            <Link href="/" style={{ display: "inline-flex", marginBottom: "1.5rem" }}>
-              <Logo height={30} />
-            </Link>
-            <p className="global-footer-desc">
-              Der Wohnungsfinder für den Neubau-Vorverkauf. Ein Produkt der
-              {" "}{site.company.legalName}, {site.company.city}. Hosting und
-              Server in Deutschland.
-            </p>
-            <p className="mono" style={{ marginTop: "1rem" }}>
-              RW 48.08 · HW 11.55 · Blatt 99
-            </p>
-          </div>
-
-          <div className="links-col">
-            <h3>Produkt</h3>
-            <ul className="global-footer-links">
-              <li><Link href="/features">Überblick</Link></li>
-              <li><Link href="/funktionen/3d-grundrisse">Wohnungsfinder</Link></li>
-              <li><Link href="/funktionen/lead-generierung">Anfragen</Link></li>
-              <li><Link href="/funktionen/pdf-expose">Exposé und QR</Link></li>
-              <li><Link href="/funktionen/integrationen">Dashboard und CRM</Link></li>
-              <li><Link href="/preise">Preise</Link></li>
-            </ul>
-          </div>
-
-          <div className="links-col">
-            <h3>Projekt</h3>
-            <ul className="global-footer-links">
-              <li><Link href="/branchen/bautraeger">Bauträger</Link></li>
-              <li><Link href="/branchen/immobilienmakler">Makler</Link></li>
-              <li><Link href="/branchen/projektentwicklung">Projektentwicklung</Link></li>
-              <li><Link href="/referenzen">Referenzen</Link></li>
-              <li><Link href="/blog">Blog</Link></li>
-              <li><Link href="/faq">FAQ</Link></li>
-              <li><Link href="/wissen/glossar">Glossar</Link></li>
-              <li><Link href="/ueber-uns">Über uns</Link></li>
-            </ul>
-          </div>
-
-          <div className="links-col">
-            <h3>Plankopf</h3>
-            <address style={{ fontStyle: "normal" }}>
-              <ul className="global-footer-links">
-                <li className="global-foot-addr">
-                  {site.company.legalName}<br />
-                  {site.company.street}<br />
-                  {site.company.zip} {site.company.city}
-                </li>
-                <li><a href={`mailto:${site.company.email}`}>{site.company.email}</a></li>
-                <li><a href={site.company.phoneHref}>{site.company.phone}</a></li>
-              </ul>
-            </address>
-          </div>
+    <footer className="site-footer">
+      <div className="container footer-grid">
+        <div className="footer-about">
+          <Link href="/" aria-label="flatplan.de – Startseite" className="brand-link">
+            <Logo />
+          </Link>
+          <p>Der Wohnungsfinder für den Neubau-Vorverkauf. Ein Produkt der {site.company.legalName}, mit Hosting in Deutschland.</p>
+          <Link href="/kontakt" className="btn btn-text">
+            <span className="link-underline">Demo anfragen</span>
+            <span aria-hidden="true" className="arrow-nudge">
+              →
+            </span>
+          </Link>
         </div>
 
-        <div className="global-footer-bottom">
-          <div>&copy; {new Date().getFullYear()} flatplan.de · {site.company.brand} · Maßstab 1:1</div>
-          <div className="global-legal-links">
-            <Link href="/impressum">Impressum</Link>
-            <Link href="/datenschutz">Datenschutz</Link>
-          </div>
+        <nav aria-label="Footer" className="footer-nav">
+          {groups.map((g) => (
+            <div key={g.title}>
+              <p className="footer-title">{g.title}</p>
+              <ul>
+                {g.links.map((l) => (
+                  <li key={l.href + l.label}>
+                    <Link href={l.href} className="footer-link">
+                      <span className="link-underline">{l.label}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
+
+        <div>
+          <p className="footer-title">Kontakt</p>
+          <ul>
+            <li>
+              <a href={`mailto:${site.company.email}`} className="footer-link">
+                <span className="link-underline">{site.company.email}</span>
+              </a>
+            </li>
+            <li>
+              <a href={site.company.phoneHref} className="footer-link">
+                <span className="link-underline">{site.company.phone}</span>
+              </a>
+            </li>
+          </ul>
+          <address className="footer-address">
+            {site.company.legalName}
+            <br />
+            {site.company.street}
+            <br />
+            {site.company.zip} {site.company.city}
+          </address>
+        </div>
+      </div>
+      <div className="footer-bottom">
+        <div className="container">
+          <p>
+            © {new Date().getFullYear()} {site.company.legalName}
+          </p>
+          <ul>
+            <li>
+              <Link href="/impressum">Impressum</Link>
+            </li>
+            <li>
+              <Link href="/datenschutz">Datenschutz</Link>
+            </li>
+          </ul>
         </div>
       </div>
     </footer>

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import CtaBand from "@/components/ui/CtaBand";
+import { PageHead } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
 
 export const metadata: Metadata = pageMetadata({
   title: "Glossar: WE, Gate, OpenImmo",
@@ -204,44 +204,44 @@ export default function GlossarPage() {
         ]}
       />
 
-      <PageHero
-        eyebrow="Glossar"
-        title="Begriffe aus dem Vorverkauf."
-        lead="WE, Gate, OpenImmo, Quote, Dashboard. Kurz, wie am Tisch."
-        tone="licht"
-        measure={`${groups.reduce((n, g) => n + g.terms.length, 0)} Einträge`}
-      />
+      <PageHead
+        crumbs={[{ name: "Start", href: "/" }, { name: "Glossar" }]}
+        title="Begriffe aus dem Neubau-Vorverkauf."
+        lead="Von WE über Exposé-Gate bis OpenImmo: die Fachbegriffe, die im Vertrieb und rund um den Wohnungsfinder fallen, kurz erklärt."
+      >
+        <nav aria-label="Buchstaben" className="filter-row" style={{ marginTop: "2rem" }}>
+          {groups.map((g) => (
+            <a key={g.letter} href={`#${g.letter}`} className="filter-chip">
+              {g.letter}
+            </a>
+          ))}
+        </nav>
+      </PageHead>
 
-      <section className="section bg-white border-b">
-        <div className="container max-w-3xl">
-          {groups.map((group) => (
-            <div key={group.letter} id={group.letter} style={{ marginBottom: "2.75rem" }}>
-              <p className="plan-rule" style={{ marginBottom: "1.25rem" }}>{group.letter}</p>
-              <dl style={{ margin: 0 }}>
+      <section className="section" style={{ borderTop: 0, paddingTop: "2.5rem" }}>
+        <div className="container">
+          {groups.map((group, i) => (
+            <div key={group.letter} id={group.letter} className="split split-4-8" style={{ marginTop: i ? "3rem" : 0 }}>
+              <h2 className="type-section">{group.letter}</h2>
+              <dl className="glossary">
                 {group.terms.map((t) => (
-                  <div key={t.term} style={{ borderTop: "1px solid var(--tinte)", padding: "1.2rem 0 1.35rem" }}>
-                    <dt style={{ fontWeight: 600, letterSpacing: "-0.02em", marginBottom: "0.4rem" }}>
-                      {t.term}
-                    </dt>
-                    <dd style={{ margin: 0, fontFamily: "var(--font-sans)", color: "var(--tinte-70)", maxWidth: "40rem" }}>
-                      {t.def}
-                    </dd>
+                  <div key={t.term}>
+                    <dt>{t.term}</dt>
+                    <dd>{t.def}</dd>
                   </div>
                 ))}
               </dl>
             </div>
           ))}
-          <p className="measure" style={{ margin: 0 }}>
-            <Link href="/faq" style={{ textDecoration: "underline" }}>FAQ</Link>
-            {" · "}
-            <Link href="/features" style={{ textDecoration: "underline" }}>Funktionen</Link>
-            {" · "}
-            <Link href="/blog" style={{ textDecoration: "underline" }}>Artikel</Link>
+          <p className="note-box" style={{ marginTop: "4rem" }}>
+            Weiter mit den <Link href="/faq" className="inline-link">häufigen Fragen</Link>, der{" "}
+            <Link href="/features" className="inline-link">Funktionsübersicht</Link> oder dem{" "}
+            <Link href="/blog" className="inline-link">Blog</Link>.
           </p>
         </div>
       </section>
 
-      <CtaBand />
+      <CtaSection />
     </main>
   );
 }

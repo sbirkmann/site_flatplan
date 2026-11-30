@@ -1,85 +1,94 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import JsonLd, { breadcrumbs } from "@/components/JsonLd";
+import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
-import PageHero from "@/components/ui/PageHero";
-import CtaBand from "@/components/ui/CtaBand";
-import SheetHead from "@/components/plan/SheetHead";
-import { IconArrow } from "@/components/icons";
+import { trail } from "@/lib/crumbs";
+import { StageHero } from "@/components/site/StageHero";
+import { ButtonLink, CheckList, IconCard, PanelHead, Section, SplitImage } from "@/components/site/blocks";
+import { CtaSection } from "@/components/site/CtaSection";
+import { IconCalendar, IconGlobe, IconOrbit, IconBuilding } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
   title: "360°-Rundgang vor der Fertigstellung",
   description:
-    "Virtuelle Besichtigung im Neubau: 360°-Panoramen aus dem 3D-Modell, verbundene Räume, Sprung zur Wohnung im Wohnungsfinder. Im Browser, ohne App — die Besichtigung, solange die Musterwohnung fehlt.",
+    "Virtuelle Besichtigung im Neubau: 360°-Panoramen aus dem 3D-Modell, verbunden mit der Wohnung auf der Fassade. Im Browser auf jedem Gerät, Besichtigungstermine direkt buchbar.",
   path: "/use-cases/virtuelle-besichtigung",
 });
 
-export default function VirtuelleBesichtigungPage() {
+const t = trail([
+  { name: "Funktionen", path: "/features" },
+  { name: "360°-Rundgang", path: "/use-cases/virtuelle-besichtigung" },
+]);
+
+const cards = [
+  {
+    icon: <IconBuilding size={20} />,
+    title: "Aus Modell oder Fotografie",
+    text: "Im Neubau aus unserem 3D-Modell, in derselben Qualität wie die Fassadenrenderings. Im Bestand aus Fotografie vor Ort.",
+  },
+  {
+    icon: <IconOrbit size={20} />,
+    title: "Verbundene Räume",
+    text: "Wohnen, Küche, Bad, Loggia sind verbunden, der Weg zurück zur Etage oder zur Wohnung ist eingebaut.",
+  },
+  {
+    icon: <IconGlobe size={20} />,
+    title: "Ohne App, ohne Plugin",
+    text: "Der Rundgang läuft überall, wo der Finder läuft, auch auf dem Tablet im Verkaufsbüro.",
+  },
+];
+
+export default function RundgangPage() {
   return (
     <main>
-      <JsonLd
-        data={breadcrumbs([
-          { name: "Start", path: "/" },
-          { name: "360°-Rundgang", path: "/use-cases/virtuelle-besichtigung" },
-        ])}
-      />
-      <PageHero
+      <JsonLd data={t.schema} />
+      <StageHero
+        id="rundgang-title"
+        crumbs={t.visible}
         eyebrow="360°-Rundgang"
-        blatt="A-10"
         title="Die Wohnung begehen, bevor sie gebaut ist."
-        lead="Wer auf der Fassade eine Wohnung wählt, geht weiter: Wohnen, Küche, Loggia. Die Panoramen kommen aus unserem Modell, solange der Rohbau fehlt — und hängen an der Wohnungsnummer, nicht als separates Video irgendwo im Netz."
-        actions={
-          <Link href="/kontakt" className="btn btn-primary btn-lg">Demo anfragen <IconArrow size={16} /></Link>
+        lead={
+          <p>
+            Wer auf der Fassade eine Wohnung wählt, geht weiter in die Räume. Die Panoramen hängen an der Wohnungsnummer und sind kein Video, das irgendwo im Netz liegt.
+          </p>
         }
+        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        scene="/images/neubau-wohnen.webp"
+        sceneAlt="Heller Wohnraum mit bodentiefen Fenstern zur Loggia"
+        cards={[
+          { title: "Fassade", text: "Wohnung wählen.", icon: <IconBuilding size={28} /> },
+          { title: "Rundgang", text: "Raum für Raum umsehen.", icon: <IconOrbit size={28} /> },
+          { title: "Termin", text: "Besichtigung direkt buchen.", icon: <IconCalendar size={28} /> },
+        ]}
       />
 
-      <section className="section border-b">
-        <div className="container">
-          <SheetHead blatt="A-11" titel="Standpunkt Wohnen" />
-          <div className="overlap-interior" style={{ padding: 0 }}>
-            <figure className="photo-frame overlap-interior-main">
-              <img
-                src="/photos/neubau-wohnen.jpg"
-                alt="Wohnzimmer mit Blick auf die Süd-Loggia — Standpunkt im 360°-Rundgang"
-                width={1536}
-                height={1024}
-              />
-              <figcaption>
-                <span>WE 2.03 · Wohnen</span>
-                <span>360° · Standpunkt 1 von 4</span>
-              </figcaption>
-            </figure>
-            <div className="overlap-plate">
-              <h2>Raum für Raum, dieselbe Wohnungsnummer.</h2>
-              <p className="lead">
-                Standpunkt Wohnen, nächster Klick Küche, Blick zur Loggia. Im
-                Finder hängt der Rundgang an der Einheit: Wer sich Wohnung 2.03
-                ansieht und danach anfragt, kommt als Anfrage für 2.03 an.
-              </p>
-            </div>
-          </div>
+      <Section labelledBy="panorama-title">
+        <PanelHead
+          id="panorama-title"
+          eyebrow="Panoramen"
+          title="Raum für Raum, dieselbe Wohnungsnummer."
+          aside={<p>Solange es keine Musterwohnung gibt, ist der Rundgang die Besichtigung. Danach ergänzt er sie.</p>}
+        />
+        <div className="panel-body grid grid-3">
+          {cards.map((c) => (
+            <IconCard key={c.title} {...c} />
+          ))}
         </div>
-      </section>
+      </Section>
 
-      <section className="section bg-soft border-b">
-        <div className="container">
-          <SheetHead blatt="A-12" titel="So entsteht der Rundgang" />
-          <div className="walk">
-            {[
-              { room: "Quelle", title: "Modell oder Fotografie", copy: "Neubau: Panorama aus unserem 3D-Modell, in derselben Qualität wie die Fassaden-Renderings. Bestand: Fotografie vor Ort. Vorhandenes Material bereiten wir auf." },
-              { room: "Weg", title: "Verbundene Standpunkte", copy: "Wohnen, Küche, Bad, Loggia — die Räume sind verbunden, der Sprung zurück zur Etage oder zur Wohnung eingebaut. Kein Sackgassen-Panorama." },
-              { room: "Gerät", title: "Browser, Desktop und Handy", copy: "Keine App, kein Plugin. Der Rundgang läuft überall dort, wo der Finder läuft — auch auf dem Tablet im Verkaufsbüro." },
-            ].map((row) => (
-              <div key={row.room} className="walk-row">
-                <p className="room">{row.room}</p>
-                <h3>{row.title}</h3>
-                <p>{row.copy}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      <CtaBand />
+      <SplitImage
+        id="termine-title"
+        tone="page"
+        eyebrow="Termine"
+        title="Vom Rundgang zur echten Besichtigung."
+        image="/images/neubau-kueche.webp"
+        imageAlt="Neubauküche mit Zugang zur Loggia"
+        reverse
+      >
+        <p>Interessenten buchen Termine direkt in der Wohnungsansicht. Sie legen Kapazitäten fest, die Bestätigung kommt mit Kalenderdatei.</p>
+        <CheckList items={["Weniger Telefonate zur Terminabstimmung", "Kalenderdatei für Interessenten", "Termine im Dashboard je Wohnung"]} />
+      </SplitImage>
+
+      <CtaSection />
     </main>
   );
 }

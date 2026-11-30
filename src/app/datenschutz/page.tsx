@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageHead } from "@/components/site/blocks";
 import { pageMetadata, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -13,11 +14,11 @@ export const metadata: Metadata = {
 export default function Datenschutz() {
   return (
     <main>
-      <section className="page-hero bg-soft">
-        <div className="container max-w-3xl mx-auto">
-          <h1 style={{ fontSize: "clamp(2rem, 3.5vw, 2.75rem)" }}>Datenschutzerklärung</h1>
-          <div className="overlap-plate prose" style={{ margin: 0, maxWidth: "none" }}>
-            <h2 style={{ marginTop: 0 }}>1. Datenschutz auf einen Blick</h2>
+      <PageHead title="Datenschutzerklärung" crumbs={[{ name: "Start", href: "/" }, { name: "Datenschutzerklärung" }]} />
+      <section className="section">
+        <div className="container">
+          <div className="prose">
+            <h2>1. Datenschutz auf einen Blick</h2>
             <h3>Allgemeine Hinweise</h3>
             <p>
               Die folgenden Hinweise geben einen einfachen Überblick darüber,
