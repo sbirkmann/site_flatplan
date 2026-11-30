@@ -1,0 +1,259 @@
+{
+  "slug": "openimmo-schnittstelle-erklaert",
+  "title": "OpenImmo-Schnittstelle erklärt: Neubauprojekte auf Portale exportieren",
+  "seoTitle": "OpenImmo-Schnittstelle: Neubau-Export auf Portale",
+  "description": "OpenImmo-Schnittstelle verständlich erklärt: Aufbau der XML, Neubauprojekt und Einheiten, Bilder, Statusänderungen und typische Fehler beim Portal-Export.",
+  "date": "2026-09-08",
+  "category": "Technik",
+  "keyword": "openimmo schnittstelle",
+  "keywords": [
+    "openimmo export",
+    "openimmo xml",
+    "neubauprojekt portale",
+    "immobilienportale schnittstelle",
+    "openimmo export neubau",
+    "portal export immobilien"
+  ],
+  "image": "openimmo-schnittstelle-erklaert.webp",
+  "imageAlt": "Abstrakte Nahaufnahme von Serverschränken in einem deutschen Rechenzentrum mit weichem blauem Licht",
+  "intro": "Die OpenImmo-Schnittstelle ist der Standard, über den Immobiliendaten im deutschsprachigen Raum zwischen Softwaresystemen und Immobilienportalen ausgetauscht werden. Wer ein Neubauprojekt auf mehreren Portalen veröffentlicht, kommt an OpenImmo kaum vorbei, auch wenn der Export für Vertrieb und Marketing meist unsichtbar im Hintergrund läuft.\n\nGerade im Neubau zeigen sich die Feinheiten des Formats. Ein Projekt besteht aus vielen Einheiten, die sich laufend ändern: Preise werden angepasst, Wohnungen reserviert und verkauft. Jede dieser Änderungen muss zuverlässig bei den Portalen ankommen, sonst stehen verkaufte Wohnungen noch wochenlang online.\n\nDieser Artikel erklärt ohne Programmierkenntnisse, was OpenImmo ist, wie ein Neubauprojekt abgebildet wird, wie Bilder und Dokumente übertragen werden, was bei Statusänderungen passiert und wie Sie typische Fehler vermeiden.",
+  "takeaways": [
+    "OpenImmo ist ein offener XML-Standard für den Austausch von Immobiliendaten zwischen Software und Portalen.",
+    "Ein Neubauprojekt wird in der Regel als Sammlung einzelner Einheiten übertragen, die über eine gemeinsame Projektzuordnung verbunden sein können.",
+    "Bilder, Grundrisse und Dokumente werden zusammen mit der XML-Datei übertragen und dort referenziert.",
+    "Verkaufte Einheiten müssen aktiv gelöscht oder deaktiviert werden, sonst bleiben sie online.",
+    "Die meisten Fehler entstehen durch fehlende Pflichtfelder, uneinheitliche Objektnummern und unklare Voll- oder Teilübertragungen."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was die OpenImmo-Schnittstelle ist und wofür sie genutzt wird",
+      "body": "**OpenImmo** ist ein offener Datenstandard für Immobilien, der vom OpenImmo e.V. gepflegt wird. Er legt fest, wie Angaben zu einer Immobilie in einer XML-Datei strukturiert werden: Objektart, Adresse, Flächen, Preise, Ausstattung, Beschreibungstexte, Bilder und Kontaktdaten. Die Dokumentation finden Sie auf [openimmo.de](https://www.openimmo.de).\n\nDer Nutzen liegt in der Einheitlichkeit. Ohne Standard müsste jede Software für jedes Portal eine eigene Schnittstelle bauen. Mit OpenImmo erzeugt das Quellsystem eine Datei im gemeinsamen Format, und jedes Portal, das den Standard unterstützt, kann sie einlesen.\n\nIm Alltag begegnet Ihnen OpenImmo vor allem beim Export aus Makler-Software, CRM oder Wohnungsfinder an Portale wie ImmoScout24, Immowelt und weitere Plattformen. Auch der Datenaustausch zwischen zwei Softwaresystemen, etwa beim Umzug auf ein neues CRM, nutzt häufig OpenImmo."
+    },
+    {
+      "type": "table",
+      "heading": "Aufbau einer OpenImmo-XML im Überblick",
+      "intro": "Eine OpenImmo-Datei ist hierarchisch aufgebaut. Die folgende Übersicht zeigt die wichtigsten Bereiche vereinfacht. Die genaue Struktur und die Pflichtfelder legt die jeweils gültige Version des Standards fest.",
+      "columns": [
+        "Bereich",
+        "Inhalt",
+        "Bedeutung im Neubau"
+      ],
+      "rows": [
+        [
+          "Übertragung",
+          "Angaben zur Lieferung, etwa Version, Art und Umfang",
+          "legt fest, ob ein vollständiger Bestand oder nur Änderungen geliefert werden"
+        ],
+        [
+          "Anbieter",
+          "Daten des Anbieters, etwa Bauträger oder Makler",
+          "ordnet alle Einheiten einem Konto beim Portal zu"
+        ],
+        [
+          "Immobilie",
+          "ein Datensatz je Objekt beziehungsweise Einheit",
+          "jede Wohnung ist eine eigene Immobilie im Export"
+        ],
+        [
+          "Objektkategorie und Geo",
+          "Nutzungsart, Vermarktungsart, Objektart, Adresse",
+          "Kauf, Wohnung, Etage, Lage im Gebäude"
+        ],
+        [
+          "Preise und Flächen",
+          "Kaufpreis, Wohnfläche, Zimmerzahl, Nebenflächen",
+          "je Einheit individuell"
+        ],
+        [
+          "Freitexte",
+          "Objektbeschreibung, Lage, Ausstattung",
+          "oft projektweit ähnlich, je Einheit ergänzt"
+        ],
+        [
+          "Anhänge",
+          "Bilder, Grundrisse, Dokumente mit Titel und Gruppe",
+          "Rendering, Grundriss, Etagenplan"
+        ],
+        [
+          "Verwaltung",
+          "Objektnummer, Aktion wie Ändern oder Löschen",
+          "steuert, was beim Portal passiert"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Projekt und Einheiten: wie ein Neubauprojekt abgebildet wird",
+      "body": "Ein Bestandsobjekt ist im Export genau eine Immobilie. Ein Neubauprojekt mit 40 Wohnungen besteht dagegen aus 40 Einheiten, die alle zur selben Adresse und zum selben Projekt gehören. Für Interessenten auf dem Portal soll trotzdem erkennbar sein, dass es sich um ein gemeinsames Projekt handelt.\n\nPortale lösen das unterschiedlich. Manche bieten eigene Projektdarstellungen, in denen ein übergeordnetes Neubauprojekt mit seinen Einheiten gezeigt wird. Dafür werden die Einheiten im Export einem Projekt zugeordnet. Andere zeigen jede Einheit als eigenes Inserat. Welche Variante möglich ist und welche Felder dafür nötig sind, hängt vom Portal und dessen Vorgaben ab.\n\nWichtig für den Export sind in jedem Fall:\n\n- **Eindeutige Objektnummer je Einheit**, die sich über die gesamte Vermarktung nicht ändert\n- **Einheitliche Projektangaben** wie Projektname, Adresse und Anbieterdaten\n- **Individuelle Angaben je Einheit**: Etage, Wohnfläche, Zimmerzahl, Preis, Grundriss\n\nKlären Sie vor dem ersten Export mit jedem Portal, wie Neubauprojekte dort dargestellt werden und welche Zusatzvereinbarungen oder Produkte dafür nötig sind."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Objektnummern nie ändern",
+      "body": "Portale erkennen eine Einheit an ihrer Objektnummer. Wird die Nummer geändert, etwa von „WE 2.04“ zu „2-04“, legt das Portal ein neues Inserat an, während das alte stehen bleibt. Legen Sie das Nummernschema vor dem ersten Export fest und behalten Sie es bis zum Ende der Vermarktung bei."
+    },
+    {
+      "type": "steps",
+      "heading": "OpenImmo-Export an ImmoScout24, Immowelt und Co.",
+      "intro": "Der technische Weg ist bei den meisten Portalen ähnlich. Die Details zu Zugangsdaten und Formaten stellt das jeweilige Portal bereit.",
+      "items": [
+        {
+          "title": "Zugang beim Portal einrichten",
+          "text": "Sie benötigen ein Anbieterkonto und Zugangsdaten für den Import, häufig einen FTP-Zugang oder eine vergleichbare Übertragungsadresse."
+        },
+        {
+          "title": "Export im Quellsystem konfigurieren",
+          "text": "Im Wohnungsfinder, CRM oder in der Makler-Software hinterlegen Sie die Zugangsdaten und wählen aus, welche Einheiten exportiert werden."
+        },
+        {
+          "title": "Datei erzeugen",
+          "text": "Das System erzeugt die OpenImmo-XML und packt sie meist zusammen mit Bildern und Dokumenten in ein ZIP-Archiv."
+        },
+        {
+          "title": "Übertragen",
+          "text": "Das Archiv wird an das Portal übertragen. Das Portal liest es ein und legt Inserate an, aktualisiert oder löscht sie."
+        },
+        {
+          "title": "Import prüfen",
+          "text": "Viele Portale liefern ein Importprotokoll. Prüfen Sie nach dem ersten Export, ob alle Einheiten angekommen sind und ob Warnungen oder Fehler gemeldet wurden."
+        },
+        {
+          "title": "Regelmäßig aktualisieren",
+          "text": "Änderungen an Preisen, Status oder Bildern werden mit jedem weiteren Export übertragen. Legen Sie fest, wie häufig exportiert wird."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Bilder, Grundrisse und Dokumente im OpenImmo-Export",
+      "body": "Bilder werden im OpenImmo-Format nicht direkt in die XML geschrieben, sondern als Anhänge referenziert. Die XML enthält Dateiname, Titel und eine Gruppe, etwa Titelbild, Innenansicht, Außenansicht oder Grundriss. Die Dateien selbst liegen im selben Archiv oder werden über eine Adresse abgerufen.\n\nFür Neubauprojekte sind vor allem drei Bildarten wichtig:\n\n- **Renderings** von Fassade und Innenräumen, klar als Visualisierung erkennbar\n- **Grundrisse** je Einheit, möglichst mit Maßen und Nordpfeil\n- **Etagenplan oder Lageplan**, der zeigt, wo die Wohnung im Gebäude liegt\n\nAchten Sie auf Dateigrößen und Formate, die das Portal akzeptiert, und vergeben Sie aussagekräftige Bildtitel. Viele Portale zeigen den Titel unter dem Bild an. Dokumente wie Baubeschreibung oder Exposé werden je nach Portal als Anhang unterstützt oder nicht."
+    },
+    {
+      "type": "text",
+      "heading": "Texte und Angaben für Neubauprojekte auf Portalen aufbereiten",
+      "body": "Die Schnittstelle überträgt, was im Quellsystem steht. Wie gut ein Neubauprojekt auf Portalen wirkt, entscheidet sich deshalb schon bei der Pflege der Daten. Viele Inserate aus Neubauprojekten sehen sich zum Verwechseln ähnlich, weil für alle Einheiten derselbe Text verwendet wird.\n\nBewährt hat sich eine Aufteilung in zwei Ebenen:\n\n- **Projekttext:** Lage, Architektur, Energiestandard, Bauzeitplan und Anbieter. Dieser Teil ist für alle Einheiten gleich.\n- **Einheitentext:** Etage, Ausrichtung, Besonderheiten wie Dachterrasse, Gartenanteil oder Durchwohnen. Zwei bis drei Sätze reichen, machen aber den Unterschied.\n\nGeben Sie außerdem im Text einen Link oder Hinweis auf die Projektseite mit Wohnungsfinder, sofern das Portal es zulässt. Dort sehen Interessenten die Wohnung auf der Fassade, öffnen Rundgang und Grundriss und können ein [Exposé](/funktionen/pdf-expose) anfordern. Für [Bauträger](/branchen/bautraeger) ist das der Weg, Portal-Reichweite und eigene Darstellung zu verbinden, statt Interessenten vollständig an das Portal abzugeben."
+    },
+    {
+      "type": "compare",
+      "heading": "Statusänderungen: verkauft heißt offline",
+      "left": {
+        "title": "Häufiges Problem",
+        "items": [
+          "Wohnung wird im Vertrieb als verkauft markiert, bleibt aber auf dem Portal",
+          "Interessenten fragen wochenlang nach verkauften Einheiten",
+          "Preisänderungen kommen erst Tage später an",
+          "Manuelles Löschen auf jedem Portal einzeln",
+          "Unklar, welcher Stand gerade online ist"
+        ]
+      },
+      "right": {
+        "title": "Sauberer Ablauf",
+        "items": [
+          "Statusänderung im führenden System löst Aktualisierung im Export aus",
+          "Verkaufte Einheiten werden mit der Löschaktion übertragen oder fallen bei Vollübertragung heraus",
+          "Feste Exportintervalle, zum Beispiel täglich",
+          "Ein Export bedient alle angebundenen Portale",
+          "Importprotokolle werden regelmäßig geprüft"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Voll- oder Teilübertragung: was der Unterschied bedeutet",
+      "body": "OpenImmo kennt zwei grundsätzliche Arten der Lieferung. Bei einer **Vollübertragung** schickt das Quellsystem den kompletten aktuellen Bestand. Alles, was nicht in der Lieferung enthalten ist, entfernt das Portal. Bei einer **Teilübertragung** werden nur Änderungen geschickt, und jede Einheit trägt eine Aktion, etwa Ändern oder Löschen.\n\nFür den Neubau hat beides Vor- und Nachteile. Die Vollübertragung ist robust, weil verkaufte Einheiten automatisch verschwinden, wenn sie nicht mehr im Export stehen. Sie ist aber größer und kann bei vielen Bildern länger dauern. Die Teilübertragung ist schlanker, setzt aber voraus, dass jede Löschung zuverlässig übermittelt wird.\n\nWelche Variante ein Portal erwartet oder unterstützt, steht in dessen Importbeschreibung. Mischen Sie die Varianten nicht unkontrolliert, sonst entstehen Lücken oder Dubletten."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Reservierte Wohnungen bewusst behandeln",
+      "body": "Ob reservierte Wohnungen auf Portalen sichtbar bleiben, ist eine Vertriebsentscheidung. Manche Bauträger nehmen sie offline, andere lassen sie mit Hinweis online, um Nachfrage für den Fall einer Stornierung zu sammeln. Legen Sie die Regel fest und prüfen Sie, ob Ihr Export sie korrekt umsetzt."
+    },
+    {
+      "type": "cards",
+      "heading": "Fehlerquellen bei der OpenImmo-Schnittstelle",
+      "items": [
+        {
+          "title": "Fehlende Pflichtfelder",
+          "text": "Portale lehnen Datensätze ab, wenn Pflichtangaben wie Objektart, Vermarktungsart, Preis oder Fläche fehlen. Das Importprotokoll nennt meist das betroffene Feld."
+        },
+        {
+          "title": "Falsche Version",
+          "text": "Der Standard wird weiterentwickelt. Wenn Quellsystem und Portal unterschiedliche Versionen erwarten, können Felder ignoriert oder Dateien abgelehnt werden."
+        },
+        {
+          "title": "Wechselnde Objektnummern",
+          "text": "Geänderte Nummern führen zu doppelten Inseraten. Ein stabiles Nummernschema ist die wichtigste Vorbeugung."
+        },
+        {
+          "title": "Zu große oder fehlende Bilder",
+          "text": "Referenzierte Dateien, die im Archiv fehlen oder zu groß sind, führen zu Inseraten ohne Bilder."
+        },
+        {
+          "title": "Sonderzeichen und Formatierung",
+          "text": "Freitexte mit ungewöhnlichen Zeichen oder Formatierungen werden auf Portalen teils falsch dargestellt. Nutzen Sie schlichten Text."
+        },
+        {
+          "title": "Keine Kontrolle",
+          "text": "Ohne Blick in die Importprotokolle bleiben Fehler oft wochenlang unbemerkt."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Prüfung vor dem ersten OpenImmo-Export",
+      "items": [
+        "Zugangsdaten und Importvorgaben aller Portale liegen vor",
+        "Darstellung als Neubauprojekt mit jedem Portal geklärt",
+        "Stabiles Schema für Objektnummern festgelegt",
+        "Pflichtfelder für jede Einheit vollständig gepflegt",
+        "Renderings, Grundrisse und Etagenpläne in passender Größe hinterlegt",
+        "Bildtitel und Bildgruppen sinnvoll vergeben",
+        "Regel für reservierte und verkaufte Einheiten festgelegt",
+        "Voll- oder Teilübertragung je Portal geklärt",
+        "Exportintervall festgelegt",
+        "Erster Testexport durchgeführt und Importprotokoll geprüft"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "OpenImmo-Export im Neubau mit Wohnungsfinder und CRM",
+      "body": "Ob der Export aus dem CRM oder aus dem Wohnungsfinder kommt, hängt davon ab, wo Status und Preise geführt werden. Entscheidend ist, dass Portale denselben Stand zeigen wie die eigene Projektseite. Mehr zur Aufgabenteilung lesen Sie in unserem Beitrag zum [CRM im Neubauvertrieb](/blog/crm-integration-neubauvertrieb).\n\nflatplan.de bietet einen OpenImmo-Export, der Einheiten mit Preis, Status, Grundriss und Bildern an Portale übergibt. Ergänzend gibt es CRM-Anbindungen, einen Webhook und eine lesende REST-API, beschrieben unter [Integrationen](/funktionen/integrationen). Für Bauträger, die ihr Projekt auf mehreren Kanälen vermarkten, lohnt zudem ein Blick auf unseren Beitrag zur [Projektinsertion auf Immobilienportalen](/blog/immobilienportale-neubau-projektinsertion) und auf den gesamten Ablauf im [Neubauvertrieb](/use-cases/neubauvertrieb)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was ist OpenImmo einfach erklärt?",
+      "a": "OpenImmo ist ein einheitliches Datenformat für Immobilien. Es sorgt dafür, dass eine Software Objekte so beschreibt, dass verschiedene Portale sie ohne eigene Schnittstelle einlesen können."
+    },
+    {
+      "q": "Unterstützen alle Immobilienportale OpenImmo?",
+      "a": "Viele große Portale im deutschsprachigen Raum unterstützen den Import per OpenImmo. Welche Version und welche Felder akzeptiert werden, legt das jeweilige Portal fest. Prüfen Sie das vor dem Export."
+    },
+    {
+      "q": "Wie oft sollte ein OpenImmo-Export laufen?",
+      "a": "Im Vorverkauf mit häufigen Statusänderungen ist ein täglicher Export sinnvoll. In ruhigeren Phasen kann ein längerer Abstand reichen, solange Verkäufe zeitnah übertragen werden."
+    },
+    {
+      "q": "Was passiert mit verkauften Wohnungen im Export?",
+      "a": "Sie müssen aktiv entfernt werden, entweder durch eine Löschaktion bei der Teilübertragung oder dadurch, dass sie bei der Vollübertragung nicht mehr enthalten sind."
+    },
+    {
+      "q": "Brauche ich Programmierkenntnisse für OpenImmo?",
+      "a": "In der Regel nicht. Die Software erzeugt die Datei automatisch. Sie müssen aber Pflichtfelder pflegen, Zugangsdaten hinterlegen und die Importprotokolle der Portale prüfen."
+    },
+    {
+      "q": "Kann ich mit OpenImmo auch zwischen zwei Programmen Daten übertragen?",
+      "a": "Ja. OpenImmo wird nicht nur für Portale genutzt, sondern auch für den Austausch zwischen Softwaresystemen, etwa beim Wechsel des CRM oder bei der Übergabe von Objektdaten an einen Vertriebspartner. Prüfen Sie dabei, ob beide Systeme dieselbe Version und dieselben Felder unterstützen."
+    }
+  ],
+  "related": [
+    "crm-integration-neubauvertrieb",
+    "immobilienportale-neubau-projektinsertion",
+    "wohnungsfinder-einbinden-website"
+  ],
+  "cta": {
+    "title": "Ein Bestand für Website und Portale",
+    "text": "Pflegen Sie Wohnungen, Preise und Status an einer Stelle und exportieren Sie per OpenImmo an Portale. Wir zeigen Ihnen, wie der Export mit flatplan.de für Ihr Projekt aussieht."
+  }
+}

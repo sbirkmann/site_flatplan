@@ -10,15 +10,16 @@ export const produktNav: NavGroup = {
   items: [
     { href: "/funktionen/3d-grundrisse", label: "Wohnungsfinder", desc: "Fassade, Etage, Grundriss und Sonnenstand" },
     { href: "/use-cases/virtuelle-besichtigung", label: "360°-Rundgang", desc: "Die Wohnung begehen, bevor sie gebaut ist" },
+    { href: "/funktionen/sonnenstand", label: "Sonnenstand", desc: "Licht und Schatten je Wohnung simulieren" },
     { href: "/funktionen/lead-generierung", label: "Anfragen", desc: "Wohnungsnummer, Exposé-Gate, Suchagent" },
     { href: "/funktionen/pdf-expose", label: "Exposé, Preisliste, QR", desc: "Aus denselben Live-Daten erzeugt" },
     { href: "/funktionen/integrationen", label: "Dashboard und CRM", desc: "Pflege, Auswertung, Schnittstellen" },
-    { href: "/features", label: "Alle Funktionen", desc: "Der Überblick auf einer Seite" },
   ],
   aside: {
     title: "Ein Finder je Bauvorhaben",
     text: "Modelle, Renderings und Software aus einer Hand. Live, sobald Pläne und Wohnungsliste vorliegen.",
     links: [
+      { href: "/features", label: "Alle Funktionen im Überblick" },
       { href: "/use-cases/neubauvertrieb", label: "So läuft die Einführung" },
       { href: "/preise", label: "Wie sich der Preis bildet" },
     ],

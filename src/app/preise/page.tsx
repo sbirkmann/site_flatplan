@@ -3,14 +3,16 @@ import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
 import { trail } from "@/lib/crumbs";
 import { faqSchema, type FaqItem } from "@/lib/faq";
-import { ButtonLink, CheckList, PageHead, Section, FactRow } from "@/components/site/blocks";
+import Link from "next/link";
+import { ButtonLink, CheckList, IconCard, PageHead, PanelHead, PointList, Section, SplitImage, FactRow } from "@/components/site/blocks";
+import { IconBuilding, IconCalendar, IconCrm, IconLayers, IconOrbit, IconPlan, IconQuartier, IconShield } from "@/components/icons";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Preise für den Wohnungsfinder",
+  title: "Wohnungsfinder Preise und Pakete",
   description:
-    "Wohnungsfinder-Preise: einmaliges Setup für Modell, Renderings und Grundrisse, danach monatliche Lizenz nach Zahl der Wohneinheiten. Tarife für Haus, Quartier und Maklermandate. Konkretes Angebot nach der Demo.",
+    "Was ein Wohnungsfinder je Bauvorhaben kostet und was enthalten ist: Modell, Funktionen, Hosting, Support. Angebot für Ihr Projekt anfragen.",
   path: "/preise",
 });
 
@@ -36,6 +38,18 @@ const faqs: FaqItem[] = [
   {
     q: "Wie lange läuft der Vertrag?",
     a: "So lange das Projekt läuft. Ist die letzte Einheit verkauft, archivieren wir den Finder oder Sie behalten ihn als Dokumentation. Eine automatische Verlängerung über das Projekt hinaus gibt es nicht.",
+  },
+  {
+    q: "Wie viel kostet ein Wohnungsfinder?",
+    a: "Das hängt vor allem von der Zahl der Wohneinheiten, Häuser und Ansichten ab und davon, wie viel Material schon vorhanden ist. Einen Pauschalpreis nennen wir deshalb nicht. Nach der Demo und einer Sichtung Ihrer Unterlagen erhalten Sie ein konkretes Angebot.",
+  },
+  {
+    q: "Kostet die CRM-Anbindung extra?",
+    a: "Im Tarif Quartier ist die Einrichtung der CRM-Anbindung enthalten. In den anderen Tarifen ist sie optional und Teil des Angebots, wenn Sie onOffice, Propstack oder Flowfact nutzen.",
+  },
+  {
+    q: "Gibt es Kosten pro Anfrage oder Besucher?",
+    a: "Nein. Die Lizenz richtet sich nach Wohneinheiten, Häusern und Ansichten. Wie viele Besucher den Finder öffnen oder wie viele Anfragen eingehen, ändert den Preis nicht.",
   },
 ];
 
@@ -70,7 +84,7 @@ export default function PreisePage() {
       <JsonLd data={[t.schema, faqSchema(faqs)]} />
       <PageHead
         crumbs={t.visible}
-        title="Einmal Setup, danach eine Lizenz nach Wohneinheiten."
+        title="Kosten für den Wohnungsfinder: einmal Setup, danach eine Lizenz nach Wohneinheiten."
         lead="Bezahlt wird nach Zahl der Wohnungen und Ansichten, nicht nach Klicks oder Anfragen. Modelle, Renderings und bei Bedarf Grundrisse gehören zum Setup, Updates zur Lizenz. Eine konkrete Zahl nennen wir nach der Demo."
       />
 
@@ -112,14 +126,115 @@ export default function PreisePage() {
         </div>
       </Section>
 
-      <Section labelledBy="faq-title">
-        <div className="split split-4-8">
+      <SplitImage
+        id="setup-title"
+        eyebrow="Setup"
+        title="Was das Setup umfasst."
+        image="/images/grundriss-plaene-tisch.webp"
+        imageAlt="Grundrisspläne eines Neubauprojekts auf einem Arbeitstisch"
+      >
+        <p>
+          Das Setup ist der einmalige Teil. Es deckt alles ab, was vor dem ersten Interessenten entstehen muss: Modell, Bilder und die Einrichtung des Finders für Ihr
+          Bauvorhaben.
+        </p>
+        <CheckList
+          items={[
+            "Sichtung von Plänen, CAD, Fotos und Wohnungsliste",
+            "3D-Modell und Fassadenrenderings durch die Immowoo Group",
+            "Fehlende Grundrisse in einheitlichem Strichbild",
+            "Wohnungen auf der Fassade, Etagenpläne, Texte",
+            "Exposé-Gate, Domain oder Einbettung per iframe",
+          ]}
+        />
+        <p>
+          Wie die Modelle entstehen, steht unter{" "}
+          <Link href="/funktionen/3d-grundrisse" className="inline-link">
+            3D-Grundrisse
+          </Link>{" "}
+          und im Artikel{" "}
+          <Link href="/blog/3d-visualisierung-neubau-kosten" className="inline-link">
+            3D-Visualisierung im Neubau
+          </Link>
+          .
+        </p>
+      </SplitImage>
+
+      <Section tone="page" labelledBy="faktoren-title">
+        <PanelHead
+          id="faktoren-title"
+          eyebrow="Preisfaktoren"
+          title="Wovon der Preis abhängt."
+          aside={<p>Deshalb nennen wir eine Zahl erst, wenn Einheiten, Ansichten und Material klar sind.</p>}
+        />
+        <div className="panel-body grid grid-3">
+          <IconCard icon={<IconBuilding size={20} />} title="Wohneinheiten" text="Die Zahl der Wohnungen bestimmt den Umfang von Grundrissen, Etagenplänen und Pflege." />
+          <IconCard icon={<IconQuartier size={20} />} title="Häuser und Ansichten" text="Jedes Haus und jede Kameraposition braucht eigene Renderings und eigene Flächen auf der Fassade." />
+          <IconCard icon={<IconPlan size={20} />} title="Vorhandenes Material" text="Gibt es schon ein Modell oder Renderings, bereiten wir sie auf. Fehlt es, erstellen wir es." />
+          <IconCard icon={<IconOrbit size={20} />} title="360° und Sonnenstand" text="Rundgänge und Sonnenstand-Simulation brauchen zusätzliche Arbeit am Modell. Im Tarif Quartier sind sie enthalten." />
+          <IconCard icon={<IconCrm size={20} />} title="CRM-Anbindung" text="Optional für onOffice, Propstack oder Flowfact. Im Tarif Quartier ist die Einrichtung enthalten." />
+          <IconCard icon={<IconLayers size={20} />} title="Mehrere Projekte" text="Für Maklerbüros mit mehreren Neubauprojekten gibt es den Tarif Mandate mit einem Finder je Mandat." />
+        </div>
+      </Section>
+
+      <Section labelledBy="lizenz-title">
+        <div className="split">
           <div>
-            <p className="eyebrow">Fragen zur Lizenz</p>
-            <h2 id="faq-title" className="type-section">
-              Woraus sich der Preis zusammensetzt.
+            <p className="eyebrow">Lizenz</p>
+            <h2 id="lizenz-title" className="type-section">
+              Was die monatliche Lizenz abdeckt.
             </h2>
+            <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+              Die Lizenz ist der laufende Teil. Sie bezahlen damit den Betrieb, nicht die Nutzung: Besucher und Anfragen ändern den Preis nicht.
+            </p>
           </div>
+          <PointList
+            items={[
+              { icon: <IconShield size={18} />, title: "Hosting und Sicherheit", text: "Hosting in Deutschland, tägliche Sicherung, Zwei-Faktor-Anmeldung für das Dashboard." },
+              { icon: <IconLayers size={18} />, title: "Software und Updates", text: "Neue Funktionen und Sicherheitsupdates ohne Zusatzkosten. Gesondert berechnet wird nur, was neu gezeichnet werden muss." },
+              { icon: <IconCrm size={18} />, title: "Dashboard und Auswertung", text: "Status, Preise, Anfragen, Wochenbericht und Messung ohne Cookie-Banner." },
+            ]}
+          />
+        </div>
+      </Section>
+
+      <Section tone="page" labelledBy="laufzeit-title">
+        <PanelHead
+          id="laufzeit-title"
+          eyebrow="Laufzeit"
+          title="So lange das Projekt läuft."
+          aside={
+            <p>
+              Wie die letzten Einheiten verkauft werden, steht im Artikel{" "}
+              <Link href="/blog/neubau-restvermarktung" className="inline-link">
+                Restvermarktung im Neubau
+              </Link>
+              .
+            </p>
+          }
+        />
+        <div className="panel-body grid grid-3">
+          <IconCard icon={<IconCalendar size={20} />} title="Vor dem Start" text="Mit Warteliste und Countdown kann der Finder schon vor dem Vertriebsstart Kontakte sammeln." />
+          <IconCard icon={<IconBuilding size={20} />} title="Im Vertrieb" text="Status und Preise pflegt Ihr Team im Dashboard, wir kümmern uns um Hosting und Updates." />
+          <IconCard icon={<IconShield size={20} />} title="Nach dem Abverkauf" text="Wir archivieren den Finder oder Sie behalten ihn als Dokumentation. Eine automatische Verlängerung gibt es nicht." />
+        </div>
+      </Section>
+
+      <Section labelledBy="faq-title">
+        <PanelHead
+          id="faq-title"
+          eyebrow="Fragen zu den Kosten"
+          title="Woraus sich der Preis zusammensetzt."
+          aside={
+            <p>
+              Worauf Sie bei der Auswahl achten sollten:{" "}
+              <Link href="/blog/wohnungsfinder-anbieter-vergleich" className="inline-link">
+                Wohnungsfinder-Anbieter im Vergleich
+              </Link>
+              .
+            </p>
+          }
+        />
+        <div className="panel-body">
           <Faq items={faqs} />
         </div>
       </Section>

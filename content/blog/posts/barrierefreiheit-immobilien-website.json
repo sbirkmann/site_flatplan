@@ -1,0 +1,246 @@
+{
+  "slug": "barrierefreiheit-immobilien-website",
+  "title": "Barrierefreiheit auf der Immobilien-Website: Was das BFSG bedeutet",
+  "seoTitle": "Barrierefreiheit Immobilien-Website: BFSG im Vertrieb",
+  "description": "Barrierefreiheit auf der Immobilien-Website: wen das BFSG betrifft, typische Barrieren bei Wohnungsfindern und wie Listen, Formulare, Kontraste gelingen.",
+  "date": "2026-10-28",
+  "category": "Recht",
+  "keyword": "barrierefreiheit immobilien website",
+  "keywords": [
+    "bfsg immobilien",
+    "barrierefreie website",
+    "barrierefreiheitsstärkungsgesetz",
+    "wcag",
+    "screenreader",
+    "barrierefreie formulare"
+  ],
+  "image": "barrierefreiheit-immobilien-website.webp",
+  "imageAlt": "Hände an einem Laptop mit großer Schrift auf dem Bildschirm an einem hellen Küchentisch im Tageslicht",
+  "intro": "Barrierefreiheit auf der Immobilien-Website ist seit dem Barrierefreiheitsstärkungsgesetz (BFSG) auch im Vertrieb ein Thema. Seit dem 28. Juni 2025 gelten für bestimmte digitale Produkte und Dienstleistungen verbindliche Anforderungen an die Zugänglichkeit. Ob eine Projektwebseite oder ein Wohnungsfinder darunter fällt, ist nicht immer eindeutig. Unabhängig davon gilt: Eine barrierefreie Website erreicht mehr Interessenten, ist auf dem Smartphone leichter zu bedienen und wirkt professioneller.\n\nDieser Beitrag erklärt, was das BFSG regelt und wen es betrifft, welche Barrieren bei Wohnungsfindern typisch sind und wie Sie mit Listen und Filtern eine Alternative zur Fassadenansicht schaffen. Außerdem geht es um Kontraste, Tastaturbedienung, Screenreader und barrierearme Formulare.\n\nWichtig: Ob das BFSG auf Ihr Angebot anwendbar ist, hängt vom Einzelfall ab. Dieser Text ist keine Rechtsberatung, sondern eine praktische Orientierung.",
+  "takeaways": [
+    "Das BFSG gilt seit dem 28. Juni 2025 für bestimmte Produkte und Dienstleistungen gegenüber Verbrauchern, darunter Dienstleistungen im elektronischen Geschäftsverkehr.",
+    "Ob eine Projektwebseite darunter fällt, hängt unter anderem davon ab, ob online ein Vertrag mit Verbrauchern geschlossen werden kann; das sollte individuell geprüft werden.",
+    "Grafische Wohnungsfinder brauchen eine gleichwertige Alternative, etwa eine filterbare Liste.",
+    "Kontraste, Tastaturbedienung und Beschriftungen für Screenreader sind die wichtigsten technischen Hebel.",
+    "Barrierearme Formulare verbessern die Anfragequalität für alle Nutzer, nicht nur für Menschen mit Behinderung."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was das BFSG regelt und wen es betrifft",
+      "body": "Das **Barrierefreiheitsstärkungsgesetz** setzt die europäische Richtlinie (EU) 2019/882, bekannt als European Accessibility Act, in deutsches Recht um. Es verpflichtet Wirtschaftsakteure, bestimmte Produkte und Dienstleistungen barrierefrei anzubieten, wenn sie sich an Verbraucher richten. Dazu gehören unter anderem Bankdienstleistungen, E-Books, Telekommunikation und **Dienstleistungen im elektronischen Geschäftsverkehr**, also Angebote, bei denen Verbraucher über eine Webseite oder App einen Vertrag abschließen können.\n\nFür Bauträger und Makler stellt sich deshalb die Frage, ob ihre Webseite eine solche Dienstleistung ist. Eine reine Informationsseite über ein Projekt, auf der Interessenten Wohnungen ansehen und eine Anfrage stellen, unterscheidet sich von einem Onlineshop. Der Kaufvertrag über eine Immobilie wird ohnehin notariell beurkundet. Anders kann es aussehen, wenn online Verträge geschlossen werden, etwa kostenpflichtige Reservierungen oder Maklerverträge über ein Formular.\n\nAusgenommen sind bei Dienstleistungen Kleinstunternehmen mit weniger als zehn Beschäftigten und höchstens zwei Millionen Euro Jahresumsatz oder Jahresbilanzsumme. Die konkrete Einordnung Ihres Angebots sollten Sie rechtlich prüfen lassen. Den Gesetzestext finden Sie auf [gesetze-im-internet.de](https://www.gesetze-im-internet.de/bfsg/)."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Unabhängig vom Gesetz sinnvoll",
+      "body": "Auch wenn Ihre Projektwebseite nicht unter das BFSG fällt, lohnt sich Barrierefreiheit. Zu den Käufern von Neubauwohnungen gehören viele ältere Menschen, die gezielt barrierearm wohnen möchten. Wer schon die Website nicht bedienen kann, erfährt nichts von den barrierefreien Wohnungen im Projekt."
+    },
+    {
+      "type": "text",
+      "heading": "Anforderungen an eine barrierefreie Website",
+      "body": "Das BFSG und die zugehörige Verordnung verweisen für die technische Umsetzung auf harmonisierte Normen. In der Praxis ist das die europäische Norm EN 301 549, die für Webinhalte weitgehend auf die **Web Content Accessibility Guidelines (WCAG)** in der Stufe AA verweist. Die WCAG sind ein internationaler Standard des World Wide Web Consortium und nach vier Prinzipien gegliedert.\n\nInhalte müssen **wahrnehmbar** sein, etwa durch Textalternativen für Bilder und ausreichende Kontraste. Sie müssen **bedienbar** sein, zum Beispiel vollständig per Tastatur. Sie müssen **verständlich** sein, mit klarer Sprache und vorhersehbarem Verhalten. Und sie müssen **robust** sein, also mit unterschiedlichen Browsern und Hilfstechnologien wie Screenreadern funktionieren.\n\nZusätzlich verlangt das BFSG für erfasste Dienstleistungen eine Erklärung zur Barrierefreiheit, in der beschrieben wird, wie die Anforderungen erfüllt werden. Auch das spricht dafür, das Thema strukturiert anzugehen."
+    },
+    {
+      "type": "table",
+      "heading": "Typische Barrieren bei Wohnungsfindern",
+      "intro": "Interaktive Wohnungsfinder sind stark visuell. Die folgenden Probleme treten besonders häufig auf.",
+      "columns": [
+        "Barriere",
+        "Wer betroffen ist",
+        "Lösung"
+      ],
+      "rows": [
+        [
+          "Wohnungen nur per Mausklick auf der Fassade auswählbar",
+          "Tastatur- und Screenreader-Nutzer",
+          "Jede Wohnung per Tab erreichbar, alternative Liste"
+        ],
+        [
+          "Status nur über Farbe erkennbar",
+          "Menschen mit Farbsehschwäche",
+          "Status zusätzlich als Text oder Symbol"
+        ],
+        [
+          "Grundrisse als Bild ohne Beschreibung",
+          "Blinde und sehbehinderte Menschen",
+          "Textalternative mit Zimmern, Flächen, Ausrichtung"
+        ],
+        [
+          "Tooltips nur beim Überfahren mit der Maus",
+          "Touch- und Tastaturnutzer",
+          "Informationen nach Klick oder Fokus anzeigen"
+        ],
+        [
+          "Geringer Kontrast von Text auf Renderings",
+          "Sehbehinderte und ältere Menschen",
+          "Text auf ruhigem Hintergrund, Kontrast prüfen"
+        ],
+        [
+          "Formularfelder ohne Beschriftung",
+          "Screenreader-Nutzer",
+          "Sichtbare, verknüpfte Labels"
+        ],
+        [
+          "Rundgang ohne Bedienung per Tastatur",
+          "Tastaturnutzer",
+          "Steuerung per Pfeiltasten, alternative Bildergalerie"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Alternativen zur Fassadenansicht: Listen und Filter",
+      "body": "Die Fassaden- oder 3D-Ansicht ist für viele Interessenten der attraktivste Einstieg in ein Projekt. Für Menschen, die nicht sehen oder keine Maus nutzen können, ist sie dagegen schwer zugänglich. Die wichtigste Maßnahme für einen barrierearmen Wohnungsfinder ist deshalb eine **gleichwertige Listenansicht**, die alle Wohnungen mit ihren Eckdaten enthält.\n\nEine gute Liste ist als echte Tabelle aufgebaut, mit Spaltenüberschriften für Wohnungsnummer, Etage, Zimmer, Fläche, Ausrichtung, Freifläche, Preis und Status. Screenreader können solche Tabellen Zeile für Zeile vorlesen und die Spaltenüberschrift jeweils mitnennen. Die Liste sollte sich sortieren und filtern lassen, etwa nach Zimmerzahl, Preis oder nur freien Einheiten.\n\nFilter selbst müssen ebenfalls barrierearm sein: als echte Formularelemente mit Beschriftung, per Tastatur bedienbar, und mit einer Rückmeldung, wie viele Wohnungen dem Filter entsprechen. Ein Hinweis wie „12 Wohnungen gefunden“, den Screenreader automatisch ansagen, macht den Unterschied. Mehr zur Darstellung je Geschoss lesen Sie im Beitrag [Etagenplan online darstellen](/blog/etagenplan-online-darstellen)."
+    },
+    {
+      "type": "compare",
+      "heading": "Wohnungsfinder ohne und mit barrierearmer Alternative",
+      "left": {
+        "title": "Nur grafisch",
+        "items": [
+          "Auswahl ausschließlich per Klick auf die Fassade",
+          "Status nur in Grün und Rot",
+          "Grundriss als Bild ohne Text",
+          "Filter als Bildknöpfe ohne Beschriftung",
+          "Kein sichtbarer Tastaturfokus"
+        ]
+      },
+      "right": {
+        "title": "Barrierearm ergänzt",
+        "items": [
+          "Fassade plus sortier- und filterbare Liste",
+          "Status als Farbe, Text und Symbol",
+          "Grundriss mit Textbeschreibung der Räume",
+          "Filter als beschriftete Formularelemente",
+          "Deutlich sichtbarer Fokus bei Tastaturbedienung"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Kontraste, Tastatur und Screenreader",
+      "body": "**Kontraste** sind der häufigste und am leichtesten zu behebende Mangel. Die WCAG verlangen für normalen Text ein Kontrastverhältnis von mindestens 4,5:1 zum Hintergrund, für großen Text 3:1. Heller grauer Text auf Weiß oder weißer Text auf einem hellen Rendering erfüllt das oft nicht. Kostenlose Kontrastprüfer im Browser zeigen schnell, wo nachgebessert werden muss.\n\n**Tastaturbedienung** bedeutet, dass alle Funktionen ohne Maus erreichbar sind: mit der Tabulatortaste von Element zu Element, mit Enter oder Leertaste zum Auslösen, mit Escape zum Schließen von Fenstern. Der aktuelle Fokus muss sichtbar sein, etwa durch einen deutlichen Rahmen. Testen Sie Ihre Seite einmal komplett ohne Maus, das zeigt die meisten Probleme in wenigen Minuten.\n\n**Screenreader** lesen den Inhalt einer Seite vor. Damit das funktioniert, braucht jedes Bild einen Alternativtext, jede Schaltfläche eine verständliche Bezeichnung und jede Seite eine logische Überschriftenstruktur. Ein Knopf mit Herz-Symbol sollte als „Wohnung 2.04 merken“ vorgelesen werden, nicht als „Schaltfläche“. Grundrisse brauchen eine kurze Beschreibung der Räume und Flächen.\n\nAuch Bewegung und Animation verdienen Aufmerksamkeit. Automatisch drehende 3D-Modelle, Videos im Hintergrund oder blinkende Hinweise können Menschen mit Konzentrations- oder Gleichgewichtsstörungen belasten. Bieten Sie eine Möglichkeit, Bewegung anzuhalten, und berücksichtigen Sie die Systemeinstellung für reduzierte Bewegung, die viele Betriebssysteme anbieten."
+    },
+    {
+      "type": "checklist",
+      "heading": "Schnelltest für Ihre Immobilien-Website",
+      "items": [
+        "Gesamte Seite ohne Maus bedienbar, Fokus immer sichtbar",
+        "Alle Wohnungen auch über eine Liste erreichbar",
+        "Status nicht nur über Farbe erkennbar",
+        "Kontrast von Text mindestens 4,5:1",
+        "Alternativtexte für Renderings, Grundrisse und Symbole",
+        "Logische Überschriftenstruktur",
+        "Formularfelder mit sichtbaren Beschriftungen",
+        "Fehlermeldungen als Text, nicht nur rote Rahmen",
+        "Seite bei 200 Prozent Zoom ohne Informationsverlust nutzbar",
+        "Videos mit Untertiteln, Rundgang mit Tastatursteuerung oder Alternative"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Barrierefreie Formulare für Anfragen und Exposés",
+      "body": "Das Anfrageformular ist der wichtigste Punkt jeder Projektwebseite, denn hier wird aus einem Besucher ein Kontakt. Barrieren an dieser Stelle kosten direkt Anfragen. Jedes Feld braucht eine sichtbare Beschriftung, die technisch mit dem Feld verknüpft ist. Platzhaltertext im Feld ersetzt keine Beschriftung, weil er beim Tippen verschwindet und oft zu schwachen Kontrast hat.\n\nPflichtfelder sollten als solche gekennzeichnet sein, nicht nur durch ein Sternchen, sondern auch im Text. Fehlermeldungen müssen konkret sagen, was falsch ist, etwa „Bitte geben Sie eine gültige E-Mail-Adresse ein“, und direkt beim Feld stehen. Screenreader sollten die Meldung automatisch ansagen.\n\nVerzichten Sie auf visuelle Captchas, die viele Menschen nicht lösen können. Es gibt barrierearme Alternativen zum Schutz vor Spam, etwa unsichtbare Prüfungen im Hintergrund. Halten Sie das Formular kurz: Name, E-Mail, optional Telefon und Nachricht, die Wohnungsnummer am besten automatisch vorbelegt. Wie Sie den Exposé-Versand mit Bestätigung aufsetzen, beschreibt der Beitrag [Double-Opt-in beim Exposé](/blog/double-opt-in-expose)."
+    },
+    {
+      "type": "steps",
+      "heading": "So gehen Sie die Barrierefreiheit Ihrer Immobilien-Website an",
+      "intro": "Ein strukturiertes Vorgehen spart Aufwand und schafft Klarheit, auch gegenüber Agentur und Software-Anbieter.",
+      "items": [
+        {
+          "title": "Anwendbarkeit prüfen",
+          "text": "Klären Sie mit Ihrer Rechtsberatung, ob Ihr Angebot unter das BFSG fällt, etwa wegen online abschließbarer Verträge."
+        },
+        {
+          "title": "Bestandsaufnahme",
+          "text": "Testen Sie die wichtigsten Seiten mit Tastatur, Kontrastprüfer und einem Screenreader. Automatische Prüfwerkzeuge helfen, finden aber nicht alle Probleme."
+        },
+        {
+          "title": "Prioritäten setzen",
+          "text": "Beginnen Sie mit Wohnungsübersicht, Wohnungsdetail und Anfrageformular, denn dort entsteht der Kontakt."
+        },
+        {
+          "title": "Anbieter einbeziehen",
+          "text": "Fragen Sie Ihren Wohnungsfinder-Anbieter nach Listenansicht, Tastaturbedienung und Screenreader-Unterstützung."
+        },
+        {
+          "title": "Inhalte nachpflegen",
+          "text": "Ergänzen Sie Alternativtexte, Grundrissbeschreibungen und klare Formulierungen in allen Texten."
+        },
+        {
+          "title": "Erklärung und Feedback",
+          "text": "Veröffentlichen Sie, falls erforderlich, eine Erklärung zur Barrierefreiheit und bieten Sie einen Kontaktweg für Hinweise auf Barrieren an."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Wer von einer barrierefreien Website profitiert",
+      "items": [
+        {
+          "title": "Ältere Käufer",
+          "text": "Größere Schrift, gute Kontraste und klare Bedienung helfen bei nachlassender Sehkraft und Feinmotorik."
+        },
+        {
+          "title": "Menschen mit Behinderung",
+          "text": "Screenreader- und Tastaturnutzer können Wohnungen selbstständig vergleichen und anfragen."
+        },
+        {
+          "title": "Mobile Nutzer",
+          "text": "Große Tippflächen, klare Struktur und Texte statt Hover-Effekte verbessern die Bedienung auf dem Smartphone."
+        },
+        {
+          "title": "Vertrieb",
+          "text": "Klare Formulare und Listen führen zu vollständigeren Anfragen mit Wohnungsnummer und weniger Rückfragen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Barrierefreiheit beim Wohnungsfinder in der Praxis",
+      "body": "Bei der Auswahl eines Wohnungsfinders lohnt es sich, Barrierefreiheit von Anfang an als Kriterium aufzunehmen. Fragen Sie nach einer Listenansicht mit Filtern, nach Tastaturbedienung der grafischen Ansichten, nach Textalternativen für Grundrisse und nach dem Stand der Umsetzung im Vergleich zu den WCAG.\n\nIn flatplan.de stehen neben der Fassade und der 3D-Ansicht ein Etagenplan sowie Filter und Merkliste zur Verfügung, und Anfragen werden mit Wohnungsnummer übermittelt. Einen Überblick über die Ansichten finden Sie unter [Funktionen](/features). Wie die verschiedenen Ansichten zusammenspielen, erklärt der Beitrag [Was ist ein interaktiver Wohnungsfinder?](/blog/interaktiver-wohnungsfinder-was-ist-das). Für Makler mit mehreren Projekten lohnt ein Blick auf [Immobilienmakler](/branchen/immobilienmakler)."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Hinweis: individuelle Prüfung",
+      "body": "Ob und in welchem Umfang das BFSG auf Ihre Projektwebseite oder Ihren Wohnungsfinder anwendbar ist, hängt von Ihrem konkreten Angebot und Ihrem Unternehmen ab. Dieser Beitrag ist keine Rechtsberatung. Lassen Sie die Anwendbarkeit und die notwendigen Maßnahmen von einer spezialisierten Kanzlei oder Fachstelle prüfen."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gilt das BFSG für jede Immobilien-Website?",
+      "a": "Nicht automatisch. Das BFSG erfasst unter anderem Dienstleistungen im elektronischen Geschäftsverkehr gegenüber Verbrauchern. Ob eine Projektwebseite darunter fällt, hängt vor allem davon ab, ob online Verträge geschlossen werden. Das sollte individuell geprüft werden."
+    },
+    {
+      "q": "Seit wann gilt das BFSG?",
+      "a": "Die Anforderungen gelten seit dem 28. Juni 2025. Für bestimmte bestehende Produkte und Verträge gibt es Übergangsregelungen."
+    },
+    {
+      "q": "Sind kleine Maklerbüros ausgenommen?",
+      "a": "Für Dienstleistungen gilt eine Ausnahme für Kleinstunternehmen mit weniger als zehn Beschäftigten und höchstens zwei Millionen Euro Jahresumsatz oder Jahresbilanzsumme. Barrierefreiheit bleibt trotzdem sinnvoll."
+    },
+    {
+      "q": "Welcher Standard gilt für barrierefreie Websites?",
+      "a": "In der Praxis wird die europäische Norm EN 301 549 herangezogen, die für Webinhalte auf die WCAG in der Stufe AA verweist."
+    },
+    {
+      "q": "Wie mache ich eine 3D-Fassadenansicht barrierefrei?",
+      "a": "Die Fassade selbst lässt sich nur begrenzt barrierefrei gestalten. Entscheidend ist eine gleichwertige Alternative, etwa eine filterbare Liste aller Wohnungen, sowie Tastaturbedienung und Beschriftungen für die klickbaren Flächen."
+    },
+    {
+      "q": "Reicht ein automatisches Prüfwerkzeug?",
+      "a": "Nein. Automatische Werkzeuge finden viele technische Fehler wie fehlende Alternativtexte oder schwache Kontraste, aber nicht alle Probleme. Ein manueller Test mit Tastatur und Screenreader gehört dazu."
+    }
+  ],
+  "related": [
+    "etagenplan-online-darstellen",
+    "interaktiver-wohnungsfinder-was-ist-das",
+    "projektwebseite-neubau"
+  ],
+  "cta": {
+    "title": "Wohnungen auf mehreren Wegen finden",
+    "text": "flatplan.de bietet neben Fassade und 3D-Ansicht einen Etagenplan sowie Filter und Merkliste. So finden Interessenten ihre Wohnung auf dem Weg, der für sie passt."
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "slug": "preisstrategie-neubau",
+  "title": "Preisstrategie im Neubau: Preise je Wohnung, Etage und Ausrichtung",
+  "seoTitle": "Preisstrategie Neubau: Preisliste richtig aufbauen",
+  "description": "Preisstrategie im Neubau: Wie Bauträger Grundpreis, Etagenzuschlag und Lagefaktoren je Wohnung festlegen und Preise anpassen, ohne Vertrauen zu verlieren.",
+  "date": "2026-05-05",
+  "category": "Vertrieb",
+  "keyword": "preisstrategie neubau",
+  "keywords": [
+    "preisliste neubau",
+    "preisgestaltung bauträger",
+    "etagenzuschlag",
+    "preisstaffelung wohnungen",
+    "quadratmeterpreis neubau",
+    "preisanpassung vorverkauf"
+  ],
+  "image": "preisstrategie-neubau.webp",
+  "imageAlt": "Nahaufnahme eines Architekturmodells eines Wohnblocks, auf dem Sonnenlicht Schatten über die Balkone wirft",
+  "intro": "Eine durchdachte Preisstrategie im Neubau entscheidet darüber, ob ein Projekt gleichmäßig abverkauft wird oder ob am Ende einzelne Wohnungen monatelang liegen bleiben. Ein einheitlicher Quadratmeterpreis für alle Einheiten ist einfach, bildet aber die tatsächlichen Unterschiede zwischen Wohnungen nicht ab.\n\nDie Penthousewohnung mit Südwestterrasse und die Erdgeschosswohnung zur Straße unterscheiden sich in Nachfrage und Zahlungsbereitschaft deutlich. Eine gute Preisliste übersetzt diese Unterschiede in nachvollziehbare Zu- und Abschläge.\n\nDieser Artikel zeigt, wie Bauträger und Projektentwickler Preise je Wohnung systematisch aufbauen, wie sie über die Vertriebsphasen staffeln, wie sie Preise anpassen, ohne Käufer zu verärgern, und welche Nachfragesignale dabei helfen.",
+  "takeaways": [
+    "Ausgangspunkt ist ein Grundpreis je Quadratmeter, der aus Kalkulation und Marktvergleich abgeleitet wird.",
+    "Etage, Ausrichtung, Aussicht, Freiflächen und Grundrissqualität werden als nachvollziehbare Zu- und Abschläge abgebildet.",
+    "Preisstufen über die Vertriebsphasen belohnen frühe Käufer und schützen die Marge, wenn sie offen kommuniziert werden.",
+    "Preisanpassungen funktionieren am besten gezielt bei einzelnen Einheiten, nicht pauschal über das ganze Projekt.",
+    "Anfragen je Wohnung sind das schnellste Signal, ob eine Preisstaffelung zur Nachfrage passt. Werten Sie sie nach den ersten Wochen systematisch aus."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Warum eine Preisstrategie im Neubau mehr ist als ein Quadratmeterpreis",
+      "body": "In der Kalkulation eines Projektentwicklers steht ein durchschnittlicher Verkaufspreis je Quadratmeter, der Grundstück, Baukosten, Nebenkosten, Finanzierung und Marge deckt. Dieser Durchschnitt ist eine Zielgröße für das Gesamtprojekt, aber keine sinnvolle Preisliste.\n\nKäufer vergleichen Wohnungen untereinander. Wenn zwei gleich große Wohnungen gleich viel kosten, die eine aber im dritten Obergeschoss mit Blick ins Grüne liegt und die andere im Erdgeschoss zur Straße, ist die Entscheidung schnell gefallen. Die eine Wohnung ist nach Tagen verkauft, die andere bleibt liegen.\n\nDie Aufgabe der Preisgestaltung beim Bauträger ist deshalb, den Durchschnitt so auf die Einheiten zu verteilen, dass alle Wohnungen im Verhältnis ihrer Qualität bepreist sind. Ziel ist ein gleichmäßiger Abverkauf, bei dem die Summe aller Einzelpreise das kalkulierte Erlösziel erreicht."
+    },
+    {
+      "type": "table",
+      "heading": "Grundpreis, Etagenzuschlag und Lagefaktoren",
+      "intro": "Ein bewährtes Vorgehen ist ein Punkte- oder Faktorenmodell. Jede Wohnung erhält ausgehend vom Grundpreis Zu- oder Abschläge für bestimmte Merkmale. Die Werte in der Tabelle sind ein Beispiel zur Veranschaulichung und müssen für jedes Projekt und jeden Markt eigens festgelegt werden.",
+      "columns": [
+        "Merkmal",
+        "Typische Wirkung",
+        "Beispiel für Zu- oder Abschlag"
+      ],
+      "rows": [
+        [
+          "Etage",
+          "höhere Etagen meist gefragter, Erdgeschoss oft mit Abschlag",
+          "Beispiel: EG −3 %, je OG +1 bis +2 %"
+        ],
+        [
+          "Dachgeschoss / Penthouse",
+          "deutlich höhere Zahlungsbereitschaft bei Terrasse und Aussicht",
+          "Beispiel: +8 bis +15 %"
+        ],
+        [
+          "Ausrichtung",
+          "Süd und West beliebter als Nord",
+          "Beispiel: Nord −2 %, Südwest +3 %"
+        ],
+        [
+          "Aussicht",
+          "Grün, Wasser oder Weitblick erhöhen den Wert",
+          "Beispiel: +2 bis +5 %"
+        ],
+        [
+          "Lärmseite",
+          "Straße oder Gewerbe mindern die Attraktivität",
+          "Beispiel: −2 bis −4 %"
+        ],
+        [
+          "Freifläche",
+          "Garten, Balkon, Terrasse anteilig bewertet",
+          "Beispiel: Garten mit eigener Pauschale"
+        ],
+        [
+          "Grundrissqualität",
+          "effiziente Grundrisse, Durchwohnen, gute Möblierbarkeit",
+          "Beispiel: ±1 bis 2 %"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Den Etagenzuschlag sinnvoll bemessen",
+      "body": "Der **Etagenzuschlag** ist der bekannteste Baustein der Preisstaffelung von Wohnungen. Er spiegelt wider, dass höher gelegene Wohnungen in der Regel mehr Licht, mehr Ruhe und bessere Aussicht bieten. Wie stark der Effekt ist, hängt aber vom Gebäude ab.\n\nIn einem viergeschossigen Haus in einer ruhigen Wohnstraße ist der Unterschied zwischen erstem und drittem Obergeschoss oft gering. In einem höheren Gebäude an einer stark befahrenen Straße oder mit freiem Blick ab einer bestimmten Höhe kann er deutlich größer ausfallen.\n\nDas Erdgeschoss ist ein Sonderfall. Mit eigenem Garten kann es für Familien sehr attraktiv sein und einen Abschlag ganz oder teilweise ausgleichen. Ohne Garten und zur Straße hin ist es häufig die am schwersten verkäufliche Lage im Haus. Prüfen Sie deshalb jede Erdgeschosswohnung einzeln, statt einen pauschalen Wert anzusetzen."
+    },
+    {
+      "type": "text",
+      "heading": "Ausrichtung, Aussicht und Besonnung im Preis",
+      "body": "Ausrichtung und Besonnung sind für Käufer schwer greifbar, solange das Gebäude nicht steht. In der Preisliste erscheinen sie als Zuschlag, aber viele Interessenten können nicht einschätzen, ob eine Westausrichtung im Winter tatsächlich Abendsonne im Wohnzimmer bedeutet.\n\nHier hilft Visualisierung. Eine Sonnenstand-Simulation zeigt für jede Wohnung, wie das Licht im Tages- und Jahresverlauf fällt. Das macht den Aufpreis nachvollziehbar und reduziert Diskussionen im Verkaufsgespräch. Gleichzeitig gilt: Eine Simulation ist eine Visualisierung und keine vertragliche Zusage über Besonnungsdauer.\n\nAuch Aussicht lässt sich zeigen, etwa über einen 360°-Rundgang mit Blick aus dem Fenster oder über Renderings aus der passenden Höhe. Wer den Zuschlag begründen kann, verkauft ihn leichter."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Preise mit der Summe abgleichen",
+      "body": "Nachdem alle Zu- und Abschläge vergeben sind, addieren Sie die Einzelpreise und vergleichen das Ergebnis mit dem Erlösziel aus der Kalkulation. Liegt die Summe darunter, passen Sie den Grundpreis an, nicht die einzelnen Faktoren. So bleibt das Verhältnis der Wohnungen zueinander stabil."
+    },
+    {
+      "type": "steps",
+      "heading": "Preisstufen über die Vertriebsphasen",
+      "intro": "Viele Bauträger staffeln Preise nicht nur nach Wohnung, sondern auch nach Zeitpunkt. Frühe Käufer tragen mehr Risiko, weil das Gebäude noch nicht steht, und werden dafür mit besseren Konditionen belohnt.",
+      "items": [
+        {
+          "title": "Pre-Launch und Warteliste",
+          "text": "Kontakte aus der Warteliste erhalten zuerst Zugang zur Preisliste. Oft gelten hier die Einstiegspreise, die öffentlich als solche kommuniziert werden."
+        },
+        {
+          "title": "Vertriebsstart",
+          "text": "Mit dem öffentlichen Launch gilt die reguläre Preisliste. Ziel dieser Phase ist ein spürbarer Verkaufsfortschritt für die Bank."
+        },
+        {
+          "title": "Nach Baubeginn",
+          "text": "Sobald das Projekt sichtbar wächst und ein Teil verkauft ist, sinkt das wahrgenommene Risiko. Eine moderate Preisanhebung für die verbleibenden Einheiten ist hier häufig vertretbar."
+        },
+        {
+          "title": "Restvermarktung",
+          "text": "Gegen Ende bleiben oft einzelne schwerer verkäufliche Einheiten. Jetzt sind gezielte Maßnahmen gefragt, etwa Ausstattungspakete oder ein Stellplatz inklusive, statt pauschaler Rabatte."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "Preise anpassen ohne Vertrauensverlust",
+      "left": {
+        "title": "Riskante Preisanpassung",
+        "items": [
+          "Pauschale Preissenkung für alle Einheiten",
+          "Stillschweigende Änderung, alte PDF-Listen im Umlauf",
+          "Frühe Käufer erfahren aus dem Bekanntenkreis von Rabatten",
+          "Preise ändern sich mehrfach ohne erkennbaren Grund",
+          "Vertriebspartner kennen den aktuellen Stand nicht"
+        ]
+      },
+      "right": {
+        "title": "Nachvollziehbare Preisanpassung",
+        "items": [
+          "Gezielte Anpassung einzelner Wohnungen mit klarer Begründung",
+          "Eine zentrale Online-Preisliste, alte Stände sind nicht mehr abrufbar",
+          "Preisstufen werden vorab als Phasen kommuniziert",
+          "Wenige, geplante Anpassungstermine statt laufender Änderungen",
+          "Alle Partner sehen sofort denselben Preis"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Rabatte wirken nach",
+      "body": "Eine öffentlich sichtbare Preissenkung kann bei Käufern, die bereits beurkundet haben, Unmut auslösen und spätere Verkäufe erschweren, weil Interessenten auf weitere Senkungen warten. Prüfen Sie Alternativen wie Ausstattungsoptionen oder Stellplatzpakete, bevor Sie den Preis selbst senken."
+    },
+    {
+      "type": "table",
+      "heading": "Preisliste im Neubau: online oder als PDF?",
+      "intro": "Die klassische Preisliste als PDF hat sich lange bewährt, stößt im Vorverkauf aber an Grenzen. Die Gegenüberstellung zeigt die wichtigsten Unterschiede.",
+      "columns": [
+        "Kriterium",
+        "PDF-Preisliste",
+        "Online-Preisliste mit Live-Status"
+      ],
+      "rows": [
+        [
+          "Aktualität",
+          "Stand zum Zeitpunkt des Exports",
+          "immer aktueller Preis und Status"
+        ],
+        [
+          "Versionen",
+          "mehrere Versionen im Umlauf",
+          "eine zentrale Quelle"
+        ],
+        [
+          "Status frei/reserviert/verkauft",
+          "muss manuell gepflegt und neu verteilt werden",
+          "ändert sich sofort für alle"
+        ],
+        [
+          "Verbindung zu Grundriss und Lage",
+          "meist getrennte Dokumente",
+          "direkt mit Fassade, Etagenplan und Grundriss verknüpft"
+        ],
+        [
+          "Weitergabe an Partner",
+          "per E-Mail, unkontrolliert",
+          "gemeinsamer Zugriff, bei Bedarf Export als CSV oder Excel"
+        ],
+        [
+          "Auswertbarkeit",
+          "keine Daten zur Nutzung",
+          "Anfragen je Wohnung messbar"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Stellplätze, Keller und Sonderwünsche in der Preisliste",
+      "body": "Neben den Wohnungen gehören Tiefgaragenstellplätze, Außenstellplätze, Kellerräume und gegebenenfalls Hobbyräume in die Preisliste. Sie werden oft getrennt bepreist und sind ein wichtiger Teil des Gesamterlöses. Gleichzeitig sind sie ein Steuerungsinstrument: Ein Stellplatz kann bei einer schwer verkäuflichen Wohnung als Paket angeboten werden, statt den Wohnungspreis zu senken.\n\nLegen Sie früh fest, ob Stellplätze nur zusammen mit einer Wohnung oder auch einzeln verkauft werden. Werden zu Beginn alle Stellplätze an die ersten Käufer vergeben, fehlen sie später als Argument für die übrigen Einheiten. Bei Kapitalanlegern, die oft keinen Stellplatz benötigen, kann eine flexible Regel den Abverkauf erleichtern.\n\nSonderwünsche und Ausstattungsoptionen, etwa hochwertigere Böden oder eine erweiterte Elektroausstattung, sollten mit festen Preisen und Fristen kommuniziert werden. Das schafft Klarheit für Käufer und schützt den Bauablauf. Wie sich Preisliste, Status und Anfragen im Alltag zusammenführen lassen, zeigen wir auf der Seite zum [Neubauvertrieb](/use-cases/neubauvertrieb)."
+    },
+    {
+      "type": "text",
+      "heading": "Nachfrage-Signale aus Anfragen je Wohnung auswerten",
+      "body": "Die beste Grundlage für die Feinsteuerung der Preisstrategie im Neubau sind echte Daten aus dem Vertrieb. Wenn jede Anfrage eine Wohnungsnummer enthält, sehen Sie nach wenigen Wochen, welche Einheiten stark und welche kaum nachgefragt werden.\n\nSo lesen Sie die Signale:\n\n- **Viele Anfragen, schnelle Reservierung:** Preis eher zu niedrig angesetzt. Bei vergleichbaren Wohnungen im selben Strang kann ein leichter Zuschlag sinnvoll sein.\n- **Viele Anfragen, keine Reservierung:** Interesse ist da, aber etwas überzeugt nicht. Oft sind es Preis, Grundriss oder offene Fragen zur Ausstattung.\n- **Kaum Anfragen:** Die Wohnung wird übersehen oder wirkt unattraktiv. Prüfen Sie Darstellung, Bilder und Preis im Verhältnis zu Nachbarwohnungen.\n\nIn flatplan.de werden Anfragen mit Wohnungsnummer erfasst und im Dashboard ausgewertet. Zusammen mit der UTM-Auswertung sehen Sie, aus welchem Kanal die Nachfrage für bestimmte Wohnungstypen kommt."
+    },
+    {
+      "type": "text",
+      "heading": "Preisstaffelung für Projektentwickler: Unterlagen und Abstimmung",
+      "body": "Die Preisliste ist nicht nur ein Vertriebsdokument. Sie fließt in Gespräche mit der finanzierenden Bank, in Exposés und in die Unterlagen für Käufer und deren Finanzierungsberater. Jede Änderung muss deshalb überall nachgezogen werden.\n\nEin digitales [Exposé je Wohnung](/funktionen/pdf-expose), das Preis und Eckdaten direkt aus dem aktuellen Bestand zieht, verhindert widersprüchliche Angaben. Für [Projektentwickler](/branchen/projektentwicklung) mit mehreren Bauabschnitten lohnt es sich zudem, die Preislogik als festes Modell zu dokumentieren, damit spätere Abschnitte konsistent bepreist werden.\n\nWer die Preisstaffelung sauber aufbaut, kann sie im Bankgespräch erklären. Wie die Preisstrategie die Vorverkaufsquote beeinflusst, beschreibt unser Beitrag [Vorverkaufsquote steigern](/blog/vorverkaufsquote-steigern)."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste für die Preisgestaltung beim Bauträger",
+      "items": [
+        "Erlösziel und durchschnittlichen Quadratmeterpreis aus der Kalkulation ableiten",
+        "Vergleichsprojekte in der Umgebung erfassen und einordnen",
+        "Faktorenmodell für Etage, Ausrichtung, Aussicht, Lärm, Freifläche und Grundriss festlegen",
+        "Jede Erdgeschoss- und Dachgeschosswohnung einzeln prüfen",
+        "Summe der Einzelpreise mit dem Erlösziel abgleichen und Grundpreis justieren",
+        "Preisstufen für Vertriebsphasen definieren und vorab kommunizieren",
+        "Eine zentrale Online-Preisliste als einzige gültige Quelle festlegen",
+        "Termine für die Auswertung der Anfragen je Wohnung einplanen",
+        "Regeln für Preisanpassungen und Freigaben im Team festhalten"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie hoch ist ein üblicher Etagenzuschlag im Neubau?",
+      "a": "Einen festen Wert gibt es nicht. Er hängt von Gebäudehöhe, Lage, Aussicht und Lärmsituation ab. In vielen Projekten liegen die Zuschläge je Geschoss im niedrigen einstelligen Prozentbereich, Dachgeschosse mit Terrasse deutlich darüber. Die Beispiele in diesem Artikel dienen nur der Veranschaulichung."
+    },
+    {
+      "q": "Sollte der Bauträger Preise während des Vorverkaufs anheben?",
+      "a": "Eine geplante, vorab kommunizierte Anhebung nach Baubeginn oder nach einem bestimmten Verkaufsstand ist verbreitet. Wichtig ist, dass sie nachvollziehbar ist und nicht willkürlich wirkt."
+    },
+    {
+      "q": "Was tun, wenn einzelne Wohnungen nicht verkauft werden?",
+      "a": "Zuerst prüfen, ob die Wohnung gut sichtbar dargestellt ist und welche Fragen Interessenten haben. Erst danach über gezielte Preis- oder Ausstattungsanpassungen für genau diese Einheit nachdenken."
+    },
+    {
+      "q": "Brauchen Kapitalanleger eine eigene Preisstrategie?",
+      "a": "Kapitalanleger bewerten Wohnungen eher nach erzielbarer Miete im Verhältnis zum Kaufpreis als nach Aussicht oder Etage. Kleine, effiziente Wohnungen sind für sie oft interessanter. Eine eigene Preisliste ist meist nicht nötig, wohl aber eine eigene Ansprache mit den für Anleger relevanten Eckdaten."
+    },
+    {
+      "q": "Ist eine PDF-Preisliste noch zeitgemäß?",
+      "a": "Als Exportformat für Bank oder Notar ja. Als Vertriebsinstrument ist sie fehleranfällig, weil Status und Preise sich ändern. Eine Online-Preisliste mit Live-Status ist die verlässlichere Hauptquelle."
+    },
+    {
+      "q": "Wie fließt die Besonnung in den Preis ein?",
+      "a": "Meist über einen Zuschlag für Süd- oder Westausrichtung. Eine Sonnenstand-Simulation hilft, den Zuschlag gegenüber Käufern verständlich zu machen, ist aber keine vertragliche Zusage."
+    },
+    {
+      "q": "Wie werden Stellplätze im Neubau bepreist?",
+      "a": "Meist getrennt von der Wohnung, mit eigenen Preisen für Tiefgarage und Außenstellplatz. Ob Stellplätze nur mit Wohnung oder auch einzeln verkauft werden, sollte vor dem Vertriebsstart festgelegt werden, weil sie später als Verhandlungsbaustein dienen können."
+    }
+  ],
+  "related": [
+    "vorverkaufsquote-steigern",
+    "pdf-preisliste-ersetzen",
+    "sonnenstand-simulation-wohnung"
+  ],
+  "cta": {
+    "title": "Preisliste mit Live-Status",
+    "text": "Pflegen Sie Preise und Verfügbarkeiten an einer Stelle, sehen Sie Anfragen je Wohnung und exportieren Sie die Preisliste bei Bedarf als CSV oder Excel. Sprechen Sie uns an."
+  }
+}

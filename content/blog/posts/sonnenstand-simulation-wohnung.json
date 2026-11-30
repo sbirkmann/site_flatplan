@@ -1,0 +1,240 @@
+{
+  "slug": "sonnenstand-simulation-wohnung",
+  "title": "Sonnenstand-Simulation: Warum Käufer die Besonnung sehen wollen",
+  "seoTitle": "Sonnenstand-Simulation für Neubauwohnungen",
+  "description": "Eine Sonnenstand-Simulation zeigt Besonnung und Schattenwurf jeder Wohnung vor Baubeginn. Was sie leistet, wo ihre Grenzen liegen und wie Sie sie nutzen.",
+  "date": "2026-09-09",
+  "category": "Visualisierung",
+  "keyword": "sonnenstand simulation",
+  "keywords": [
+    "schattenwurf simulation",
+    "besonnung wohnung",
+    "verschattung neubau",
+    "sonnenstand simulation wohnung",
+    "welche wohnung bekommt am meisten sonne",
+    "ausrichtung balkon"
+  ],
+  "image": "sonnenstand-simulation-wohnung.webp",
+  "imageAlt": "Fassade eines Wohnhauses mit Balkonen und einer scharfen diagonalen Schattenlinie in der Nachmittagssonne",
+  "intro": "Eine Sonnenstand-Simulation zeigt, wann und wie lange die Sonne auf eine Fassade, einen Balkon oder in ein Wohnzimmer scheint. Für Käufer einer Neubauwohnung ist das eine der wichtigsten Fragen überhaupt, denn Licht lässt sich nach dem Einzug nicht mehr ändern. Gleichzeitig ist sie vor Baubeginn kaum zu beantworten: Das Gebäude steht noch nicht, die Nachbarbebauung wirft heute andere Schatten als morgen.\n\nIm Beratungsgespräch werden dann Himmelsrichtungen genannt und Hände in die Luft gehalten. Das überzeugt selten. Eine Schattenwurf-Simulation auf Basis eines 3D-Modells macht die Besonnung der Wohnung dagegen sichtbar, für jede Tageszeit und jede Jahreszeit.\n\nDieser Beitrag erklärt, was eine Sonnenstand-Simulation zeigt, wo die Grenzen einer geometrischen Simulation gegenüber einem Gutachten liegen, wie Besonnung als Verkaufsargument wirkt und welche Fragen Käufer typischerweise stellen.",
+  "takeaways": [
+    "Käufer fragen fast immer nach Licht: Ausrichtung des Balkons, Sonne am Abend, Verschattung im Winter.",
+    "Eine Sonnenstand-Simulation berechnet den Sonnenverlauf für Ort, Datum und Uhrzeit und zeigt den Schattenwurf am 3D-Modell.",
+    "Sie ist ein Veranschaulichungswerkzeug, kein Besonnungs- oder Verschattungsgutachten.",
+    "Besonnung ist ein nachvollziehbarer Grund für Preisunterschiede innerhalb eines Projekts.",
+    "Am besten wirkt die Simulation direkt auf der Fassade im Wohnungsfinder, bezogen auf die konkrete Wohnung."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Die Frage nach Licht: Balkon, Ausrichtung, Jahreszeit",
+      "body": "Wer eine Wohnung kauft, kauft auch ihr Licht. Ein Südbalkon im dritten Obergeschoss hat einen anderen Wert als ein Nordbalkon im Erdgeschoss hinter einer Baumreihe. Käufer wissen das intuitiv, auch wenn sie es nicht immer formulieren.\n\nDie Fragen, die im Vertrieb immer wieder kommen, lauten etwa so:\n\n- Hat der Balkon abends noch Sonne, wenn ich von der Arbeit komme?\n- Wie hell ist das Wohnzimmer im Dezember?\n- Verschattet das Nachbargebäude die unteren Geschosse?\n- Welche Wohnung bekommt am meisten Sonne?\n- Wird das Schlafzimmer morgens direkt beschienen?\n\nDie Himmelsrichtung allein beantwortet diese Fragen nur grob. Ein Westbalkon hat im Sommer bis in den späten Abend Sonne, im Winter dagegen nur kurz, und das auch nur, wenn kein höheres Gebäude im Weg steht. Erst die Kombination aus Ausrichtung, Geschoss, Jahreszeit und Umgebung ergibt ein realistisches Bild der Besonnung einer Wohnung."
+    },
+    {
+      "type": "text",
+      "heading": "Was eine Sonnenstand-Simulation zeigt",
+      "body": "Eine Sonnenstand-Simulation berechnet den Stand der Sonne für einen bestimmten Ort, ein Datum und eine Uhrzeit. Aus Sonnenhöhe und Himmelsrichtung ergibt sich, aus welchem Winkel das Licht auf das Gebäude fällt und welche Schatten entstehen.\n\nIm Neubauvertrieb wird diese Berechnung auf ein 3D-Modell des Gebäudes angewendet. Der Betrachter wählt Tag und Uhrzeit oder lässt einen Tagesverlauf ablaufen und sieht, wie Licht und Schatten über die Fassade wandern. So wird erkennbar:\n\n- zu welcher Tageszeit Balkon, Loggia oder Terrasse besonnt sind\n- wie sich der Schattenwurf zwischen Sommer und Winter verändert\n- welche Geschosse von eigenen Gebäudeteilen, etwa Vorsprüngen oder Nachbarhäusern im Projekt, verschattet werden\n- wie stark Dachüberstände oder Balkonplatten darüberliegender Geschosse wirken\n\nJe nach Detailtiefe des Modells kann auch die umgebende Bebauung berücksichtigt werden. Das macht die Simulation deutlich aussagekräftiger, erfordert aber passende Umgebungsdaten."
+    },
+    {
+      "type": "table",
+      "heading": "Besonnung der Wohnung nach Ausrichtung: ein grober Überblick",
+      "intro": "Die folgenden Angaben sind allgemeine Tendenzen für Mitteleuropa ohne Verschattung durch Nachbarbebauung. Sie ersetzen keine Simulation für den konkreten Standort.",
+      "columns": [
+        "Ausrichtung",
+        "Sonne im Sommer",
+        "Sonne im Winter",
+        "Typische Einschätzung von Käufern"
+      ],
+      "rows": [
+        [
+          "Süd",
+          "lange, Sonne steht mittags hoch",
+          "tagsüber, flacher Einfall",
+          "gefragt, hell, im Sommer warm"
+        ],
+        [
+          "West",
+          "nachmittags bis abends",
+          "kurz am Nachmittag",
+          "beliebt für Balkone, Abendsonne"
+        ],
+        [
+          "Ost",
+          "morgens bis vormittags",
+          "kurz am Vormittag",
+          "gut für Schlafzimmer und Frühstück"
+        ],
+        [
+          "Nord",
+          "wenig direkte Sonne",
+          "kaum direkte Sonne",
+          "gleichmäßiges Licht, oft günstiger"
+        ],
+        [
+          "Südwest",
+          "ab Mittag bis Abend",
+          "Mittag bis Nachmittag",
+          "häufig besonders begehrt"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Simulation ist kein Gutachten",
+      "body": "Eine Sonnenstand-Simulation im Wohnungsfinder ist eine geometrische Veranschaulichung. Sie ersetzt kein Besonnungs- oder Verschattungsgutachten, wie es etwa in Planungsverfahren oder bei Rechtsfragen verlangt werden kann. Kommunizieren Sie das klar, um keine falschen Zusicherungen zu machen."
+    },
+    {
+      "type": "text",
+      "heading": "Grenzen: geometrische Simulation vs. Gutachten",
+      "body": "Eine Schattenwurf-Simulation im Vertrieb und ein fachliches Gutachten verfolgen unterschiedliche Ziele. Die Simulation soll Käufern ein Gefühl für Licht und Schatten geben. Ein Gutachten soll nachweisbare Aussagen treffen, etwa zur Einhaltung von Normen oder zu Auswirkungen auf Nachbargrundstücke.\n\nTypische Grenzen der geometrischen Simulation sind:\n\n- **Wetter:** Die Simulation zeigt die Sonne bei klarem Himmel. Bewölkung, Nebel und Dunst bleiben unberücksichtigt.\n- **Vegetation:** Bäume ändern ihr Laub mit den Jahreszeiten und wachsen. Im Modell sind sie meist vereinfacht oder gar nicht enthalten.\n- **Umgebung:** Künftige Bebauung auf Nachbargrundstücken ist unbekannt. Bestehende Gebäude werden nur abgebildet, wenn die Daten vorliegen.\n- **Innenraum:** Wie hell ein Raum wirkt, hängt auch von Fenstergrößen, Raumtiefe, Oberflächen und reflektiertem Licht ab. Die Simulation an der Fassade zeigt vor allem direkte Besonnung.\n\nFür Bewertungen nach Normen wie der DIN EN 17037 zum Tageslicht in Gebäuden sind dagegen eigene Berechnungen durch Fachplaner üblich. Im Vertrieb genügt eine ehrliche Veranschaulichung mit klarem Hinweis auf diese Grenzen."
+    },
+    {
+      "type": "compare",
+      "heading": "Besonnung im Vertrieb: Behauptung oder Simulation",
+      "left": {
+        "title": "Ohne Simulation",
+        "items": [
+          "„Der Balkon ist nach Westen ausgerichtet.“",
+          "Käufer müssen sich die Sonne vorstellen",
+          "Unsicherheit bei unteren Geschossen",
+          "Diskussionen über Preisunterschiede",
+          "Fragen lassen sich nur vor Ort klären, oft erst nach Fertigstellung"
+        ]
+      },
+      "right": {
+        "title": "Mit Sonnenstand-Simulation",
+        "items": [
+          "Käufer sehen den Schatten zur Wunschzeit",
+          "Sommer und Winter direkt vergleichbar",
+          "Verschattung durch Gebäudeteile erkennbar",
+          "Preisunterschiede nachvollziehbar",
+          "Antwort ist jederzeit online verfügbar"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Besonnung als Verkaufsargument und Preisfaktor",
+      "body": "In fast jedem Projekt gibt es Wohnungen, die schneller verkauft werden als andere. Häufig sind es die mit der besseren Lage im Gebäude: höheres Geschoss, Südwest-Balkon, freier Blick. Bauträger berücksichtigen das bei der Preisgestaltung über Zu- und Abschläge.\n\nKäufer akzeptieren solche Preisunterschiede eher, wenn sie nachvollziehen können, worauf sie beruhen. Eine Sonnenstand-Simulation macht den Unterschied sichtbar: Die Wohnung im vierten Stock hat im März bis 18 Uhr Sonne auf dem Balkon, die im ersten Stock nur bis 15 Uhr. Das ist ein Argument, das sich nicht wegdiskutieren lässt.\n\nUmgekehrt kann die Simulation auch Wohnungen helfen, die auf den ersten Blick weniger attraktiv wirken. Eine Ostwohnung mit Morgensonne in Küche und Schlafzimmer spricht Käufer an, die früh aufstehen und abends ohnehin unterwegs sind. Wie Sie solche Faktoren in eine Preisstrategie übersetzen, beschreibt der Beitrag [Preisstrategie im Neubau](/blog/preisstrategie-neubau)."
+    },
+    {
+      "type": "text",
+      "heading": "Einbindung der Sonnenstand-Simulation auf der Fassade",
+      "body": "Ihre größte Wirkung entfaltet die Sonnenstand-Simulation dort, wo Käufer ohnehin ihre Wohnung auswählen: auf der Fassade im Wohnungsfinder. Der Käufer sieht das Gebäude, wählt Datum und Uhrzeit und erkennt, welche Wohnungen besonnt und welche verschattet sind. Mit einem Klick auf eine Wohnung öffnen sich Grundriss, Status und Preis.\n\nDiese Verbindung ist entscheidend. Eine Schattenwurf-Simulation, die als separates Video auf der Projektseite läuft, beantwortet allgemeine Fragen. Eine Simulation, die direkt mit der Wohnungsauswahl verknüpft ist, beantwortet die Frage des Käufers zu seiner Wohnung.\n\nflatplan.de bietet eine Sonnenstand-Simulation auf der Fassade des Wohnungsfinders an, kombiniert mit 3D-Ansicht, Etagenplan, Grundriss und 360°-Rundgang. Einen Überblick über alle Funktionen finden Sie unter [Funktionen](/features), Beispiele für die virtuelle Besichtigung vor Fertigstellung unter [Virtuelle Besichtigung](/use-cases/virtuelle-besichtigung)."
+    },
+    {
+      "type": "steps",
+      "heading": "So setzen Sie eine Schattenwurf-Simulation im Vertrieb ein",
+      "intro": "Damit die Simulation Fragen beantwortet statt neue aufzuwerfen, hilft ein strukturiertes Vorgehen.",
+      "items": [
+        {
+          "title": "3D-Modell bereitstellen",
+          "text": "Grundlage ist ein maßstäbliches 3D-Modell des Gebäudes mit korrekter Lage und Ausrichtung. Häufig existiert es bereits aus der Visualisierung."
+        },
+        {
+          "title": "Standort und Nordrichtung prüfen",
+          "text": "Geokoordinaten und Nordausrichtung müssen exakt stimmen, sonst ist die gesamte Simulation verschoben."
+        },
+        {
+          "title": "Umgebung festlegen",
+          "text": "Entscheiden Sie, ob und welche Nachbarbebauung abgebildet wird, und dokumentieren Sie diese Entscheidung."
+        },
+        {
+          "title": "Hinweistext formulieren",
+          "text": "Erklären Sie kurz, was die Simulation zeigt und was nicht: klarer Himmel, vereinfachte Umgebung, keine Vegetation."
+        },
+        {
+          "title": "Vertrieb schulen",
+          "text": "Das Vertriebsteam sollte die Simulation selbst bedienen und typische Fragen zu Sommer, Winter und Abendsonne live zeigen können."
+        },
+        {
+          "title": "Im Gespräch nutzen",
+          "text": "Zeigen Sie die Simulation gezielt für die Wohnung, für die sich der Käufer interessiert, und vergleichen Sie bei Bedarf mit Alternativen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Verschattung im Neubau: eigene Gebäude und Nachbarschaft",
+      "body": "Bei größeren Projekten mit mehreren Baukörpern ist die Verschattung durch eigene Gebäude oft das wichtigste Thema. Ein fünfgeschossiges Haus im Süden eines Quartiers wirft im Winter lange Schatten auf das niedrigere Haus dahinter. Die Erdgeschosswohnungen mit Garten, die im Exposé so attraktiv aussehen, liegen dann im Dezember womöglich den ganzen Tag im Schatten.\n\nSolche Effekte lassen sich mit einer Sonnenstand-Simulation früh erkennen. Das hilft nicht nur im Vertrieb, sondern schon bei Preisgestaltung und Vermarktungsreihenfolge. Wohnungen mit eingeschränkter Besonnung können bewusst anders positioniert werden, etwa über einen größeren Gartenanteil, einen niedrigeren Preis oder eine Zielgruppe, der Morgen- oder Abendsonne wichtiger ist als Mittagslicht.\n\nBei der Nachbarschaft ist Ehrlichkeit wichtig. Bestehende Gebäude können modelliert werden, künftige nicht. Liegt ein Bebauungsplan vor, der höhere Gebäude auf dem Nachbargrundstück zulässt, sollte der Vertrieb das bei Nachfrage nicht verschweigen."
+    },
+    {
+      "type": "list",
+      "heading": "Typische Fehler bei der Sonnenstand-Simulation",
+      "items": [
+        "Nordrichtung im Modell um einige Grad verdreht, sodass alle Schatten falsch liegen",
+        "Nur ein Sommertag wird gezeigt, die deutlich kürzere Besonnung im Winter bleibt verborgen",
+        "Nachbargebäude fehlen, ohne dass darauf hingewiesen wird",
+        "Vertrieb verspricht konkrete Sonnenstunden, die sich aus der Simulation nicht verbindlich ableiten lassen",
+        "Simulation läuft als separates Video und ist nicht mit der konkreten Wohnung verknüpft"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "cards",
+      "heading": "Häufige Käuferfragen zur Besonnung der Wohnung",
+      "items": [
+        {
+          "title": "Welche Wohnung bekommt am meisten Sonne?",
+          "text": "Meist die oberen Geschosse mit Süd- oder Südwestausrichtung ohne Verschattung durch Nachbargebäude. Die Simulation zeigt das für das konkrete Projekt."
+        },
+        {
+          "title": "Wie sieht es im Winter aus?",
+          "text": "Die Sonne steht im Winter deutlich tiefer. Schatten werden länger, untere Geschosse sind häufiger verschattet. Wählen Sie in der Simulation einen Tag im Dezember."
+        },
+        {
+          "title": "Wird es im Sommer zu warm?",
+          "text": "Starke Besonnung kann im Sommer Wärme bedeuten. Sonnenschutz wie Raffstores oder Rollläden und die Planung des Wärmeschutzes sind hier entscheidend. Details stehen in der Baubeschreibung."
+        },
+        {
+          "title": "Was passiert, wenn nebenan gebaut wird?",
+          "text": "Künftige Bebauung kann die Simulation nicht vorhersehen. Informationen zum Bebauungsplan gibt die Gemeinde."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste: Sonnenstand-Simulation richtig kommunizieren",
+      "items": [
+        "Hinweis, dass die Simulation eine geometrische Veranschaulichung ist",
+        "Angabe, welche Umgebung abgebildet ist und welche nicht",
+        "Keine Zusagen zu Sonnenstunden, die über die Simulation hinausgehen",
+        "Vergleich von Sommer- und Winterdatum im Gespräch",
+        "Verknüpfung mit Grundriss und Lage der Räume",
+        "Bezug zum Sonnenschutz und zur Baubeschreibung bei Fragen zur Wärme"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was ist eine Sonnenstand-Simulation?",
+      "a": "Eine Berechnung des Sonnenverlaufs für einen Ort, ein Datum und eine Uhrzeit, angewendet auf ein 3D-Modell. Sie zeigt, welche Teile eines Gebäudes besonnt und welche verschattet sind."
+    },
+    {
+      "q": "Wie genau ist eine Schattenwurf-Simulation?",
+      "a": "Der Sonnenstand selbst lässt sich sehr genau berechnen. Die Aussagekraft hängt vor allem von der Genauigkeit des 3D-Modells, der korrekten Ausrichtung und der berücksichtigten Umgebung ab."
+    },
+    {
+      "q": "Ersetzt die Simulation ein Verschattungsgutachten?",
+      "a": "Nein. Sie dient der Veranschaulichung im Vertrieb. Für Planungs- oder Rechtsfragen sind fachliche Gutachten und Berechnungen durch Fachplaner erforderlich."
+    },
+    {
+      "q": "Kann ich die Besonnung meiner Wunschwohnung vor dem Kauf prüfen?",
+      "a": "Wenn der Bauträger eine Sonnenstand-Simulation anbietet, können Sie Datum und Uhrzeit wählen und den Schattenwurf auf Balkon und Fassade Ihrer Wohnung ansehen."
+    },
+    {
+      "q": "Welche Ausrichtung ist für einen Balkon am besten?",
+      "a": "Das hängt von den Gewohnheiten ab. Süd und Südwest bieten viel Sonne, West vor allem Abendsonne, Ost Morgensonne. Die Simulation zeigt die konkreten Unterschiede im Projekt."
+    }
+  ],
+  "related": [
+    "3d-visualisierung-neubau-kosten",
+    "virtueller-rundgang-neubau",
+    "preisstrategie-neubau"
+  ],
+  "cta": {
+    "title": "Besonnung auf der Fassade zeigen",
+    "text": "Sehen Sie in der Demo, wie Käufer Datum und Uhrzeit wählen und den Schattenwurf direkt an ihrer Wunschwohnung verfolgen."
+  }
+}

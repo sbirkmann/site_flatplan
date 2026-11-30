@@ -1,0 +1,226 @@
+{
+  "slug": "3d-grundriss-erstellen",
+  "title": "3D-Grundriss erstellen lassen: Ablauf, Daten, Einsatz im Vertrieb",
+  "seoTitle": "3D-Grundriss erstellen lassen: Ablauf und Daten",
+  "description": "3D-Grundriss erstellen lassen für den Neubau: welche Varianten es gibt, welche Pläne nötig sind und wie Sie Grundrisse in Exposé und Wohnungsfinder nutzen.",
+  "date": "2026-07-28",
+  "category": "Visualisierung",
+  "keyword": "3d grundriss erstellen",
+  "keywords": [
+    "3d grundriss",
+    "grundriss visualisierung",
+    "2d grundriss vs 3d",
+    "3d grundriss erstellen lassen",
+    "isometrischer grundriss",
+    "grundriss neubau"
+  ],
+  "image": "3d-grundriss-erstellen.webp",
+  "imageAlt": "Fotorealistischer isometrischer 3D-Grundriss einer möblierten Dreizimmerwohnung von oben mit weichen Schatten",
+  "intro": "Einen 3D-Grundriss erstellen zu lassen gehört im Neubau inzwischen zum Standard der Vermarktung. Der Grund ist einfach: Vor Baubeginn gibt es nichts zu besichtigen. Käufer müssen sich eine Wohnung vorstellen, die nur als Plan existiert, und ein technischer 2D-Grundriss mit Wandstärken und Maßketten hilft dabei nur begrenzt.\n\nEin 3D-Grundriss zeigt Räume, Proportionen, Möblierbarkeit und Lichtverhältnisse auf einen Blick. Er beantwortet die Fragen, die Käufer sonst im Beratungsgespräch stellen: Passt das Sofa an diese Wand? Wie groß wirkt das Bad wirklich? Wo liegt der Balkon im Verhältnis zur Küche?\n\nDieser Beitrag erklärt die Varianten vom 2D- bis zum isometrischen 3D-Grundriss, die Unterlagen, die ein Visualisierer braucht, den typischen Ablauf mit Abstimmungsrunden und den sinnvollen Einsatz in Exposé, Wohnungsfinder und Verkaufsbüro.",
+  "takeaways": [
+    "Ein 3D-Grundriss übersetzt technische Pläne in ein Bild, das Käufer ohne Vorkenntnisse verstehen.",
+    "Grundlage sind aktuelle Werk- oder Genehmigungspläne als DWG oder PDF, ergänzt um Ausstattungsangaben.",
+    "Möblierung muss maßstäblich sein und darf keine Ausstattung suggerieren, die nicht im Preis enthalten ist.",
+    "Im Vertrieb entfaltet der 3D-Grundriss seine Wirkung erst, wenn er je Wohnung im Exposé und im Wohnungsfinder verfügbar ist.",
+    "Planänderungen sollten von Anfang an eingeplant werden, damit Grundrisse aktuell bleiben."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "2D, 3D und isometrisch: die Varianten des Grundrisses",
+      "body": "Wer einen Grundriss visualisieren lässt, hat die Wahl zwischen mehreren Darstellungsformen. Sie unterscheiden sich in Aufwand, Wirkung und Einsatzzweck.\n\n**2D-Grundriss:** Die klassische Draufsicht, im Vertrieb meist vereinfacht aus dem Architektenplan abgeleitet. Wände, Türen, Fenster, Raumbezeichnungen und Flächen sind erkennbar. Oft wird er farbig angelegt und mit Möbelsymbolen ergänzt. Er ist präzise und gut für Maße, aber für viele Käufer abstrakt.\n\n**3D-Grundriss in Draufsicht:** Die Wohnung wird von oben ohne Decke dargestellt, mit Wandhöhe, Bodenbelägen, Möbeln und Schatten. Der Eindruck von Raum und Material ist deutlich stärker.\n\n**Isometrischer 3D-Grundriss:** Die Wohnung wird schräg von oben gezeigt, wie ein aufgeschnittenes Modell. Diese Variante vermittelt Raumtiefe und Zusammenhänge am besten, etwa die Beziehung zwischen Wohnbereich, Küche und Balkon.\n\n**Interaktiver 3D-Grundriss oder Rundgang:** Ein 3D-Modell, das sich drehen lässt, oder ein 360°-Rundgang, in dem Käufer virtuell durch die Räume gehen. Hier ist der Aufwand am höchsten, die Wirkung für Käufer, die nicht vor Ort sein können, aber ebenfalls."
+    },
+    {
+      "type": "table",
+      "heading": "2D-Grundriss vs. 3D-Grundriss im Vergleich",
+      "intro": "Welche Variante passt, hängt vom Projekt, der Zielgruppe und dem Einsatzort ab. Oft ergänzen sich mehrere Formen.",
+      "columns": [
+        "Variante",
+        "Stärken",
+        "Grenzen",
+        "Typischer Einsatz"
+      ],
+      "rows": [
+        [
+          "2D-Grundriss",
+          "Präzise Maße, schnell erstellt, druckfreundlich",
+          "Abstrakt, Wirkung schwer vorstellbar",
+          "Exposé, Vertragsanlage, Bankunterlagen"
+        ],
+        [
+          "3D-Draufsicht",
+          "Materialien und Möblierung erkennbar",
+          "Raumhöhe nur angedeutet",
+          "Exposé, Wohnungsfinder, Portale"
+        ],
+        [
+          "Isometrischer 3D-Grundriss",
+          "Raumtiefe und Zusammenhänge gut lesbar",
+          "Maße nicht direkt ablesbar",
+          "Wohnungsfinder, Social Media, Verkaufsbüro"
+        ],
+        [
+          "Interaktives Modell oder 360°-Rundgang",
+          "Höchste Anschaulichkeit, Erkundung durch den Käufer",
+          "Höherer Aufwand, Datenmenge",
+          "Webseite, virtuelle Besichtigung, Touchscreen"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Welche Planunterlagen nötig sind, um einen 3D-Grundriss zu erstellen",
+      "body": "Die Qualität eines 3D-Grundrisses hängt direkt von den Ausgangsdaten ab. Visualisierer arbeiten am liebsten mit CAD-Daten, weil Wände, Öffnungen und Maße dann exakt übernommen werden können. PDF-Pläne funktionieren ebenfalls, erfordern aber mehr manuelle Arbeit.\n\nDiese Unterlagen sollten Sie bereitstellen:\n\n- **Grundrisse je Geschoss** als DWG, DXF oder PDF im Maßstab, idealerweise Werkplanung oder freigegebene Genehmigungsplanung\n- **Schnitte und Ansichten**, damit Raumhöhen, Fensterbrüstungen und Dachschrägen stimmen\n- **Wohnungsnummern und Flächen** je Einheit, abgestimmt mit der Wohnflächenberechnung\n- **Ausstattungsangaben** aus der Baubeschreibung: Bodenbeläge je Raum, Fliesen, Sanitärobjekte, Fensterfarben, Türen\n- **Himmelsrichtung**, damit Licht und Schatten plausibel gesetzt werden\n- **Wünsche zur Möblierung** und zum Stil, gegebenenfalls Referenzbilder\n\nJe vollständiger das Paket, desto weniger Rückfragen und Korrekturschleifen. Wie Sie Ausstattung verständlich beschreiben, zeigt der Beitrag [Baubeschreibung verständlich machen](/blog/baubeschreibung-verstaendlich)."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Nur freigegebene Pläne verwenden",
+      "body": "Ein 3D-Grundriss auf Basis eines Vorentwurfs sieht genauso überzeugend aus wie einer auf Basis der Werkplanung. Wenn sich später Wände, Fenster oder Schächte verschieben, zeigt die Visualisierung etwas, das so nicht gebaut wird. Klären Sie vor dem Auftrag, welcher Planstand verbindlich ist."
+    },
+    {
+      "type": "text",
+      "heading": "Möblierung und Maßstäblichkeit",
+      "body": "Möbel machen einen Grundriss lesbar. Sie zeigen, wofür ein Raum geeignet ist, und beantworten die häufigste Käuferfrage: Passt mein Leben in diese Wohnung? Gleichzeitig ist Möblierung eine der häufigsten Quellen für falsche Erwartungen.\n\nAchten Sie auf drei Punkte. Erstens müssen Möbel maßstäblich sein. Ein Doppelbett mit 1,40 Meter Breite statt 1,80 Meter lässt ein Schlafzimmer größer wirken, als es für viele Käufer ist. Zweitens sollte die Möblierung realistisch sein, also Laufwege, Türaufschläge und Stellflächen berücksichtigen. Drittens darf sie keine Ausstattung suggerieren, die nicht im Preis enthalten ist, etwa eine Einbauküche oder einen Kamin.\n\nBewährt hat sich ein zurückhaltender, neutraler Einrichtungsstil, der zur Zielgruppe passt. Eine Wohnung für Familien braucht ein glaubwürdiges Kinderzimmer, eine Kapitalanlage-Wohnung eher eine effiziente, vermietbare Aufteilung."
+    },
+    {
+      "type": "steps",
+      "heading": "Ablauf: 3D-Grundriss erstellen lassen",
+      "intro": "Ein typischer Auftrag für mehrere Wohnungstypen eines Neubauprojekts läuft in diesen Schritten ab.",
+      "items": [
+        {
+          "title": "Briefing",
+          "text": "Sie legen fest, welche Wohnungen oder Wohnungstypen visualisiert werden, welche Variante gewünscht ist und wofür die Grundrisse eingesetzt werden."
+        },
+        {
+          "title": "Datenübergabe",
+          "text": "Pläne, Flächen, Ausstattungsangaben und Himmelsrichtung werden übergeben. Offene Punkte werden in einer Liste gesammelt."
+        },
+        {
+          "title": "Modellierung",
+          "text": "Der Visualisierer baut die Wohnungen als 3D-Modell auf, setzt Materialien und Möblierung."
+        },
+        {
+          "title": "Erste Abstimmung",
+          "text": "Sie erhalten Vorschauen und prüfen Grundriss, Materialien und Möblierung auf Richtigkeit und Wirkung."
+        },
+        {
+          "title": "Korrektur",
+          "text": "Änderungen werden eingearbeitet. Üblich sind ein bis zwei Korrekturrunden, die vorab vereinbart werden sollten."
+        },
+        {
+          "title": "Finale Ausgabe",
+          "text": "Die Grundrisse werden in den vereinbarten Formaten geliefert, etwa als hochauflösende Bilder für Druck und Web oder als Modell für den Wohnungsfinder."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Grundriss-Visualisierung für viele Wohnungen effizient planen",
+      "body": "Ein Projekt mit 40 Wohnungen hat selten 40 verschiedene Grundrisse. Meist wiederholen sich Wohnungstypen über mehrere Geschosse, gespiegelt oder mit kleinen Abweichungen wie einem zusätzlichen Fenster oder einer anderen Balkontiefe.\n\nPlanen Sie die Grundriss-Visualisierung deshalb typbasiert. Identifizieren Sie zunächst die Grundtypen und ihre Varianten. Klären Sie dann, ob gespiegelte Wohnungen eine eigene Visualisierung brauchen oder ob ein Hinweis genügt. Für Käufer ist es allerdings irritierend, wenn der 3D-Grundriss seitenverkehrt zur tatsächlichen Wohnung ist. Im Zweifel lohnt sich die gespiegelte Fassung.\n\nSonderfälle wie Penthouse, Maisonette oder Gartenwohnungen verdienen eine individuelle Visualisierung, weil sie oft die höchsten Preise erzielen und Käufer hier besonders genau hinsehen.\n\nErstellen Sie vor dem Auftrag eine einfache Tabelle mit allen Wohnungsnummern, dem zugehörigen Grundtyp, der Spiegelung und Besonderheiten. Diese Tabelle hilft dem Visualisierer bei der Kalkulation und Ihnen später bei der Zuordnung der Grundrisse im Exposé und im Wohnungsfinder."
+    },
+    {
+      "type": "text",
+      "heading": "3D-Grundriss in Exposé und Wohnungsfinder einsetzen",
+      "body": "Ein 3D-Grundriss, der nur in einer Bildergalerie auf der Projektwebseite steht, verschenkt Potenzial. Seine Wirkung entfaltet er dort, wo der Käufer eine konkrete Wohnung betrachtet.\n\nIm **Exposé** gehört der 3D-Grundriss neben den 2D-Grundriss mit Maßen. Käufer erhalten so beides: die Anschaulichkeit und die Präzision.\n\nIm **Wohnungsfinder** sollte der Grundriss direkt mit der Wohnung verknüpft sein. Der Käufer klickt eine Wohnung auf der Fassade oder im Etagenplan an und sieht Grundriss, Status, Fläche und Preis an einer Stelle. Ein 360°-Rundgang kann zusätzlich einen Eindruck vom Raumgefühl vermitteln.\n\nIm **Verkaufsbüro** helfen große Darstellungen auf Bildschirm oder Touchscreen, mehrere Wohnungen nebeneinander zu vergleichen.\n\nflatplan.de bindet 3D-Grundrisse und 360°-Rundgänge je Wohnung in den Wohnungsfinder ein, und die 3D-Modelle und Renderings können über die Immowoo Group erstellt werden. Details finden Sie auf der Seite [3D-Grundrisse](/funktionen/3d-grundrisse)."
+    },
+    {
+      "type": "compare",
+      "heading": "Grundriss im Vertrieb: einzeln verschickt oder je Wohnung verknüpft",
+      "left": {
+        "title": "Grundriss als Datei",
+        "items": [
+          "PDF-Sammlung mit allen Typen",
+          "Käufer sucht seine Wohnung selbst heraus",
+          "Gespiegelte Varianten fehlen oft",
+          "Planänderungen erfordern neuen Versand",
+          "Keine Verbindung zu Status und Preis"
+        ]
+      },
+      "right": {
+        "title": "Grundriss je Wohnung",
+        "items": [
+          "Grundriss direkt an der Wohnung im Finder",
+          "Status, Fläche und Preis daneben",
+          "Richtige Ausrichtung je Einheit",
+          "Aktualisierung an einer Stelle",
+          "Exposé enthält immer den aktuellen Stand"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Aktualisierung bei Planänderungen",
+      "body": "Im Neubau ändern sich Pläne. Eine Wand wird versetzt, ein Abstellraum entfällt, zwei Wohnungen werden zusammengelegt. Wer Grundrisse nur als statische Dateien vorhält, muss alle Versionen in Exposés, auf der Webseite und in Portalen einzeln austauschen.\n\nRegeln Sie deshalb schon bei der Beauftragung, wie Änderungen abgewickelt werden: Wer meldet Planänderungen an den Visualisierer? Wie schnell wird aktualisiert? Wie werden kleinere Anpassungen abgerechnet?\n\nIntern sollte klar sein, welcher Grundriss für welche Wohnung gilt. Ein Grundriss, der im Wohnungsfinder zentral hinterlegt ist, wird einmal ausgetauscht und erscheint dann überall aktuell, auch im Exposé, das Interessenten nach Anfrage erhalten."
+    },
+    {
+      "type": "text",
+      "heading": "Vom 3D-Grundriss zur virtuellen Besichtigung",
+      "body": "Für viele Käufer ist der 3D-Grundriss der erste Schritt, die virtuelle Besichtigung der zweite. Wer eine Wohnung im Überblick verstanden hat, möchte als Nächstes wissen, wie sie sich anfühlt: Blick aus dem Wohnzimmerfenster, Weg vom Flur in die Küche, Licht am Nachmittag.\n\nPlanen Sie deshalb beide Formate gemeinsam. Ein 3D-Modell, das für den Grundriss aufgebaut wird, lässt sich häufig als Grundlage für einen 360°-Rundgang weiterverwenden. Das spart Aufwand und sorgt dafür, dass Materialien und Möblierung in beiden Darstellungen übereinstimmen.\n\nBesonders wertvoll ist die Kombination für Käufer, die nicht vor Ort sind, etwa Kapitalanleger aus anderen Städten oder Familien, die erst umziehen. Wie Sie eine virtuelle Besichtigung als Alternative zur Musterwohnung aufbauen, zeigt die Seite [Virtuelle Besichtigung](/use-cases/virtuelle-besichtigung) sowie der Beitrag [Virtueller Rundgang im Neubau](/blog/virtueller-rundgang-neubau)."
+    },
+    {
+      "type": "list",
+      "heading": "Typische Fehler bei der Grundriss-Visualisierung",
+      "items": [
+        "Visualisierung auf Basis eines veralteten Planstands, der nicht mehr der Werkplanung entspricht",
+        "Zu kleine Möbel, die Räume größer wirken lassen, als sie sind",
+        "Einbauküche oder Sonderausstattung im Bild, ohne Hinweis, dass sie nicht im Preis enthalten ist",
+        "Gespiegelte Wohnungen werden mit dem Grundriss der Originalwohnung gezeigt",
+        "Fehlende Himmelsrichtung, sodass Käufer die Lage von Balkon und Fenstern nicht einordnen können",
+        "Grundrisse liegen nur als Bildergalerie vor und sind nicht mit der konkreten Wohnung verknüpft"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Hinweis im Grundriss nicht vergessen",
+      "body": "Ein kurzer Hinweis wie „Möblierung beispielhaft, nicht im Kaufpreis enthalten. Maßgeblich sind Baubeschreibung und Vertragspläne.“ schützt vor Missverständnissen und gehört auf jede Grundriss-Visualisierung."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste vor dem Auftrag für einen 3D-Grundriss",
+      "items": [
+        "Verbindlicher Planstand ist festgelegt und als DWG oder PDF verfügbar.",
+        "Wohnungstypen, Varianten und gespiegelte Einheiten sind identifiziert.",
+        "Ausstattungsangaben je Raum liegen aus der Baubeschreibung vor.",
+        "Himmelsrichtung und Lage im Gebäude sind bekannt.",
+        "Gewünschte Darstellungsform und Stil sind beschrieben, Referenzbilder liegen bei.",
+        "Anzahl der Korrekturrunden und Lieferformate sind vereinbart.",
+        "Regelung für Aktualisierungen bei Planänderungen ist getroffen.",
+        "Einsatzorte wie Exposé, Wohnungsfinder, Portale und Verkaufsbüro sind definiert."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was brauche ich, um einen 3D-Grundriss erstellen zu lassen?",
+      "a": "Grundrisse, Schnitte und Ansichten als DWG oder PDF, Flächenangaben je Wohnung, Ausstattungsangaben aus der Baubeschreibung und die Himmelsrichtung. CAD-Daten beschleunigen die Arbeit."
+    },
+    {
+      "q": "Wie lange dauert es, einen 3D-Grundriss zu erstellen?",
+      "a": "Das hängt von Anzahl der Wohnungstypen, Detailtiefe und Korrekturrunden ab. Planen Sie neben der Modellierung genügend Zeit für die interne Abstimmung ein."
+    },
+    {
+      "q": "Ist ein 3D-Grundriss Vertragsbestandteil?",
+      "a": "In der Regel nicht. Maßgeblich sind Baubeschreibung und Vertragspläne. Ein Hinweis auf der Visualisierung stellt das klar."
+    },
+    {
+      "q": "Lohnt sich ein 3D-Grundriss für jede Wohnung?",
+      "a": "Für jeden Wohnungstyp in der Regel ja, weil Käufer vor Baubeginn nichts besichtigen können. Gespiegelte Varianten und Sonderwohnungen wie Penthouse sollten gesondert betrachtet werden."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen 3D-Grundriss und 360°-Rundgang?",
+      "a": "Der 3D-Grundriss zeigt die Wohnung von oben im Überblick. Der 360°-Rundgang versetzt den Betrachter in einzelne Räume. Beide ergänzen sich."
+    }
+  ],
+  "related": [
+    "3d-visualisierung-neubau-kosten",
+    "baubeschreibung-verstaendlich",
+    "virtueller-rundgang-neubau"
+  ],
+  "cta": {
+    "title": "3D-Grundrisse direkt an der Wohnung",
+    "text": "Sehen Sie in der Demo, wie Käufer eine Wohnung auf der Fassade anklicken und Grundriss, 3D-Ansicht und Rundgang an einer Stelle finden."
+  }
+}

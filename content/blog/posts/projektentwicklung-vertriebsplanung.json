@@ -1,0 +1,265 @@
+{
+  "slug": "projektentwicklung-vertriebsplanung",
+  "title": "Vertriebsplanung in der Projektentwicklung: vom Wohnungsmix bis zur Restvermarktung",
+  "seoTitle": "Vertriebsplanung Projektentwicklung: Mix bis Abverkauf",
+  "description": "Vertriebsplanung in der Projektentwicklung: Wohnungsmix, Phasen, Kennzahlen, Nachfragesignale und Restvermarktung, mit Reporting für Bank und GF.",
+  "date": "2026-08-17",
+  "category": "Vorverkauf",
+  "keyword": "vertriebsplanung projektentwicklung",
+  "keywords": [
+    "wohnungsmix planen",
+    "absatzplanung bauträger",
+    "vertriebscontrolling immobilien",
+    "vertriebsphasen neubau",
+    "vertriebsstart neubau",
+    "restvermarktung"
+  ],
+  "image": "projektentwicklung-vertriebsplanung.webp",
+  "imageAlt": "Schreibtisch eines Architekten mit Lageplan, Maßstab und kleinem Massenmodell, Aufsicht im Tageslicht",
+  "intro": "Vertriebsplanung in der Projektentwicklung beginnt nicht mit dem ersten Inserat, sondern lange vorher: bei der Frage, welche Wohnungen in welchem Mix für welche Zielgruppen entstehen. Wer hier sauber plant, hat später weniger Restbestand, weniger Preisdruck und bessere Argumente gegenüber der finanzierenden Bank.\n\nIn der Praxis wird der Vertrieb trotzdem oft erst kurz vor dem Start konkret. Dann stehen Grundrisse fest, Preise werden aus Vergleichsobjekten abgeleitet, und die Absatzplanung ist eine Linie in der Projektkalkulation. Ob sie realistisch ist, zeigt sich erst Monate später.\n\nDieser Artikel führt durch die Vertriebsplanung von der Konzeption bis zur letzten Einheit: Wohnungsmix, Phasen und Meilensteine, Kennzahlen, Nachfragesignale, Restvermarktung und ein Reporting, das Geschäftsführung und Bank wirklich hilft.",
+  "takeaways": [
+    "Der Wohnungsmix ist die wichtigste Vertriebsentscheidung und sollte aus Zielgruppen und Marktdaten abgeleitet werden.",
+    "Teilen Sie den Vertrieb in Phasen mit klaren Meilensteinen und Entscheidungen, nicht nur in eine Absatzkurve.",
+    "Messen Sie den Trichter von Anfrage über Reservierung bis Beurkundung je Wohnungstyp.",
+    "Nachfragesignale wie Merklisten, Exposé-Abrufe und Suchagenten zeigen früh, wo Preise oder Mix nachjustiert werden sollten.",
+    "Planen Sie die Restvermarktung von Anfang an mit, statt sie als Notfall zu behandeln."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Warum Vertriebsplanung in der Projektentwicklung früh beginnt",
+      "body": "Viele vertriebliche Probleme werden in der Planungsphase angelegt. Ein Projekt mit zu vielen großen Wohnungen in einer Lage mit vorwiegend kleinen Haushalten wird zäh im Abverkauf, egal wie gut das Marketing ist. Ebenso führt ein Mix ohne klare Zielgruppe zu einem Projekt, das jeden ein bisschen anspricht und niemanden ganz überzeugt.\n\nVertriebsplanung als Teil der Projektentwicklung heißt deshalb: Vertrieb und Planung sprechen früh miteinander. Vertriebsverantwortliche oder beauftragte Makler bringen ihre Marktkenntnis ein, bevor Grundrisse festgezurrt sind. Die Absatzplanung des Bauträgers wird nicht nur kalkulatorisch, sondern vertrieblich begründet."
+    },
+    {
+      "type": "steps",
+      "heading": "Wohnungsmix planen: von der Zielgruppe zum Grundriss",
+      "intro": "Ein tragfähiger Wohnungsmix entsteht in mehreren Schritten.",
+      "items": [
+        {
+          "title": "Zielgruppen bestimmen",
+          "text": "Wer soll hier wohnen oder investieren? Junge Paare, Familien, Senioren mit Wunsch nach Verkleinerung, Kapitalanleger? Meist sind es zwei bis drei Hauptgruppen."
+        },
+        {
+          "title": "Marktdaten auswerten",
+          "text": "Haushaltsstruktur, Kaufkraft, Mietniveau, Wettbewerbsprojekte im Umfeld. Gutachten und Maklereinschätzungen ergänzen eigene Erfahrungen."
+        },
+        {
+          "title": "Wohnungstypen ableiten",
+          "text": "Zimmerzahl, Flächenspannen und Ausstattungsmerkmale je Zielgruppe festlegen, etwa kompakte Zweizimmerwohnungen für Anleger und Vierzimmer mit Garten für Familien."
+        },
+        {
+          "title": "Verteilung im Gebäude",
+          "text": "Welche Typen liegen wo? Erdgeschoss mit Garten, ruhige Hofseite, Dachgeschoss mit Terrasse. Lagequalitäten bestimmen später den Preis."
+        },
+        {
+          "title": "Flexibilität einplanen",
+          "text": "Wo möglich, Grundrisse vorsehen, die sich zusammenlegen oder teilen lassen. Das schafft Spielraum, wenn die Nachfrage anders ausfällt als erwartet."
+        },
+        {
+          "title": "Mit Vertrieb gegenprüfen",
+          "text": "Den Entwurf mit Vertriebsverantwortlichen durchgehen: Wie würden Sie jede Einheit verkaufen, an wen, mit welchem Argument?"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Den schwierigsten Grundriss zuerst prüfen",
+      "body": "Fragen Sie bei jedem Mix: Welche Einheit wird am längsten liegen bleiben, und warum? Oft lassen sich Nordwohnungen im Erdgeschoss, ungünstige Eckgrundrisse oder sehr große Einheiten in der Planung noch verbessern. Später geht das nur noch über den Preis."
+    },
+    {
+      "type": "table",
+      "heading": "Vertriebsphasen im Neubau und ihre Meilensteine",
+      "intro": "Eine Absatzplanung mit klaren Phasen macht Fortschritt messbar und Entscheidungen planbar.",
+      "columns": [
+        "Phase",
+        "Ziel",
+        "Typische Maßnahmen",
+        "Meilenstein"
+      ],
+      "rows": [
+        [
+          "Vorvermarktung",
+          "Interesse aufbauen, Nachfrage testen",
+          "Projektseite mit Warteliste, Bauschild mit QR-Code, erste Anzeigen",
+          "Ausreichend Wartelistenkontakte für den Start"
+        ],
+        [
+          "Vertriebsstart",
+          "Schneller erster Verkaufserfolg",
+          "Wartelistenkontakte zuerst informieren, Wohnungsfinder freischalten, Termine",
+          "Erste Reservierungen und Beurkundungen"
+        ],
+        [
+          "Hauptvertrieb",
+          "Gleichmäßiger Abverkauf",
+          "Portale, Kampagnen, Partner, Verkaufsbüro",
+          "Vorverkaufsquote für Finanzierung oder Baubeginn"
+        ],
+        [
+          "Bauphase",
+          "Restbestand verringern",
+          "Baufortschritt kommunizieren, Baustellentermine",
+          "Zielquote bis Rohbau oder Richtfest"
+        ],
+        [
+          "Restvermarktung",
+          "Letzte Einheiten verkaufen",
+          "Gezielte Ansprache, Preisanpassung, Musterwohnung",
+          "Vollständiger Abverkauf"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Absatzplanung des Bauträgers realistisch ansetzen",
+      "body": "Die Absatzplanung legt fest, wie viele Einheiten in welchem Zeitraum verkauft werden sollen. Sie ist Grundlage für Liquiditätsplanung und Bankgespräche. Häufige Schwächen sind zu optimistische Starts und eine lineare Kurve, die die Realität selten trifft.\n\nIn vielen Projekten verläuft der Absatz eher in Wellen: ein starker Start mit Wartelistenkontakten, eine ruhigere Hauptphase, ein neuer Schub mit sichtbarem Baufortschritt und eine zähe Restphase. Wer das in der Planung abbildet, vermeidet Überraschungen.\n\nBeispiel: Ein Projekt mit 40 Einheiten plant 10 Verkäufe im ersten Quartal nach Start, je 5 bis 6 in den folgenden vier Quartalen und die letzten Einheiten in der Bauphase. Das ist kein Richtwert, sondern zeigt, wie eine phasenbezogene Planung aussehen kann. Die tatsächlichen Werte hängen von Markt, Lage und Preisniveau ab.\n\nVertriebscontrolling für Immobilien braucht wenige, gut definierte Kennzahlen. Entscheidend ist, dass sie entlang des Trichters gemessen werden und jede Stufe einer Wohnung zugeordnet ist.\n\n- **Besucher der Projektseite** nach Herkunft, etwa Portal, Anzeige, QR-Code\n- **Anfragen mit Wohnungsnummer** und Anteil qualifizierter Anfragen\n- **Termine** im Verkaufsbüro oder vor Ort\n- **Reservierungen** neu, gelöst, aktiv\n- **Beurkundungen** als härteste Kennzahl für Bank und Geschäftsführung\n- **Durchlaufzeiten** von Anfrage bis Reservierung und von Reservierung bis Notar\n\nAus diesen Werten ergeben sich Quoten, die Engpässe sichtbar machen. Viele Anfragen, wenige Termine deutet auf ein Problem in der Nachfassung. Viele Termine, wenige Reservierungen eher auf Preis oder Produkt. Ausführlich behandelt der Beitrag [Neubau-Vertriebskennzahlen](/blog/neubau-vertriebskennzahlen) dieses Thema."
+    },
+    {
+      "type": "compare",
+      "heading": "Vertriebscontrolling: Bauchgefühl und Datenbasis",
+      "left": {
+        "title": "Controlling nach Gefühl",
+        "items": [
+          "Monatliche Excel-Liste mit verkauften Einheiten",
+          "Anfragen werden gezählt, aber keiner Wohnung zugeordnet",
+          "Preisänderungen beruhen auf Einzelmeinungen",
+          "Problemwohnungen fallen erst spät auf",
+          "Bankreporting wird jedes Mal neu zusammengestellt"
+        ]
+      },
+      "right": {
+        "title": "Controlling mit Daten je Wohnung",
+        "items": [
+          "Live-Status je Einheit, jederzeit abrufbar",
+          "Anfragen, Merklisten und Exposé-Abrufe je Wohnungsnummer",
+          "Preisentscheidungen auf Basis von Nachfragesignalen",
+          "Wohnungen ohne Interesse werden früh sichtbar",
+          "Standardisiertes Reporting aus denselben Daten"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Nachfragesignale je Wohnungstyp nutzen",
+      "body": "Bevor eine Wohnung reserviert wird, gibt es viele kleinere Signale. Interessenten klicken sie an, setzen sie auf die Merkliste, fordern ein Exposé an oder richten einen Suchagenten für ähnliche Einheiten ein. Diese Signale sind ein Frühwarnsystem.\n\nSo lassen sie sich lesen:\n\n- **Viel Aufmerksamkeit, wenig Anfragen:** Die Wohnung interessiert, aber etwas hält ab, oft der Preis.\n- **Wenig Aufmerksamkeit:** Die Einheit wird übersehen oder spricht die Besucher nicht an. Prüfen Sie Darstellung, Bilder, Lagebeschreibung.\n- **Viele Suchagenten für einen vergriffenen Typ:** Hier besteht Mehrbedarf. Das ist ein Argument für Preisanpassung nach oben oder für den Mix im nächsten Bauabschnitt.\n\nWer diese Daten früh auswertet, kann Preise gezielt nachjustieren, statt am Ende pauschal Rabatte zu geben. Wie das zur Preisgestaltung passt, beschreibt der Beitrag „Preisstrategie im Neubau“."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Ohne Wohnungsnummer keine Auswertung",
+      "body": "Nachfragesignale sind nur dann nutzbar, wenn jede Interaktion einer bestimmten Einheit zugeordnet ist. Ein allgemeines Kontaktformular ohne Wohnungsbezug liefert für die Vertriebsplanung kaum verwertbare Informationen."
+    },
+    {
+      "type": "text",
+      "heading": "Restvermarktung von Anfang an planen",
+      "body": "Fast jedes Projekt hat am Ende einige Einheiten, die länger brauchen. Wer die Restvermarktung erst angeht, wenn sie da ist, steht unter Zeitdruck und greift schnell zu Preisnachlässen.\n\nBesser ist es, schon in der Vertriebsplanung festzulegen:\n\n- Welche Einheiten sind voraussichtlich schwer vermarktbar und warum?\n- Ab welchem Zeitpunkt oder Vertriebsstand werden besondere Maßnahmen ergriffen?\n- Welche Spielräume gibt es bei Preis, Ausstattung oder Stellplatz?\n- Welche Kanäle werden dann zusätzlich aktiviert, etwa Kapitalanleger oder Partner?\n- Wie werden Interessenten aus Suchagent und Merkliste reaktiviert?\n\nDetails zu Maßnahmen und Ablauf finden Sie im Beitrag [Neubau-Restvermarktung](/blog/neubau-restvermarktung). Ein klarer Plan nimmt außerdem Druck aus internen Diskussionen: Wenn Auslöser und Spielräume vorab feststehen, muss nicht jede einzelne Preisanpassung neu verhandelt werden."
+    },
+    {
+      "type": "table",
+      "heading": "Dashboard für Geschäftsführung und Bank",
+      "intro": "Geschäftsführung, Gesellschafter und finanzierende Bank brauchen unterschiedliche Detailtiefen. Diese Inhalte sind üblich.",
+      "columns": [
+        "Inhalt",
+        "Geschäftsführung",
+        "Bank"
+      ],
+      "rows": [
+        [
+          "Verkaufsstand nach Einheiten und Erlös",
+          "Ja, wöchentlich",
+          "Ja, im vereinbarten Rhythmus"
+        ],
+        [
+          "Beurkundete Verträge mit Kaufpreis",
+          "Ja",
+          "Ja, mit Nachweisen"
+        ],
+        [
+          "Reservierungen und Pipeline",
+          "Ja, mit Wahrscheinlichkeit",
+          "Häufig als Zusatzinformation"
+        ],
+        [
+          "Abweichung zur Absatzplanung",
+          "Ja",
+          "Ja"
+        ],
+        [
+          "Nachfrage je Wohnungstyp",
+          "Ja, für Preissteuerung",
+          "Selten"
+        ],
+        [
+          "Preisänderungen mit Begründung",
+          "Ja",
+          "Je nach Vereinbarung"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Bankreporting sauber aufsetzen",
+      "body": "Banken verlangen bei Bauträgerfinanzierungen häufig Nachweise über den Vorverkaufsstand, etwa beurkundete Kaufverträge. Welche Quote und welche Nachweise im Einzelfall erwartet werden, ist Verhandlungssache und hängt von Projekt, Bank und Marktlage. Klären Sie das früh und bauen Sie Ihr Reporting entsprechend auf.\n\nEin strukturiertes Reporting aus einer Datenquelle spart Zeit und schafft Vertrauen. Preislisten und Statusübersichten lassen sich etwa als CSV oder Excel exportieren und mit Vertragsunterlagen kombinieren. Mehr zu den Grundlagen im Beitrag [Bauträgerfinanzierung](/blog/bautraegerfinanzierung-grundlagen). Dieser Abschnitt ist keine Finanzierungsberatung."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste Vertriebsplanung",
+      "items": [
+        "Zielgruppen und Wohnungsmix mit Vertrieb abgestimmt",
+        "Schwer vermarktbare Einheiten identifiziert und, wo möglich, verbessert",
+        "Vertriebsphasen mit Meilensteinen und Entscheidungspunkten definiert",
+        "Absatzplanung in Wellen statt linear angesetzt",
+        "Kennzahlen entlang des Trichters je Wohnung messbar",
+        "Nachfragesignale wie Merkliste, Exposé-Abruf und Suchagent erfasst",
+        "Restvermarktungsplan mit Auslösern und Spielräumen vorbereitet",
+        "Reporting-Format für Geschäftsführung und Bank vereinbart"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vertriebsbudget und Ressourcen planen",
+      "body": "Zur Vertriebsplanung gehört auch die Frage, was der Vertrieb kosten darf und wer ihn leistet. Viele Kalkulationen setzen einen Pauschalbetrag für Marketing und Vertrieb an, ohne ihn auf Phasen und Kanäle zu verteilen. Das führt oft dazu, dass zum Start zu viel und in der Restvermarktung zu wenig Budget übrig ist.\n\nSinnvoll ist eine Aufteilung nach Phasen:\n\n- **Vorvermarktung:** Projektseite, Visualisierungen, Bauschild, Warteliste. Diese Investitionen wirken über die gesamte Vermarktung.\n- **Vertriebsstart:** Kampagnen, Portale, Verkaufsbüro, Personal für die erhöhte Nachfrage.\n- **Hauptvertrieb und Bauphase:** laufende Kanäle, Baustellentermine, Kommunikation zum Baufortschritt.\n- **Restvermarktung:** eine bewusst eingeplante Reserve für gezielte Maßnahmen.\n\nBeim Personal stellt sich die Frage nach Eigenvertrieb oder Partnern. Eigenes Personal bindet Fixkosten, bietet aber Kontrolle. Makler und Vertriebspartner werden meist erfolgsabhängig vergütet, verlangen aber Koordination und klare Regeln. In vielen Projekten ist eine Kombination sinnvoll, etwa Eigenvertrieb für Eigennutzer und Partner für Kapitalanleger.\n\nHalten Sie die Annahmen zum Budget schriftlich fest und gleichen Sie sie quartalsweise mit den tatsächlichen Kosten je Reservierung oder Beurkundung ab. So wird sichtbar, welche Kanäle ihr Geld wert sind, und das nächste Projekt startet mit besseren Werten."
+    },
+    {
+      "type": "text",
+      "heading": "Vertriebsplanung mit flatplan.de unterstützen",
+      "body": "flatplan.de liefert die Datenbasis für viele dieser Schritte: Live-Status je Wohnung, Anfragen mit Wohnungsnummer, Merkliste, Exposé-Abrufe, Suchagent und Preis-Alarm, UTM-Auswertung je Kanal und eine Warteliste mit Countdown für den Vertriebsstart. Preislisten lassen sich als CSV oder Excel exportieren, das Dashboard bietet Rollen für Vertrieb, Partner und Geschäftsführung. Mehr unter [Projektentwicklung](/branchen/projektentwicklung) und [Neubauvertrieb](/use-cases/neubauvertrieb)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wann sollte die Vertriebsplanung in der Projektentwicklung beginnen?",
+      "a": "Idealerweise schon in der Konzeptphase, bevor der Wohnungsmix feststeht. Dann können Vertriebserfahrung und Marktkenntnis noch in Grundrisse und Verteilung einfließen."
+    },
+    {
+      "q": "Wie plane ich den Wohnungsmix?",
+      "a": "Leiten Sie ihn aus Zielgruppen, Haushaltsstruktur, Kaufkraft und Wettbewerb ab, verteilen Sie die Typen nach Lagequalität im Gebäude und prüfen Sie den Entwurf gemeinsam mit dem Vertrieb."
+    },
+    {
+      "q": "Welche Kennzahlen gehören ins Vertriebscontrolling?",
+      "a": "Besucher nach Herkunft, Anfragen mit Wohnungsnummer, Termine, Reservierungen, Beurkundungen und Durchlaufzeiten zwischen den Stufen."
+    },
+    {
+      "q": "Was erwarten Banken im Vertriebsreporting?",
+      "a": "Häufig Nachweise über beurkundete Verträge und den Vorverkaufsstand sowie Abweichungen von der Absatzplanung. Die konkreten Anforderungen werden individuell vereinbart."
+    },
+    {
+      "q": "Wie erkenne ich früh, dass eine Wohnung schwer verkäuflich ist?",
+      "a": "An geringen Klicks, wenigen Merklisteneinträgen und kaum Exposé-Abrufen im Vergleich zu ähnlichen Einheiten. Diese Signale zeigen sich lange vor dem Restbestand."
+    },
+    {
+      "q": "Wie oft sollte die Absatzplanung angepasst werden?",
+      "a": "Überprüfen Sie sie mindestens quartalsweise, in der heißen Vertriebsphase auch monatlich. Anpassungen sind kein Zeichen schlechter Planung, sondern Ausdruck von Steuerung. Dokumentieren Sie bei jeder Änderung, warum sie erfolgt, etwa veränderte Nachfrage, Preisanpassung oder Verschiebung im Bauzeitenplan. So bleibt nachvollziehbar, wie sich Annahmen entwickelt haben, und die Erfahrungswerte fließen in das nächste Projekt ein."
+    }
+  ],
+  "related": [
+    "neubau-vertriebskennzahlen",
+    "neubau-restvermarktung",
+    "vorverkaufsquote-steigern"
+  ],
+  "cta": {
+    "title": "Nachfrage je Wohnung sichtbar machen",
+    "text": "flatplan.de liefert Live-Status, Anfragen mit Wohnungsnummer und Nachfragesignale je Einheit als Grundlage für Ihre Vertriebsplanung und Ihr Reporting."
+  }
+}

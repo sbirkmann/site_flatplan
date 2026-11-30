@@ -1,19 +1,22 @@
 import type { Metadata } from "next";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
-import { blogPosts } from "@/lib/blog";
+import { getAllPosts, getCategories, imageUrl, toSummary } from "@/lib/posts";
 import { pageMetadata, site } from "@/lib/site";
-import { PageHead } from "@/components/site/blocks";
+import { StageHero } from "@/components/site/StageHero";
 import { CtaSection } from "@/components/site/CtaSection";
 import BlogIndex from "@/components/BlogIndex";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Artikel zum Neubauvertrieb",
+  title: "Blog Neubauvertrieb: Ratgeber für Bauträger",
   description:
-    "Vorverkaufsquote, Anfragen, CRM, DSGVO, Bauzaun, OpenImmo. Texte aus der Arbeit mit Bauträgern und Maklern.",
+    "Ratgeber zum Neubau-Vorverkauf: Vorverkaufsquote, Reservierung, MaBV, Bauzaun-Marketing, CRM, OpenImmo und Datenschutz für Bauträger und Makler.",
   path: "/blog",
 });
 
+export const revalidate = 300;
+
 export default function Blog() {
+  const blogPosts = getAllPosts();
   const blogSchema = {
     "@context": "https://schema.org",
     "@type": "Blog",
@@ -26,22 +29,36 @@ export default function Blog() {
       headline: p.title,
       url: `${site.url}/blog/${p.slug}`,
       datePublished: p.date,
-      image: `${site.url}${p.image}`,
+      image: `${site.url}${imageUrl(p.image)}`,
     })),
   };
 
   return (
     <main>
       <JsonLd data={[blogSchema, breadcrumbs([{ name: "Start", path: "/" }, { name: "Blog", path: "/blog" }])]} />
-      <PageHead
+      <StageHero
+        id="blog-title"
         crumbs={[{ name: "Start", href: "/" }, { name: "Blog" }]}
-        title="Praxiswissen für den Neubauvertrieb."
-        lead="Vorverkaufsquote, Anfragen, Bauzaun-Marketing, Datenschutz und Schnittstellen: Artikel aus der Arbeit mit Bauträgern, Projektentwicklern und Maklern."
+        eyebrow="Blog Neubauvertrieb"
+        title="Ratgeber für den Neubau-Vorverkauf."
+        lead={
+          <p>
+            {blogPosts.length} Fachartikel für Bauträger, Projektentwickler und Makler: Vorverkaufsquote, Reservierung, MaBV, Marketing am Bauzaun, Visualisierung,
+            Schnittstellen und Datenschutz. Praxisnah und ohne Werbesprech.
+          </p>
+        }
+        scene="/images/vertriebsteam-buero.webp"
+        sceneAlt="Vertriebsteam im Büro mit Renderings und Grundrissen auf den Bildschirmen"
+        cards={[
+          { title: "Vorverkauf und Vertrieb", text: "Quote, Warteliste, Reservierung, Restvermarktung." },
+          { title: "Recht und Finanzierung", text: "MaBV, Bauträgervertrag, DSGVO, Bankgespräch." },
+          { title: "Marketing und Technik", text: "Bauzaun-QR, UTM, CRM, OpenImmo, Visualisierung." },
+        ]}
       />
 
       <section className="section" style={{ borderTop: 0, paddingTop: "2.5rem" }}>
         <div className="container">
-          <BlogIndex />
+          <BlogIndex posts={blogPosts.map(toSummary)} categories={getCategories()} />
         </div>
       </section>
 

@@ -16,7 +16,7 @@ export const site = {
     phoneHref: "tel:+4993130194458",
     email: "info@flatplan.de",
   },
-  demoUrl: "https://flatfind2.x900.3az.de/p/5",
+  demoUrl: "https://app.flatplan.de/project/2",
 } as const;
 
 /** Einheitliche Page-Metadata mit Canonical & Open Graph. */

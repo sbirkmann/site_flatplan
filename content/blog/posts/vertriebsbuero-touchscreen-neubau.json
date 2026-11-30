@@ -1,0 +1,251 @@
+{
+  "slug": "vertriebsbuero-touchscreen-neubau",
+  "title": "Verkaufsbüro Neubau: Bildschirm, Modell und Wohnungsfinder kombinieren",
+  "seoTitle": "Verkaufsbüro Neubau: Touchscreen, Modell, Musterwohnung",
+  "description": "Verkaufsbüro im Neubau planen: Architekturmodell, Touchscreen und Wohnungsfinder kombinieren, Musterwohnung abwägen und die Ausstattung richtig wählen.",
+  "date": "2026-06-15",
+  "category": "Vertrieb",
+  "keyword": "verkaufsbüro neubau",
+  "keywords": [
+    "showroom bauträger",
+    "touchscreen immobilien",
+    "musterwohnung kosten",
+    "vertriebsbüro neubau",
+    "verkaufspavillon",
+    "architekturmodell"
+  ],
+  "image": "vertriebsbuero-touchscreen-neubau.webp",
+  "imageAlt": "Moderner Verkaufspavillon mit großem Touchscreen auf einem Ständer und weißem Architekturmodell im Tageslicht",
+  "intro": "Ein Verkaufsbüro im Neubau ist der Ort, an dem aus Interesse Entscheidung wird. Hier sitzen Paare, die seit Wochen Grundrisse vergleichen, Kapitalanleger mit Fragen zu Mietansätzen und Familien, die wissen wollen, ob das Kinderzimmer wirklich Morgensonne hat.\n\nFrüher bestand ein Verkaufsbüro aus Modell, Plänen an der Wand und einem Ordner mit Preislisten. Heute kommen die meisten Besucher vorbereitet. Sie haben die Projektseite gesehen, Wohnungen gemerkt und Exposés gelesen. Das Verkaufsbüro muss deshalb nicht mehr alles erklären, sondern vertiefen, bestätigen und zum nächsten Schritt führen.\n\nDieser Artikel zeigt, wie Sie physisches Modell, Touchscreen und digitalen Wohnungsfinder sinnvoll kombinieren, wann eine Musterwohnung den Aufwand wert ist und wie Gesprächsergebnisse sauber im CRM landen.",
+  "takeaways": [
+    "Das Verkaufsbüro vertieft, was Interessenten online begonnen haben; Online-Präsenz und Büro sollten dieselben Daten zeigen.",
+    "Das physische Modell vermittelt Maßstab und Umgebung, der digitale Wohnungsfinder Status, Grundriss und Details.",
+    "Ein großer Bildschirm wird im Gespräch gemeinsam bedient, nicht als Selbstbedienungsterminal allein gelassen.",
+    "Eine Musterwohnung lohnt sich vor allem bei großen Projekten, hochwertiger Ausstattung oder schwer vorstellbaren Grundrissen.",
+    "Jeder Termin endet mit einem dokumentierten nächsten Schritt im CRM, mit Wohnungsnummer."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Die Rolle des Verkaufsbüros im Neubau heute",
+      "body": "Die Customer Journey im Neubau beginnt fast immer online: Portal, Anzeige, Bauschild mit QR-Code oder Empfehlung. Bevor jemand das Verkaufsbüro betritt, hat er sich meist schon eine Vorauswahl gebildet. Das verändert die Aufgabe des Büros.\n\nEs geht weniger um Erstinformation, sondern um drei Dinge:\n\n- **Vertrauen aufbauen:** Ein Ort, an dem man Menschen trifft, Materialien anfasst und Fragen stellen kann.\n- **Entscheidungen absichern:** Unklarheiten zu Grundriss, Ausstattung, Kosten und Zeitplan ausräumen.\n- **Verbindlichkeit herstellen:** Reservierung, Finanzierungsgespräch oder Notartermin vorbereiten.\n\nDaraus folgt eine einfache Regel: Das Verkaufsbüro darf keine andere Wahrheit zeigen als die Projektseite. Wenn online eine Wohnung als reserviert gilt, muss sie das auch auf dem Bildschirm im Büro sein. Andernfalls entstehen genau die Missverständnisse, die das Büro eigentlich vermeiden soll."
+    },
+    {
+      "type": "table",
+      "heading": "Verkaufsbüro, Pavillon oder Showroom: die Formen",
+      "intro": "Je nach Projektgröße und Standort kommen unterschiedliche Formen in Frage.",
+      "columns": [
+        "Form",
+        "Typischer Einsatz",
+        "Stärken",
+        "Grenzen"
+      ],
+      "rows": [
+        [
+          "Verkaufspavillon auf dem Baufeld",
+          "Mittlere und große Projekte",
+          "Direkter Blick auf das Grundstück, hohe Sichtbarkeit",
+          "Genehmigung, Erschließung, Rückbau einplanen"
+        ],
+        [
+          "Ladenlokal in der Nähe",
+          "Innerstädtische Projekte, mehrere Bauabschnitte",
+          "Gute Erreichbarkeit, wetterunabhängig",
+          "Miete, Abstand zum Grundstück"
+        ],
+        [
+          "Showroom des Bauträgers",
+          "Mehrere Projekte parallel",
+          "Bemusterung und Vertrieb an einem Ort",
+          "Kein Bezug zum konkreten Standort"
+        ],
+        [
+          "Temporäres Büro im Bestand",
+          "Kleine Projekte",
+          "Geringe Kosten",
+          "Wenig Präsentationsfläche"
+        ],
+        [
+          "Musterwohnung im Rohbau oder fertigen Abschnitt",
+          "Spätere Vertriebsphase",
+          "Räume real erleben",
+          "Erst ab Baufortschritt verfügbar"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "Physisches Modell und digitaler Wohnungsfinder",
+      "left": {
+        "title": "Architekturmodell allein",
+        "items": [
+          "Zeigt Baukörper, Umgebung und Maßstab sehr anschaulich",
+          "Status der Wohnungen wird mit Aufklebern oder Lämpchen gepflegt",
+          "Grundrisse und Preise liegen in getrennten Mappen",
+          "Kein Bezug zu dem, was der Interessent online gemerkt hat",
+          "Änderungen erfordern Handarbeit am Modell"
+        ]
+      },
+      "right": {
+        "title": "Modell plus Wohnungsfinder auf dem Bildschirm",
+        "items": [
+          "Modell für Orientierung, Bildschirm für Details",
+          "Live-Status frei, reserviert, verkauft aus derselben Quelle wie online",
+          "Wohnung auf der Fassade anklicken, Grundriss und Rundgang öffnen",
+          "Merkliste des Interessenten kann im Gespräch aufgerufen werden",
+          "Sonnenstand-Simulation beantwortet Lichtfragen direkt"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Warum das Modell trotzdem bleibt",
+      "body": "Ein gut gebautes Architekturmodell ist im Verkaufsbüro schwer zu ersetzen. Es schafft einen Ankerpunkt im Raum, um den sich Gespräche bilden. Besucher gehen darum herum, zeigen auf Balkone und vergleichen Höhen. Gerade ältere Interessenten und Familien mit Kindern finden über das Modell oft schneller Zugang als über einen Bildschirm.\n\nDie Arbeitsteilung ist deshalb klar: Das Modell zeigt das Ganze und die Umgebung, der Bildschirm zeigt die einzelne Wohnung mit ihren Daten. Ein Lichtsystem am Modell ist möglich, aber teuer in Wartung und Pflege. Ein digitaler Wohnungsfinder neben dem Modell erfüllt denselben Zweck und bleibt automatisch aktuell."
+    },
+    {
+      "type": "steps",
+      "heading": "Touchscreen-Präsentation im Verkaufsgespräch",
+      "intro": "Ein Touchscreen für Immobilien entfaltet seinen Wert im gemeinsamen Gespräch. So kann ein strukturierter Termin aussehen.",
+      "items": [
+        {
+          "title": "Einstieg über das Gebäude",
+          "text": "Am Modell oder auf der 3D-Ansicht klären, welche Seite des Hauses, welche Etage und welche Lage den Interessenten anspricht."
+        },
+        {
+          "title": "Merkliste aufrufen",
+          "text": "Hat der Interessent online Wohnungen gemerkt oder ein Exposé angefordert, beginnen Sie mit genau diesen Einheiten."
+        },
+        {
+          "title": "Filter gemeinsam setzen",
+          "text": "Zimmerzahl, Fläche, Budget und Außenfläche im Gespräch einstellen. Die passenden Wohnungen erscheinen auf der Fassade."
+        },
+        {
+          "title": "Wohnung im Detail",
+          "text": "Grundriss, 3D-Ansicht und 360°-Rundgang öffnen. Möblierung, Laufwege und Stauraum besprechen."
+        },
+        {
+          "title": "Licht und Ausblick",
+          "text": "Mit der Sonnenstand-Simulation zeigen, wann welche Räume Sonne bekommen, im Sommer und im Winter."
+        },
+        {
+          "title": "Kosten und Zeitplan",
+          "text": "Preis, Stellplatz, Beispielrechnung zu Nebenkosten und Zahlungsplan erläutern. Offene Fragen notieren."
+        },
+        {
+          "title": "Nächster Schritt",
+          "text": "Reservierung, zweiter Termin, Finanzierungsgespräch oder Exposé-Versand vereinbaren und direkt erfassen."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Bildschirm im Gespräch, nicht als Kiosk",
+      "body": "Ein unbegleiteter Touchscreen in der Ecke wird selten genutzt. Wirksamer ist ein großer Bildschirm am Besprechungstisch, den Vertrieb und Interessent gemeinsam bedienen. Für Wartezeiten kann ein zweites Gerät im Selbstbedienungsmodus laufen."
+    },
+    {
+      "type": "text",
+      "heading": "Technik für Touchscreen und Bildschirm",
+      "body": "Die Technik im Verkaufsbüro muss vor allem zuverlässig sein. Ein Bildschirm, der beim Termin nicht startet, ist schlimmer als gar keiner.\n\n- **Bildschirmgröße:** Für den Besprechungstisch reichen meist 55 bis 65 Zoll. Größer wirkt beeindruckend, ist aber im Sitzen schwer zu überblicken.\n- **Touch oder Tablet:** Ein Touchscreen ist intuitiv. Alternativ steuern Sie einen großen Bildschirm über ein Tablet in der Hand des Vertriebsmitarbeiters.\n- **Internetverbindung:** Eine stabile Leitung mit Reserve, etwa über einen mobilen Router als Ausfallsicherung.\n- **Browser im Kioskmodus:** Der Wohnungsfinder läuft im Vollbild, Adressleiste und Fremdinhalte sind ausgeblendet.\n- **Beleuchtung:** Spiegelungen durch Fenster prüfen, bevor der Bildschirm fest montiert wird.\n\nWeil ein browserbasierter Wohnungsfinder online wie im Büro identisch läuft, entfällt eine eigene Präsentationssoftware. Änderungen an Preisen oder Status sind sofort auf beiden Wegen sichtbar."
+    },
+    {
+      "type": "text",
+      "heading": "Musterwohnung: wann sie sich lohnt",
+      "body": "Eine Musterwohnung lässt Interessenten Raumhöhe, Licht und Materialien erleben. Das ist überzeugend, aber aufwendig. Zu den Musterwohnung-Kosten gehören neben Ausbau und Einrichtung auch entgangene oder verzögerte Verkaufserlöse, Reinigung, Versicherung und Betreuung.\n\nSie lohnt sich vor allem in diesen Fällen:\n\n- **Große Projekte** mit vielen ähnlichen Einheiten, bei denen eine Wohnung als Referenz für viele dient\n- **Hochwertiges Segment**, in dem Materialien und Details kaufentscheidend sind\n- **Ungewöhnliche Grundrisse**, etwa Maisonetten oder offene Lofts, die auf dem Plan schwer vorstellbar sind\n- **Späte Vertriebsphasen**, in denen ein Bauabschnitt schon steht und die Restvermarktung Schwung braucht\n\nIn frühen Phasen ersetzen 3D-Grundrisse, Renderings und 360°-Rundgänge die Musterwohnung weitgehend. Mehr dazu im Beitrag [Virtueller Rundgang im Neubau](/blog/virtueller-rundgang-neubau) und unter [Virtuelle Besichtigung](/use-cases/virtuelle-besichtigung)."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Bemusterung als Alternative",
+      "body": "Statt einer kompletten Musterwohnung genügt oft eine Bemusterungsecke im Verkaufsbüro: Bodenbeläge, Fliesen, Armaturen, Fensterprofile und Türdrücker zum Anfassen. Sie beantwortet viele Ausstattungsfragen bei einem Bruchteil des Aufwands."
+    },
+    {
+      "type": "text",
+      "heading": "Übergabe vom Termin ins CRM",
+      "body": "Das beste Gespräch nützt wenig, wenn die Ergebnisse auf einem Notizblock bleiben. Jeder Termin im Verkaufsbüro sollte mit einem dokumentierten Stand enden:\n\n- Welche Wohnungen wurden besprochen, mit Wohnungsnummer?\n- Welche Fragen sind offen, wer klärt sie bis wann?\n- Wie ist der Finanzierungsstand?\n- Was ist der vereinbarte nächste Schritt und wann?\n\nIdeal ist, wenn der Termin bereits online gebucht wurde und mit der Anfrage verknüpft ist. Dann kennt der Vertrieb vor dem Gespräch die Merkliste und die Herkunft des Interessenten. Nach dem Termin werden Status und Notizen ergänzt, im CRM oder im Dashboard. Wie Online-Terminbuchung und Besichtigungen zusammenspielen, beschreibt der Beitrag [Besichtigung digital organisieren](/blog/besichtigung-digital-organisieren)."
+    },
+    {
+      "type": "checklist",
+      "heading": "Ausstattung und Checkliste für das Verkaufsbüro",
+      "items": [
+        "Gut sichtbare Beschilderung und QR-Code zur Projektseite am Eingang",
+        "Architekturmodell mit Umgebung und Himmelsrichtung",
+        "Großer Bildschirm oder Touchscreen mit Wohnungsfinder im Kioskmodus",
+        "Stabiles Internet mit Ausfallreserve",
+        "Bemusterungsbereich mit den wichtigsten Materialien",
+        "Baubeschreibung, Teilungserklärung im Entwurf und Musterkaufvertrag zur Einsicht",
+        "Online buchbare Termine mit Kalenderdatei für Interessenten",
+        "Erfassung jedes Termins im CRM mit Wohnungsnummer",
+        "Aktuelle Preisliste nur aus der zentralen Quelle, keine ausgedruckten Altstände",
+        "Barrierefreier Zugang und Sitzgelegenheiten"
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Typische Fehler im Showroom des Bauträgers",
+      "items": [
+        {
+          "title": "Zwei Wahrheiten",
+          "text": "Am Modell klebt noch ein grüner Punkt, online ist die Wohnung reserviert. Interessenten verlieren Vertrauen."
+        },
+        {
+          "title": "Technik als Selbstzweck",
+          "text": "Aufwendige Installationen, die niemand bedient. Der Bildschirm ist Werkzeug für das Gespräch, keine Dekoration."
+        },
+        {
+          "title": "Kein Bezug zur Vorbereitung",
+          "text": "Der Interessent hat online drei Wohnungen gemerkt, im Büro beginnt das Gespräch trotzdem bei Null."
+        },
+        {
+          "title": "Fehlender Abschluss",
+          "text": "Termine enden ohne vereinbarten nächsten Schritt. Die Nachfassung beginnt dann mit Erinnerungslücken."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Personal und Öffnungszeiten im Verkaufsbüro",
+      "body": "Ein Verkaufsbüro ist nur so gut wie die Menschen, die dort arbeiten, und die Zeiten, zu denen es erreichbar ist. Viele Interessenten sind berufstätig und können nur abends oder am Wochenende. Feste Öffnungszeiten am Samstag und ein oder zwei lange Abende pro Woche haben sich in vielen Projekten bewährt. Ergänzend sollten Termine außerhalb dieser Zeiten online buchbar sein.\n\nFür die Besetzung gilt: lieber weniger Stunden mit gut vorbereitetem Personal als lange Öffnungszeiten mit Aushilfen, die bei Fragen zur Baubeschreibung passen müssen. Jeder, der im Büro berät, sollte Projekt, Grundrisse, Preise, Ausstattung, Zahlungsplan und Zeitplan sicher beherrschen und wissen, welche Fragen er an Fachleute weitergibt.\n\nPlanen Sie außerdem Spitzen ein. Zum Vertriebsstart, nach größeren Kampagnen oder rund um Richtfest und Baustellentage kommen deutlich mehr Besucher. Ein offener Tag mit festen Zeitfenstern, die vorab gebucht werden, verteilt den Andrang und sorgt dafür, dass jedes Gespräch genug Zeit bekommt. Die Buchung mit Kalenderdatei hilft Interessenten, den Termin nicht zu vergessen, und gibt dem Vertrieb eine verlässliche Planung.\n\nNach jedem dieser Tage lohnt eine kurze Auswertung: Wie viele Termine fanden statt, welche Wohnungen wurden besprochen, welche Fragen kamen immer wieder? Daraus entstehen bessere Unterlagen und eine bessere Vorbereitung für die nächste Welle."
+    },
+    {
+      "type": "text",
+      "heading": "Verkaufsbüro und Wohnungsfinder mit flatplan.de",
+      "body": "Der Wohnungsfinder von flatplan.de läuft im Browser und lässt sich im Verkaufsbüro auf einem großen Bildschirm genauso nutzen wie auf der Projektseite. Wohnungen werden auf der Fassade oder in der 3D-Ansicht angeklickt, mit Live-Status, Etagenplan, Grundriss, 360°-Rundgang und Sonnenstand-Simulation. Besichtigungstermine lassen sich online buchen, Anfragen kommen mit Wohnungsnummer an. 3D-Modelle und Renderings liefert auf Wunsch die Immowoo Group. Mehr dazu für Bauträger unter [Bauträger](/branchen/bautraeger)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Braucht ein Neubauprojekt heute noch ein Verkaufsbüro?",
+      "a": "Bei den meisten Projekten ja, allerdings mit anderer Rolle. Es dient weniger der Erstinformation als der Vertiefung, dem Vertrauensaufbau und der Vorbereitung von Reservierung und Notartermin."
+    },
+    {
+      "q": "Was kostet eine Musterwohnung?",
+      "a": "Das hängt stark von Ausstattung, Einrichtung und Dauer ab. Neben Ausbau und Möblierung sollten Sie Betreuung, Versicherung und den späteren Verkaufszeitpunkt der Wohnung einkalkulieren. Holen Sie projektbezogene Angebote ein."
+    },
+    {
+      "q": "Welche Bildschirmgröße eignet sich für einen Touchscreen im Verkaufsbüro?",
+      "a": "Für den Besprechungstisch haben sich 55 bis 65 Zoll bewährt. Wichtiger als die Größe sind Blickwinkel, Spiegelungsfreiheit und eine stabile Internetverbindung."
+    },
+    {
+      "q": "Ersetzt ein digitaler Wohnungsfinder das Architekturmodell?",
+      "a": "Nicht unbedingt. Das Modell vermittelt Maßstab und Umgebung, der Wohnungsfinder liefert Status und Details. Beide zusammen sind meist am wirkungsvollsten."
+    },
+    {
+      "q": "Wie dokumentiere ich Termine im Verkaufsbüro?",
+      "a": "Erfassen Sie jede besprochene Wohnung mit Nummer, offene Fragen, Finanzierungsstand und den vereinbarten nächsten Schritt direkt im CRM oder Dashboard."
+    },
+    {
+      "q": "Wo sollte das Verkaufsbüro liegen?",
+      "a": "Möglichst nah am Grundstück oder mit direktem Blick darauf, gut erreichbar und mit Parkmöglichkeiten. Ein Pavillon auf dem Baufeld schafft Sichtbarkeit und Bezug, erfordert aber Genehmigung und Erschließung. Ein Ladenlokal in der Nähe ist wetterunabhängig und oft schneller verfügbar. Wichtig ist eine gute Beschilderung vom Bauschild zum Büro, etwa mit QR-Code zur Terminbuchung, damit Spontanbesucher den Weg finden."
+    }
+  ],
+  "related": [
+    "virtueller-rundgang-neubau",
+    "besichtigung-digital-organisieren",
+    "sonnenstand-simulation-wohnung"
+  ],
+  "cta": {
+    "title": "Ein Wohnungsfinder für Website und Verkaufsbüro",
+    "text": "flatplan.de zeigt online und im Verkaufsbüro denselben Live-Status, mit Fassade, Grundriss, Rundgang und Sonnenstand für das Gespräch am Bildschirm."
+  }
+}

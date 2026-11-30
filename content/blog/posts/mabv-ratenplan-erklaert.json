@@ -1,0 +1,281 @@
+{
+  "slug": "mabv-ratenplan-erklaert",
+  "title": "MaBV-Ratenplan erklärt: Was Bauträger und Käufer wissen müssen",
+  "seoTitle": "MaBV-Ratenplan erklärt: Raten, Sicherheiten, Praxis",
+  "description": "Der MaBV-Ratenplan regelt, wann Käufer im Neubau zahlen. Hier sehen Sie alle Raten nach § 3 MaBV, die Sicherheiten und was der Vertrieb erklären sollte.",
+  "date": "2026-05-06",
+  "category": "Recht",
+  "keyword": "mabv ratenplan",
+  "keywords": [
+    "mabv raten",
+    "makler und bauträgerverordnung",
+    "zahlungsplan bauträger",
+    "§ 3 mabv",
+    "abschlagszahlungen neubau",
+    "bauträgervertrag zahlung"
+  ],
+  "image": "mabv-ratenplan-erklaert.webp",
+  "imageAlt": "Rohbau eines Mehrfamilienhauses aus Beton mit Schalungen und Turmkran vor klarem Himmel",
+  "intro": "Der MaBV-Ratenplan legt fest, in welchen Schritten Käufer einer Neubauwohnung den Kaufpreis an den Bauträger zahlen. Grundlage ist die Makler- und Bauträgerverordnung (MaBV), die Käufer davor schützt, Geld für Bauleistungen zu bezahlen, die noch nicht erbracht sind.\n\nFür Bauträger ist der Ratenplan zugleich Finanzierungsinstrument: Die Raten fließen mit dem Baufortschritt und reduzieren den Bedarf an Fremdkapital. Für Käufer ist er ein zentraler Punkt im Bauträgervertrag, den Banken bei der Finanzierung genau prüfen.\n\nDieser Beitrag erklärt die Raten nach § 3 Abs. 2 MaBV, die Voraussetzungen für die erste Zahlung, die Sicherheiten für Käufer und die Fragen, die der Vertrieb im Beratungsgespräch beantworten können sollte. Er ersetzt keine Rechtsberatung.",
+  "takeaways": [
+    "Die MaBV erlaubt Abschlagszahlungen nur nach tatsächlichem Baufortschritt und in höchstens sieben Raten.",
+    "Vor der ersten Rate müssen unter anderem Vormerkung, Lastenfreistellung und Baugenehmigung vorliegen.",
+    "Alternativ kann der Bauträger eine Bürgschaft nach § 7 MaBV stellen und von den Fälligkeitsvoraussetzungen abweichen.",
+    "Verbraucher haben zusätzlich Anspruch auf eine Sicherheit von 5 Prozent für die rechtzeitige und mangelfreie Herstellung.",
+    "Der Vertrieb sollte den Zahlungsplan verständlich erklären können, weil er für Finanzierung und Kaufentscheidung entscheidend ist."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was die Makler- und Bauträgerverordnung regelt",
+      "body": "Die Makler- und Bauträgerverordnung ist eine Verordnung auf Grundlage der Gewerbeordnung. Sie richtet sich an Gewerbetreibende, die als Makler, Darlehensvermittler, Bauträger oder Baubetreuer tätig sind, und regelt unter anderem Informationspflichten, Buchführung und den Umgang mit Vermögenswerten der Auftraggeber.\n\nFür den Neubauvertrieb ist vor allem § 3 MaBV wichtig. Er bestimmt, unter welchen Voraussetzungen ein Bauträger Zahlungen des Käufers entgegennehmen darf und in welchen Teilbeträgen dies nach Baufortschritt geschehen kann. Daraus ergibt sich der Zahlungsplan, der im Bauträgervertrag vereinbart und vom Notar beurkundet wird.\n\nDer Grundgedanke ist einfach: Der Käufer zahlt nur für das, was bereits gebaut ist, und er soll im Fall einer Insolvenz des Bauträgers nicht schutzlos dastehen. Den Wortlaut der Verordnung finden Sie auf [gesetze-im-internet.de](https://www.gesetze-im-internet.de/gewo_34cdv/__3.html)."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Keine Rechtsberatung",
+      "body": "Dieser Beitrag beschreibt die allgemeine Systematik der MaBV. Die konkrete Gestaltung eines Zahlungsplans und die Prüfung eines Bauträgervertrags gehören in die Hände von Notar, Rechtsanwalt oder einer fachkundigen Beratungsstelle."
+    },
+    {
+      "type": "list",
+      "heading": "Voraussetzungen für die erste MaBV-Rate",
+      "intro": "Bevor der Bauträger überhaupt Geld annehmen darf, müssen nach § 3 Abs. 1 MaBV im Wesentlichen folgende Voraussetzungen erfüllt sein:",
+      "items": [
+        "Ein wirksamer Bauträgervertrag liegt vor, und dem Bauträger stehen keine vertraglichen Rücktrittsrechte mehr zu, die die Durchführung gefährden.",
+        "Zugunsten des Käufers ist eine Auflassungsvormerkung im Grundbuch eingetragen, die seinen Anspruch auf Eigentumsübertragung sichert.",
+        "Die Freistellung von Grundpfandrechten, die der Vormerkung im Rang vorgehen, ist gesichert, typischerweise durch eine Freistellungserklärung der finanzierenden Bank des Bauträgers.",
+        "Die Baugenehmigung ist erteilt oder es ist bestätigt, dass mit dem Bau nach Baurecht begonnen werden darf."
+      ],
+      "ordered": false
+    },
+    {
+      "type": "table",
+      "heading": "Die MaBV-Raten nach Baufortschritt",
+      "intro": "§ 3 Abs. 2 MaBV nennt Höchstsätze für einzelne Bauabschnitte. Die Prozentangaben ab der zweiten Zeile beziehen sich auf die restliche Vertragssumme von 70 Prozent. Der Vertrag fasst diese Teilbeträge zu höchstens sieben Raten zusammen.",
+      "columns": [
+        "Bauabschnitt",
+        "Anteil",
+        "Bezugsgröße"
+      ],
+      "rows": [
+        [
+          "Beginn der Erdarbeiten",
+          "30 %",
+          "Vertragssumme (20 % bei Erbbaurecht)"
+        ],
+        [
+          "Rohbaufertigstellung einschließlich Zimmererarbeiten",
+          "40 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Herstellung der Dachflächen und Dachrinnen",
+          "8 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Rohinstallation der Heizungsanlagen",
+          "3 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Rohinstallation der Sanitäranlagen",
+          "3 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Rohinstallation der Elektroanlagen",
+          "3 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Fenstereinbau einschließlich Verglasung",
+          "10 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Innenputz, ausgenommen Beiputzarbeiten",
+          "6 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Estrich",
+          "3 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Fliesenarbeiten im Sanitärbereich",
+          "4 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Bezugsfertigkeit, Zug um Zug gegen Besitzübergabe",
+          "12 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Fassadenarbeiten",
+          "3 %",
+          "restliche Vertragssumme"
+        ],
+        [
+          "Vollständige Fertigstellung",
+          "5 %",
+          "restliche Vertragssumme"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "MaBV-Raten in der Praxis: ein Beispiel",
+      "body": "Weil die MaBV nur Höchstsätze vorgibt und höchstens sieben Raten zulässt, bündeln Bauträger die Bauabschnitte in ihrem Zahlungsplan. Ein typisches Muster sieht so aus:\n\n**Beispiel:** Kaufpreis 500.000 Euro. Die erste Rate von 30 Prozent beträgt 150.000 Euro und wird nach Beginn der Erdarbeiten fällig. Die restlichen 350.000 Euro verteilen sich nach den Prozentsätzen der Tabelle. Die Rohbaurate beträgt dann 40 Prozent von 350.000 Euro, also 140.000 Euro. Die Rate für Bezugsfertigkeit beträgt 12 Prozent davon, also 42.000 Euro, und die Schlussrate von 5 Prozent 17.500 Euro.\n\nWelche Abschnitte zusammengefasst werden, entscheidet der Bauträger bei der Vertragsgestaltung. Häufig werden etwa Dach und Rohinstallationen oder Innenputz, Estrich und Fliesen gebündelt. Die Summe einer zusammengefassten Rate ergibt sich aus den addierten Prozentsätzen der enthaltenen Abschnitte.\n\nFür Käufer wichtig: Eine Rate wird erst fällig, wenn der jeweilige Bauabschnitt tatsächlich erreicht ist. Der Bauträger zeigt dies in der Regel schriftlich an, häufig mit Bestätigung eines Bauleiters oder Sachverständigen."
+    },
+    {
+      "type": "text",
+      "heading": "Sicherheiten für Käufer im Bauträgervertrag",
+      "body": "Neben dem Ratenplan sieht das Recht weitere Sicherungen vor, die im Zusammenhang mit dem Zahlungsplan eine Rolle spielen.\n\n**Auflassungsvormerkung:** Sie sichert den Anspruch des Käufers auf Übertragung des Eigentums. Spätere Belastungen oder Verfügungen über das Grundstück sind ihm gegenüber unwirksam.\n\n**Freistellungserklärung:** Die Bank, die das Projekt des Bauträgers finanziert, verpflichtet sich, das Kaufobjekt von ihren Grundschulden freizugeben, sobald der Käufer den geschuldeten Kaufpreis gezahlt hat.\n\n**Sicherheit nach § 650m Abs. 2 BGB:** Ist der Käufer Verbraucher, hat er bei der ersten Abschlagszahlung Anspruch auf eine Sicherheit in Höhe von 5 Prozent der Vergütung für die rechtzeitige Herstellung ohne wesentliche Mängel. Häufig wird dies durch Einbehalt von der ersten Rate oder durch eine Bürgschaft geregelt.\n\n**Bürgschaft nach § 7 MaBV:** Statt die Voraussetzungen des § 3 MaBV einzuhalten, kann der Bauträger eine Bürgschaft eines Kreditinstituts oder Versicherers über alle empfangenen Zahlungen stellen. Dann sind auch abweichende Zahlungspläne möglich. In der Praxis ist dieses Modell seltener als der klassische Ratenplan."
+    },
+    {
+      "type": "compare",
+      "heading": "Zahlungsplan beim Bauträger: Ratenplan oder Bürgschaft",
+      "left": {
+        "title": "Ratenplan nach § 3 MaBV",
+        "items": [
+          "Zahlung nur nach erreichtem Baufortschritt",
+          "Höchstens sieben Raten",
+          "Vormerkung und Lastenfreistellung vor der ersten Rate",
+          "Weit verbreitet und für Banken vertraut"
+        ]
+      },
+      "right": {
+        "title": "Bürgschaft nach § 7 MaBV",
+        "items": [
+          "Sicherheit über alle empfangenen Zahlungen",
+          "Abweichende Fälligkeiten möglich",
+          "Bürgschaftskosten für den Bauträger",
+          "Seltener, aber in bestimmten Konstellationen sinnvoll"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Bedeutung des MaBV-Ratenplans für Vertrieb und Kommunikation",
+      "body": "Für viele Käufer ist der Ratenplan ungewohnt. Wer bisher nur Bestandsimmobilien kennt, erwartet eine Zahlung des gesamten Kaufpreises bei Übergabe. Im Neubau dagegen beginnen die Zahlungen schon mit dem Baubeginn, und Bereitstellungszinsen der Bank können ein Thema werden.\n\nDer Vertrieb sollte deshalb nicht nur den Kaufpreis, sondern den Zahlungsplan erklären können. Dazu gehört:\n\n- wann ungefähr welche Rate fällig wird, abhängig vom geplanten Bauablauf\n- dass der Käufer erst zahlt, wenn der Bauabschnitt erreicht ist\n- welche Sicherheiten bestehen\n- dass die finanzierende Bank des Käufers den Zahlungsplan kennen und berücksichtigen muss\n\nFür Bauträger ist der Ratenplan eng mit der Projektfinanzierung verknüpft. Banken achten neben der Vorverkaufsquote darauf, wann Käuferzahlungen eingehen. Wer die Vorverkaufsphase verkürzt, beeinflusst damit auch den Liquiditätsverlauf. Mehr zu diesem Zusammenhang lesen Sie in [Bauträgerfinanzierung: Grundlagen](/blog/bautraegerfinanzierung-grundlagen) und auf der Seite für [Bauträger](/branchen/bautraeger)."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Zahlungsplan als Zeitachse zeigen",
+      "body": "Viele Käufer verstehen den Ratenplan besser als Zeitachse: geplanter Baubeginn, Rohbau, Innenausbau, Übergabe. Legen Sie dem Exposé eine einfache Übersicht bei und weisen Sie darauf hin, dass die Termine vom tatsächlichen Baufortschritt abhängen."
+    },
+    {
+      "type": "steps",
+      "heading": "Wie eine MaBV-Rate fällig wird",
+      "intro": "Der Ablauf ist bei den meisten Bauträgern ähnlich.",
+      "items": [
+        {
+          "title": "Bauabschnitt erreicht",
+          "text": "Die Bauleitung stellt fest, dass der im Zahlungsplan definierte Abschnitt fertiggestellt ist."
+        },
+        {
+          "title": "Anzeige an den Käufer",
+          "text": "Der Bauträger teilt dem Käufer schriftlich mit, dass die Rate fällig ist, häufig mit Bautenstandsbericht oder Bestätigung."
+        },
+        {
+          "title": "Abruf bei der Bank",
+          "text": "Der Käufer leitet die Anforderung an seine finanzierende Bank weiter, die den Betrag aus dem Darlehen auszahlt."
+        },
+        {
+          "title": "Zahlung auf das angegebene Konto",
+          "text": "Die Zahlung erfolgt auf das im Vertrag genannte Konto, häufig ein Projektkonto bei der finanzierenden Bank des Bauträgers."
+        },
+        {
+          "title": "Dokumentation",
+          "text": "Beide Seiten bewahren Anforderung und Zahlungsnachweis auf. Für Käufer ist dies auch bei späteren Mängelfragen relevant."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Häufige Käuferfragen zum Zahlungsplan",
+      "items": [
+        {
+          "title": "Muss ich schon vor dem Einzug zahlen?",
+          "text": "Ja. Im Neubau zahlen Käufer nach Baufortschritt, die erste Rate meist kurz nach Baubeginn. Bis zur Übergabe ist der größte Teil des Kaufpreises gezahlt."
+        },
+        {
+          "title": "Was kostet mich die Wartezeit?",
+          "text": "Banken berechnen für nicht abgerufene Darlehensbeträge häufig Bereitstellungszinsen. Käufer sollten die bereitstellungszinsfreie Zeit mit dem voraussichtlichen Bauablauf abgleichen."
+        },
+        {
+          "title": "Woher weiß ich, dass der Abschnitt fertig ist?",
+          "text": "Der Bauträger zeigt die Fälligkeit an. Käufer können den Bautenstand prüfen oder durch einen Sachverständigen prüfen lassen."
+        },
+        {
+          "title": "Was passiert bei Insolvenz des Bauträgers?",
+          "text": "Vormerkung und Freistellungserklärung schützen den Anspruch auf das Eigentum und die gezahlten Beträge im Rahmen der MaBV-Systematik. Die Abwicklung im Einzelfall ist rechtlich komplex."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste für den Vertrieb: MaBV-Raten richtig erklären",
+      "items": [
+        "Zahlungsplan aus dem Vertragsentwurf liegt dem Vertrieb vor.",
+        "Geplante Termine der Bauabschnitte sind als voraussichtlich gekennzeichnet.",
+        "Die Sicherheiten Vormerkung, Freistellung und 5-Prozent-Sicherheit können in einfachen Worten erklärt werden.",
+        "Käufer werden auf Bereitstellungszinsen und Abstimmung mit der Bank hingewiesen.",
+        "Bei Rechtsfragen wird auf Notar oder Anwalt verwiesen, nicht improvisiert.",
+        "Exposé und Grundriss der Wohnung sind aktuell und mit der Wohnungsnummer im Vertrag identisch."
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Typische Fehler beim Zahlungsplan des Bauträgers",
+      "items": [
+        "Der Vertrieb nennt feste Zahlungstermine, obwohl die Fälligkeit vom tatsächlichen Baufortschritt abhängt.",
+        "Käufer erfahren erst im Notartermin, dass die erste Rate schon kurz nach Baubeginn fällig wird.",
+        "Die 5-Prozent-Sicherheit für Verbraucher wird im Gespräch nicht erwähnt und sorgt später für Verwirrung.",
+        "Exposé, Preisliste und Vertragsentwurf nennen unterschiedliche Kaufpreise, weil sie aus verschiedenen Quellen stammen.",
+        "Fragen zur Wirksamkeit einzelner Klauseln werden vom Vertrieb beantwortet statt an Notar oder Anwalt verwiesen."
+      ],
+      "ordered": false
+    },
+    {
+      "type": "text",
+      "heading": "MaBV-Ratenplan und digitale Vertriebsunterlagen",
+      "body": "Der Ratenplan steht im Vertrag, aber die Fragen dazu entstehen viel früher, oft schon beim ersten Blick auf Preis und Grundriss. Je besser die Unterlagen aufbereitet sind, desto konzentrierter verläuft das Beratungsgespräch.\n\nEin Exposé je Wohnung mit aktuellem Preis, Grundriss und Hinweis auf den Zahlungsablauf hilft Käufern, ihre Finanzierung vorzubereiten. flatplan.de erzeugt ein solches [Exposé je Wohnung](/funktionen/pdf-expose) nach Bestätigung der E-Mail-Adresse, sodass Käufer mit aktuellen Daten zur Bank gehen. Wie der weitere Weg bis zur Beurkundung aussieht, beschreibt der Beitrag [Vom Interessenten zum Notartermin](/blog/bautraegervertrag-ablauf-notar)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie viele Raten erlaubt die MaBV?",
+      "a": "Die MaBV lässt höchstens sieben Teilbeträge zu. Die in § 3 Abs. 2 genannten Bauabschnitte werden dazu im Vertrag zu Raten zusammengefasst."
+    },
+    {
+      "q": "Wann wird die erste Rate nach MaBV fällig?",
+      "a": "Nach Beginn der Erdarbeiten, sofern die Voraussetzungen des § 3 Abs. 1 MaBV vorliegen: wirksamer Vertrag, eingetragene Vormerkung, gesicherte Lastenfreistellung und Baugenehmigung."
+    },
+    {
+      "q": "Darf ein Bauträger vom MaBV-Ratenplan abweichen?",
+      "a": "Zugunsten des Käufers ja, etwa durch spätere oder geringere Raten. Ungünstigere Abweichungen sind nur zulässig, wenn der Bauträger eine Sicherheit nach § 7 MaBV stellt."
+    },
+    {
+      "q": "Was ist die 5-Prozent-Sicherheit?",
+      "a": "Verbraucher haben nach § 650m Abs. 2 BGB Anspruch auf eine Sicherheit von 5 Prozent der Vergütung für die rechtzeitige und im Wesentlichen mangelfreie Herstellung. Sie wird meist durch Einbehalt oder Bürgschaft gewährt."
+    },
+    {
+      "q": "Was passiert mit der Schlussrate bei Mängeln?",
+      "a": "Die Rate für die vollständige Fertigstellung wird erst fällig, wenn das Objekt vollständig fertiggestellt ist. Bei Mängeln können Käufer unter Umständen einen Teil zurückhalten. Hier ist im Einzelfall rechtlicher Rat sinnvoll."
+    }
+  ],
+  "related": [
+    "bautraegervertrag-ablauf-notar",
+    "bautraegerfinanzierung-grundlagen",
+    "reservierung-neubauwohnung-ablauf"
+  ],
+  "cta": {
+    "title": "Käufer informiert durch den Vorverkauf führen",
+    "text": "Grundriss, Exposé und Status je Wohnung an einer Stelle: So bleiben Beratungsgespräche konzentriert auf die Fragen, die wirklich zählen."
+  }
+}

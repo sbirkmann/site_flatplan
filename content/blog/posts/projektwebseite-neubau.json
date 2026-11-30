@@ -1,0 +1,258 @@
+{
+  "slug": "projektwebseite-neubau",
+  "title": "Projektwebseite Neubau: Aufbau, Inhalte und Pflichtangaben",
+  "seoTitle": "Projektwebseite Neubau: Aufbau, Inhalte, Pflichten",
+  "description": "Projektwebseite fürs Neubauprojekt: Fragen, die sie beantworten muss, Struktur, Wohnungsfinder, Pflichtangaben, Ladezeit, Mobilnutzung und Messung.",
+  "date": "2026-10-21",
+  "category": "Marketing",
+  "keyword": "projektwebseite neubau",
+  "keywords": [
+    "landingpage neubauprojekt",
+    "immobilien projektseite",
+    "website bauträger",
+    "projektseite neubau inhalte",
+    "energieausweis website"
+  ],
+  "image": "projektwebseite-neubau.webp",
+  "imageAlt": "Smartphone in der Hand vor einer Baustelle, auf dem Bildschirm ein abstraktes Gebäudebild, mit geringer Schärfentiefe",
+  "intro": "Die Projektwebseite im Neubau ist der Ort, an dem aus Aufmerksamkeit eine Anfrage wird. Bauzaun, Portal-Inserat, Anzeige und Newsletter wecken Interesse, aber die Entscheidung, sich zu melden, fällt fast immer auf der Projektseite. Dort prüfen Interessenten Lage, Grundrisse, Preise und Seriosität des Bauträgers, oft auf dem Smartphone, oft direkt vor der Baustelle.\n\nDieser Artikel zeigt, welche Fragen eine Projektseite beantworten muss, wie eine bewährte Struktur aussieht, warum der Wohnungsfinder ihr Herzstück ist, welche Pflichtangaben gelten und worauf es bei Ladezeit, Mobilnutzung und Messung ankommt. Am Ende finden Sie eine Checkliste für den Livegang.",
+  "takeaways": [
+    "Eine Projektwebseite muss die Fragen der Interessenten in der Reihenfolge beantworten, in der sie entstehen: Wo, wie, welche Wohnung, was kostet sie, wie geht es weiter.",
+    "Eine eigene Projektseite ist einer Unterseite auf der Bauträger-Website meist überlegen, weil sie auf ein Ziel ausgerichtet ist.",
+    "Der Wohnungsfinder mit Live-Status ist das Herzstück, auf das alle anderen Inhalte hinführen.",
+    "Impressum, Datenschutzerklärung und Energieangaben in Anzeigen gehören zu den Pflichten. Lassen Sie die Umsetzung rechtlich prüfen.",
+    "Die meisten Besucher kommen mobil. Ladezeit, lesbare Grundrisse und gut erreichbare Anfrage-Buttons entscheiden über die Anfragequote."
+  ],
+  "sections": [
+    {
+      "type": "list",
+      "heading": "Welche Fragen die Projektseite beantworten muss",
+      "intro": "Interessenten kommen mit einer Reihe von Fragen, die sie nacheinander klären. Eine gute Projektseite beantwortet sie in dieser Reihenfolge, ohne dass jemand suchen muss.",
+      "ordered": true,
+      "items": [
+        "Wo liegt das Projekt, und was gibt es in der Umgebung?",
+        "Wie sieht das Gebäude aus, und wer baut es?",
+        "Welche Wohnungen gibt es, und welche sind noch frei?",
+        "Wie sind die Grundrisse, wie viel Licht gibt es, welche Ausstattung?",
+        "Was kostet die Wohnung, und welche Nebenkosten kommen hinzu?",
+        "Wann ist die Fertigstellung geplant?",
+        "Wie läuft der Kauf ab, von der Reservierung bis zur Übergabe?",
+        "Wie erreiche ich jemanden, und wann bekomme ich eine Antwort?"
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "Eigene Landingpage fürs Neubauprojekt oder Unterseite?",
+      "left": {
+        "title": "Unterseite auf der Bauträger-Website",
+        "items": [
+          "Projekt konkurriert mit Unternehmensnavigation und anderen Projekten",
+          "Gestaltung an das Unternehmensdesign gebunden",
+          "Längere Adresse, schlechter für Bauzaun und Print",
+          "Änderungen hängen am Redaktionsprozess der Hauptseite",
+          "Messung vermischt sich mit Unternehmensbesuchen"
+        ]
+      },
+      "right": {
+        "title": "Eigene Projektseite",
+        "items": [
+          "Alle Inhalte auf das eine Ziel ausgerichtet: Anfrage",
+          "Gestaltung passend zum Projekt-Branding",
+          "Kurze, einprägsame Adresse mit dem Projektnamen",
+          "Schnell anpassbar in jeder Vertriebsphase",
+          "Klare Auswertung nur für dieses Projekt"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Struktur der Projektwebseite: Lage, Architektur, Wohnungen, Ausstattung, Kontakt",
+      "body": "Bewährt hat sich eine lange Startseite mit klaren Abschnitten, ergänzt um wenige Unterseiten für Details. So erfasst ein Besucher beim Scrollen das ganze Projekt, und wer tiefer einsteigen will, findet Grundrisse, Baubeschreibung oder Ablauf auf eigenen Seiten.\n\n**Einstieg:** Ein starkes Bild oder Rendering, der Projektname, ein Satz zur Positionierung und zwei klare Handlungsangebote, etwa „Wohnungen ansehen“ und „Auf die Warteliste“. Kein Text-Block, kein Slider mit fünf Botschaften.\n\n**Lage:** Karte, Entfernungen zu wichtigen Zielen wie Bahnhof, Schule, Einkauf und Grünflächen, ein kurzer Text zum Viertel. Konkrete Minutenangaben sind hilfreicher als Adjektive.\n\n**Architektur und Bauträger:** Gestaltungsidee, Bauweise, Energiestandard, wer plant und wer baut. Referenzen des Bauträgers schaffen Vertrauen, gerade bei Käufern, die zum ersten Mal vom Plan kaufen.\n\n**Wohnungen:** Der Wohnungsfinder mit allen Einheiten, Status, Grundrissen und Preisen. Dazu mehr im nächsten Abschnitt.\n\n**Ausstattung:** Die wichtigsten Merkmale in Stichpunkten, Bilder von Materialien, ein Link zur vollständigen Baubeschreibung. Wie Sie diese verständlich aufbereiten, zeigt der Artikel [Baubeschreibung verständlich machen](/blog/baubeschreibung-verstaendlich).\n\n**Ablauf und Kauf:** Reservierung, Notartermin, Ratenplan nach MaBV, Bauzeit, Übergabe. Ein kurzer Überblick nimmt Erstkäufern die Unsicherheit.\n\n**Kontakt:** Ansprechpartner mit Foto und Namen, Telefonnummer, Anfrageformular, Öffnungszeiten des Verkaufsbüros, Möglichkeit, Besichtigungstermine zu buchen."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Jeder Abschnitt endet mit einem nächsten Schritt",
+      "body": "Am Ende von Lage, Architektur und Ausstattung sollte jeweils ein Button zum Wohnungsfinder oder zur Anfrage stehen. Interessenten entscheiden an unterschiedlichen Stellen, dass sie genug gesehen haben."
+    },
+    {
+      "type": "text",
+      "heading": "Wohnungsfinder als Herzstück der Immobilien-Projektseite",
+      "body": "Alle anderen Abschnitte führen auf eine Frage hin: Welche Wohnung passt zu mir, und ist sie noch frei? Der Wohnungsfinder beantwortet sie. Interessenten sehen das Gebäude, klicken auf eine Einheit und erhalten Grundriss, Fläche, Etage, Ausrichtung, Preis und Status. Filter helfen, die Auswahl nach Zimmerzahl, Fläche oder Budget einzugrenzen.\n\nDer Finder sollte prominent platziert sein, idealerweise direkt nach dem Einstieg oder über einen gut sichtbaren Button erreichbar. Verstecken Sie ihn nicht hinter einer Unterseite „Wohnungen“, die man erst finden muss.\n\nZwei Funktionen machen den Unterschied zur statischen Preisliste. Erstens der Live-Status: Was auf der Seite frei ist, ist auch frei. Zweitens die Anfrage aus der Wohnung heraus, die die Wohnungsnummer automatisch mitliefert. So entstehen Anfragen, mit denen der Vertrieb sofort arbeiten kann. Mehr zu den Varianten im Artikel [Was ist ein interaktiver Wohnungsfinder?](/blog/interaktiver-wohnungsfinder-was-ist-das)\n\nflatplan.de lässt sich per iframe in eine bestehende Projektseite einbetten oder unter eigener Domain betreiben. Wie die Einbindung technisch funktioniert, beschreibt der Beitrag [Wohnungsfinder in die Website einbinden](/blog/wohnungsfinder-einbinden-website)."
+    },
+    {
+      "type": "table",
+      "heading": "Pflichtangaben: Impressum, Energieausweis, Datenschutz",
+      "intro": "Die folgende Übersicht nennt typische rechtliche Anforderungen an eine Projektwebseite in Deutschland. Sie ist eine Orientierung und keine Rechtsberatung. Lassen Sie Ihre Seite von einer Kanzlei oder Ihrem Datenschutzbeauftragten prüfen.",
+      "columns": [
+        "Angabe",
+        "Grundlage",
+        "Was zu beachten ist"
+      ],
+      "rows": [
+        [
+          "Impressum",
+          "§ 5 DDG (früher TMG)",
+          "Leicht erkennbar, unmittelbar erreichbar, ständig verfügbar. Angaben zum Anbieter, Vertretung, Registereintrag, Kontakt."
+        ],
+        [
+          "Datenschutzerklärung",
+          "Art. 13 DSGVO",
+          "Beschreibt tatsächlich eingesetzte Dienste, Formulare, Messung und Rechte der Betroffenen."
+        ],
+        [
+          "Hinweis an Formularen",
+          "DSGVO",
+          "Kurzer Hinweis auf die Datenschutzerklärung, Einwilligungen für Newsletter getrennt."
+        ],
+        [
+          "Energieangaben in Anzeigen",
+          "§ 87 GEG",
+          "Wenn ein Energieausweis vorliegt, sind bestimmte Angaben bei kommerziellen Immobilienanzeigen zu machen. Bei Neubauten vor Fertigstellung ist die Lage im Einzelfall zu prüfen."
+        ],
+        [
+          "Preisangaben",
+          "Preisangabenverordnung",
+          "Werden Preise gegenüber Verbrauchern genannt, müssen sie die Gesamtpreise sein. Hinweise auf zusätzliche Kosten wie Stellplätze klar formulieren."
+        ],
+        [
+          "Einwilligung bei Cookies",
+          "§ 25 TDDDG",
+          "Einwilligung, wenn nicht notwendige Informationen auf dem Endgerät gespeichert oder ausgelesen werden."
+        ],
+        [
+          "Bildrechte",
+          "Urheberrecht",
+          "Nutzungsrechte an Renderings, Fotos und Karten für alle Einsatzzwecke klären."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Visualisierungen kennzeichnen",
+      "body": "Renderings zeigen einen geplanten Zustand. Ein Hinweis wie „Visualisierung, Abweichungen möglich“ im Umfeld der Bilder oder in der Baubeschreibung beugt Missverständnissen vor. Verbindlich sind Baubeschreibung und Kaufvertrag. Die genaue Formulierung sollten Sie rechtlich abstimmen."
+    },
+    {
+      "type": "text",
+      "heading": "Ladezeit und Mobilnutzung",
+      "body": "Viele Besucher einer Projektseite kommen mobil, über einen QR-Code am Bauzaun, einen Social-Media-Beitrag oder einen Link im Newsletter. Sie stehen vielleicht gerade vor der Baustelle, mit wechselndem Empfang. Eine Seite, die mit großen, unkomprimierten Renderings mehrere Sekunden lädt, verliert genau diese Besucher.\n\nPraktische Regeln für eine schnelle, mobile Projektseite:\n\n- Bilder in modernen Formaten wie WebP oder AVIF, passend zur Bildschirmgröße ausgeliefert\n- Keine automatisch startenden Videos im Einstieg, oder nur stark komprimiert und ohne Ton\n- Wenige externe Skripte, Schriften möglichst selbst gehostet\n- Grundrisse, die auf dem Smartphone vergrößerbar und lesbar sind\n- Anfrage- und Telefon-Button auf dem Smartphone gut erreichbar, ohne dass er Inhalte verdeckt\n- Formulare mit wenigen Feldern und passenden Eingabetypen, etwa Zahlentastatur für die Telefonnummer\n\nGoogle bewertet mit den Core Web Vitals unter anderem, wie schnell der wichtigste Inhalt sichtbar ist und wie stabil das Layout beim Laden bleibt. Für eine Projektseite, die auch über die Suche gefunden werden soll, lohnt ein regelmäßiger Blick auf diese Werte. Auch die Barrierefreiheit verdient Aufmerksamkeit, siehe [Barrierefreiheit auf der Immobilien-Website](/blog/barrierefreiheit-immobilien-website)."
+    },
+    {
+      "type": "cards",
+      "heading": "Inhalte, die eine Website für Bauträger besser machen",
+      "items": [
+        {
+          "title": "Sonnenstand",
+          "text": "Eine Simulation zeigt, wann welche Räume Sonne bekommen. Hilft bei einer der häufigsten Fragen."
+        },
+        {
+          "title": "3D-Grundriss und Rundgang",
+          "text": "Räume plastisch erleben, bevor sie gebaut sind."
+        },
+        {
+          "title": "Baufortschritt",
+          "text": "Regelmäßige Fotos und kurze Meldungen zeigen, dass es vorangeht."
+        },
+        {
+          "title": "Ablauf des Kaufs",
+          "text": "Von der Reservierung bis zur Übergabe in wenigen Schritten erklärt."
+        },
+        {
+          "title": "Häufige Fragen",
+          "text": "Stellplätze, Keller, Sonderwünsche, Fertigstellung, Nebenkosten."
+        },
+        {
+          "title": "Warteliste",
+          "text": "Vor dem Vertriebsstart der wichtigste Inhalt: Interesse sammeln, mit Countdown zum Start."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Messung und Optimierung der Projektwebseite",
+      "body": "Eine Projektseite ist nie fertig. In jeder Vertriebsphase verschieben sich Inhalte und Schwerpunkte: Vor dem Start steht die Warteliste im Vordergrund, danach der Wohnungsfinder, am Ende die letzten freien Einheiten. Damit Sie wissen, was funktioniert, brauchen Sie wenige, klare Kennzahlen.\n\nSinnvoll sind Besuche je Kanal (über UTM-Parameter), Aufrufe einzelner Wohnungen, Anfragen und Wartelisten-Einträge, jeweils je Kanal und Zeitraum. Auffällig viele Aufrufe einer Wohnung bei wenigen Anfragen können auf einen Preis oder Grundriss hinweisen, der Fragen aufwirft. Viele Besuche aus einem Kanal bei wenigen Anfragen auf eine unpassende Zielgruppe.\n\nFür die Messung gibt es eine datensparsame Alternative zum klassischen Tracking mit Cookie-Banner: Zählung von Aufrufen und Quellen ohne Speicherung auf dem Endgerät und ohne Wiedererkennung von Personen. flatplan.de misst auf diese Weise, ohne Cookie-Banner und ohne IP-Speicherung. Ob das Banner auf Ihrer gesamten Seite entfallen kann, hängt von allen eingebundenen Diensten ab. Mehr dazu im Artikel [UTM-Tracking für Neubau-Kampagnen](/blog/neubau-kampagnen-utm-tracking)."
+    },
+    {
+      "type": "steps",
+      "heading": "Die Projektwebseite für den Neubau in Phasen aufbauen",
+      "intro": "Die Seite muss nicht am ersten Tag vollständig sein. Sie wächst mit dem Projekt.",
+      "items": [
+        {
+          "title": "Vorvermarktung",
+          "text": "Einstiegsbild, Lage, Architektur, Warteliste mit Countdown, Kontakt, Impressum und Datenschutz. Kurze Adresse für Bauzaun und Print."
+        },
+        {
+          "title": "Vertriebsstart",
+          "text": "Wohnungsfinder mit Live-Status, Grundrisse, Preise, Ausstattung, Ablauf des Kaufs, Besichtigungstermine."
+        },
+        {
+          "title": "Aktive Vertriebsphase",
+          "text": "Baufortschritt, häufige Fragen ergänzen, Inhalte nach Anfragen verbessern, Kampagnen mit eigenen Einstiegen."
+        },
+        {
+          "title": "Restvermarktung",
+          "text": "Freie Einheiten in den Vordergrund, verkaufte ausblenden oder zurücknehmen, Suchagent prominent anbieten."
+        },
+        {
+          "title": "Nach dem Abverkauf",
+          "text": "Seite als Referenz umgestalten oder auf die Unternehmensseite umleiten, Formulare entfernen, Daten nach Löschfristen behandeln."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste für den Livegang der Projektseite",
+      "items": [
+        "Kurze Domain mit Projektnamen registriert und eingerichtet",
+        "Einstieg mit Rendering, Projektname, Positionierung und zwei klaren Handlungsangeboten",
+        "Lage mit Karte und konkreten Entfernungen",
+        "Wohnungsfinder prominent erreichbar, mit Live-Status und Anfrage je Wohnung",
+        "Grundrisse auf dem Smartphone lesbar",
+        "Ansprechpartner mit Namen, Telefonnummer und Antwortzeit",
+        "Impressum und Datenschutzerklärung vollständig und erreichbar",
+        "Energieangaben, Preisangaben und Hinweise zu Visualisierungen rechtlich geprüft",
+        "Bilder komprimiert, Seite mobil in wenigen Sekunden geladen",
+        "Messung eingerichtet, UTM-Konvention für alle Kanäle festgelegt",
+        "QR-Codes für Bauzaun und Print getestet",
+        "Alle Formulare und Bestätigungsmails einmal vollständig durchgespielt"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Projektseiten mit flatplan.de",
+      "body": "flatplan.de liefert das Herzstück der Projektseite: einen Wohnungsfinder, in dem Interessenten Wohnungen auf der Fassade anklicken, Live-Status, Grundriss, 360°-Rundgang und Sonnenstand sehen und mit Wohnungsnummer anfragen. Vor dem Vertriebsstart sammelt eine Warteliste mit Countdown Interesse. Der Finder wird per iframe eingebettet oder läuft unter eigener Domain. Mehr unter [Features](/features) und für Projektentwickler unter [Projektentwicklung](/branchen/projektentwicklung)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Brauche ich für jedes Neubauprojekt eine eigene Website?",
+      "a": "Bei Projekten mit mehreren Einheiten und längerer Vermarktung lohnt sich in der Regel eine eigene Projektseite mit kurzer Adresse. Bei sehr kleinen Projekten kann eine gut gemachte Unterseite auf der Unternehmenswebsite genügen."
+    },
+    {
+      "q": "Sollte ich Preise auf der Projektseite zeigen?",
+      "a": "Sichtbare Preise helfen Interessenten bei der Selbstauswahl und führen zu passenderen Anfragen. Einzelne Einheiten können auf „Preis auf Anfrage“ stehen, etwa Penthäuser oder Gewerbeflächen."
+    },
+    {
+      "q": "Wie lange dauert der Aufbau einer Projektwebseite?",
+      "a": "Das hängt vom vorhandenen Material ab. Mit fertigen Renderings, Texten und Plänen ist eine erste Version mit Warteliste schnell möglich. Der Wohnungsfinder kann bis zum Vertriebsstart folgen."
+    },
+    {
+      "q": "Muss der Energieausweis auf die Projektseite?",
+      "a": "Das GEG regelt Pflichtangaben in kommerziellen Immobilienanzeigen, wenn ein Energieausweis vorliegt. Ob und wie das für Ihre Projektseite und den Stand des Projekts gilt, sollten Sie rechtlich prüfen lassen. Dieser Hinweis ist keine Rechtsberatung."
+    },
+    {
+      "q": "Wie bekomme ich Besucher auf die Projektseite?",
+      "a": "Über alle Vermarktungskanäle, die auf sie verweisen: Bauzaun mit QR-Code, Portale, Social Media, Newsletter, Print und Vertriebspartner. Zusätzlich hilft eine gute Auffindbarkeit über die Suche nach Projektname und Ort."
+    }
+  ],
+  "related": [
+    "neubau-vermarkten-leitfaden",
+    "wohnungsfinder-einbinden-website",
+    "barrierefreiheit-immobilien-website"
+  ],
+  "cta": {
+    "title": "Das Herzstück für Ihre Projektseite",
+    "text": "flatplan.de bringt Wohnungsfinder, Live-Status, Warteliste und Anfragen mit Wohnungsnummer in Ihre Projektseite, eingebettet oder unter eigener Domain. Sehen Sie es sich in der Demo an."
+  }
+}

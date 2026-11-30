@@ -1,0 +1,234 @@
+{
+  "slug": "cookie-banner-vermeiden-messung",
+  "title": "Webanalyse ohne Cookie-Banner: Was im Immobilienmarketing möglich ist",
+  "seoTitle": "Webanalyse ohne Cookie-Banner im Immobilienmarketing",
+  "description": "Webanalyse ohne Cookie-Banner: was rechtlich gilt, welche cookielosen Verfahren es gibt und wie Bauträger Anfragen und Kanäle trotzdem sauber messen.",
+  "date": "2026-04-12",
+  "category": "Recht",
+  "keyword": "webanalyse ohne cookie banner",
+  "keywords": [
+    "cookieless tracking",
+    "cookie banner immobilien",
+    "ttdsg tracking",
+    "tdddg",
+    "datenschutzfreundliche webanalyse",
+    "utm parameter"
+  ],
+  "image": "cookie-banner-vermeiden-messung.webp",
+  "imageAlt": "Laptop auf einem minimalistischen Schreibtisch mit abstraktem Liniendiagramm, daneben eine Pflanze im Fensterlicht",
+  "intro": "Webanalyse ohne Cookie-Banner ist für viele Bauträger und Makler ein naheliegender Wunsch: Der Banner ist das Erste, was Interessenten auf der Projektwebseite sehen, er verdeckt das Rendering und wird oft genervt weggeklickt. Gleichzeitig will der Vertrieb wissen, ob Bauzaun, Portale oder Social-Media-Anzeigen die Anfragen bringen.\n\nDieser Beitrag erklärt, warum Cookie-Banner im Immobilienmarketing ein echtes Hindernis sind, welcher rechtliche Rahmen gilt, welche cookielosen Messverfahren es gibt und was sich damit messen lässt und was nicht. Vor allem zeigt er, warum die wichtigste Kennzahl im Neubauvertrieb ohnehin nicht der Seitenaufruf ist, sondern die Anfrage zu einer konkreten Wohnung.\n\nDer Text ist eine allgemeine Orientierung und keine Rechtsberatung. Ob ein Verfahren in Ihrem konkreten Setup ohne Einwilligung zulässig ist, sollte immer individuell geprüft werden.",
+  "takeaways": [
+    "Cookie-Banner kosten Aufmerksamkeit und führen dazu, dass viele Besuche gar nicht gemessen werden.",
+    "Maßgeblich sind § 25 TDDDG (früher TTDSG) für den Zugriff auf Endgeräte und die DSGVO für die Datenverarbeitung.",
+    "Cookielose Verfahren zählen Aufrufe und Quellen, verzichten aber auf das Wiedererkennen einzelner Personen.",
+    "UTM-Parameter und Anfragen mit Wohnungsnummer liefern die Kennzahlen, die der Vertrieb wirklich braucht.",
+    "Externe Inhalte wie Karten, Videos oder Schriftarten können trotz cookieloser Messung einen Banner nötig machen."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Warum Cookie-Banner im Immobilienmarketing Conversion kosten",
+      "body": "Eine Projektwebseite hat wenige Sekunden, um zu überzeugen. Das Rendering, der Projektname, der Hinweis auf freie Wohnungen: Das alles soll sofort wirken. Ein Cookie-Banner legt sich genau darüber. Auf dem Smartphone, wo ein großer Teil der Besuche aus Bauzaun-QR-Codes und Social-Media-Anzeigen ankommt, nimmt er oft den halben Bildschirm ein.\n\nDazu kommt ein Messproblem. Wer ablehnt, wird von klassischen Analysewerkzeugen nicht erfasst. Die Zahlen im Analyse-Dashboard zeigen dann nur den Teil der Besucher, der zugestimmt hat. Wie groß dieser Teil ist, hängt stark von Zielgruppe und Gestaltung ab und lässt sich ohne Messung selbst kaum beurteilen. Für Budgetentscheidungen ist das eine schwache Grundlage.\n\nSchließlich wirkt ein Banner mit langen Partnerlisten auf viele Interessenten wenig vertrauensvoll. Gerade bei einer Kaufentscheidung im sechs- oder siebenstelligen Bereich ist ein ruhiger, seriöser erster Eindruck wertvoll.\n\nFür den Vertrieb bedeutet das: Ein Banner kostet nicht nur Klicks, er verzerrt auch die Daten, auf deren Basis Sie Budget zwischen Portalen, Bauzaun und Anzeigen verteilen. Wer ohne Banner misst, bekommt vollständigere, wenn auch weniger detaillierte Zahlen."
+    },
+    {
+      "type": "text",
+      "heading": "Rechtlicher Rahmen in Kürze: TDDDG und DSGVO",
+      "body": "Für Tracking gelten in Deutschland zwei Regelwerke nebeneinander. Das **Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG)**, bis Mai 2024 als TTDSG bekannt, regelt in § 25 den Zugriff auf Informationen im Endgerät des Nutzers. Wer Cookies setzt, Local Storage nutzt oder Gerätemerkmale ausliest, braucht dafür grundsätzlich eine Einwilligung, es sei denn, der Zugriff ist für den vom Nutzer gewünschten Dienst unbedingt erforderlich.\n\nDie **DSGVO** regelt zusätzlich die Verarbeitung personenbezogener Daten. Auch eine IP-Adresse kann ein personenbezogenes Datum sein. Für Webanalyse kommt als Rechtsgrundlage neben der Einwilligung unter Umständen das berechtigte Interesse nach Art. 6 Abs. 1 lit. f DSGVO in Betracht, wenn die Verarbeitung datensparsam ist und die Interessen der Nutzer nicht überwiegen.\n\nDaraus ergibt sich die Grundidee der Webanalyse ohne Cookie-Banner: nichts im Endgerät speichern oder auslesen, was nicht unbedingt nötig ist, und so wenig personenbezogene Daten verarbeiten wie möglich. Den Wortlaut von § 25 finden Sie auf [gesetze-im-internet.de](https://www.gesetze-im-internet.de)."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Cookielos heißt nicht automatisch einwilligungsfrei",
+      "body": "Auch Verfahren ohne Cookies können unter § 25 TDDDG fallen, etwa wenn sie Browser-Merkmale zu einem Fingerabdruck kombinieren. Entscheidend ist, was technisch tatsächlich passiert. Lassen Sie sich vom Anbieter genau beschreiben, welche Daten erhoben, wie lange sie gespeichert und ob IP-Adressen gespeichert werden."
+    },
+    {
+      "type": "table",
+      "heading": "Cookielose Messverfahren im Überblick",
+      "intro": "Die Verfahren unterscheiden sich darin, wie viel sie messen und wie stark sie in die Privatsphäre eingreifen.",
+      "columns": [
+        "Verfahren",
+        "Wie es funktioniert",
+        "Einordnung"
+      ],
+      "rows": [
+        [
+          "Serverseitige Zählung",
+          "Aufrufe werden auf dem Server gezählt, ohne Speicherung im Browser",
+          "Sehr datensparsam, keine Wiedererkennung über Tage"
+        ],
+        [
+          "Aggregierte Ereignisse",
+          "Klicks, Filter oder Anfragen werden als Summe gezählt",
+          "Gut für Funktionsnutzung, keine Einzelprofile"
+        ],
+        [
+          "Kampagnenparameter (UTM)",
+          "Quelle steht in der URL und wird beim Aufruf gelesen",
+          "Zuverlässig, unabhängig von Cookies"
+        ],
+        [
+          "Kurzlebige Hashes",
+          "Tagesbezogener, nicht umkehrbarer Wert zur Zählung eindeutiger Besuche",
+          "Datensparsam, Ausgestaltung genau prüfen"
+        ],
+        [
+          "Fingerprinting",
+          "Kombination vieler Gerätemerkmale zur Wiedererkennung",
+          "In der Regel einwilligungspflichtig, nicht zu empfehlen"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Cookieless Tracking: was man messen kann und was nicht",
+      "body": "Datensparsame Verfahren beantworten die meisten Fragen, die im Neubauvertrieb wirklich zählen. Sie zeigen, wie viele Aufrufe die Projektseite hat, aus welchen Quellen sie kommen, welche Wohnungen am häufigsten angesehen werden und wie oft Filter, Grundrisse oder Rundgänge genutzt werden.\n\nWas fehlt, ist die Wiedererkennung einzelner Personen über längere Zeit. Ob dieselbe Person am Montag über Instagram und am Freitag über den Bauzaun kam, lässt sich ohne Cookies nicht verlässlich feststellen. Auch Retargeting, also das gezielte Wiederansprechen von Besuchern mit Anzeigen, ist ohne Einwilligung nicht möglich.\n\nFür Bauträger ist dieser Verzicht meist gut verkraftbar. Der Verkaufszyklus einer Neubauwohnung läuft über Wochen und Monate und endet ohnehin in einem persönlichen Kontakt. Spätestens dort entsteht ein Datensatz, den Sie mit Einwilligung und klarer Zuordnung führen.\n\nIn der Praxis lohnt es sich, die Auswertung auf wenige Fragen zu begrenzen. Welche Quelle bringt Besuche, welche Wohnungen werden angesehen, welche Funktionen nutzen Interessenten, und wie viele Anfragen entstehen daraus? Wer diese vier Fragen wöchentlich beantwortet, hat mehr Steuerungswissen als mit einem überladenen Analyse-Dashboard, das niemand regelmäßig öffnet."
+    },
+    {
+      "type": "compare",
+      "heading": "Klassisches Tracking und datensparsame Messung",
+      "left": {
+        "title": "Klassisches Tracking mit Banner",
+        "items": [
+          "Banner verdeckt Rendering und Einstieg",
+          "Nur zustimmende Besucher werden gemessen",
+          "Profile über Geräte und Tage hinweg",
+          "Datenübermittlung an Werbenetzwerke, oft in Drittländer",
+          "Lange Datenschutzerklärung mit vielen Partnern"
+        ]
+      },
+      "right": {
+        "title": "Messung ohne Cookie-Banner",
+        "items": [
+          "Seite startet ohne Overlay",
+          "Alle Aufrufe werden gezählt, aggregiert",
+          "Keine Wiedererkennung einzelner Personen",
+          "Keine Speicherung von IP-Adressen, Hosting in der EU",
+          "Kurze, verständliche Datenschutzhinweise"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "UTM-Parameter und Anfragen als Erfolgsmessung",
+      "body": "UTM-Parameter sind Zusätze an einer URL, etwa `?utm_source=bauzaun&utm_medium=qr&utm_campaign=haus-a`. Sie verraten beim Aufruf, woher ein Besuch kommt, ohne dass im Browser etwas gespeichert werden muss. Für Kampagnen im Neubau sind sie das wichtigste Werkzeug, weil Sie die Quelle selbst festlegen: jeder QR-Code, jede Anzeige, jeder Newsletter-Link bekommt seine eigene Kennung.\n\nDie eigentliche Erfolgsmessung ist aber die **Anfrage**. Wenn jede Anfrage die Wohnungsnummer und die Quelle trägt, sehen Sie, welcher Kanal Anfragen für welche Wohnungen bringt. Das ist aussagekräftiger als jede Verweildauer. Wie Sie eine Namenskonvention für UTM-Parameter aufbauen, erklärt der Beitrag zum [UTM-Tracking für Neubaukampagnen](/blog/neubau-kampagnen-utm-tracking).\n\nIn flatplan.de wird jede Anfrage mit Wohnungsnummer gespeichert, die UTM-Quelle ausgewertet und die Messung ohne Cookie-Banner und ohne IP-Speicherung durchgeführt. Mehr dazu lesen Sie bei der [Lead-Generierung](/funktionen/lead-generierung)."
+    },
+    {
+      "type": "steps",
+      "heading": "Messung ohne Cookie-Banner einrichten",
+      "intro": "So bauen Sie eine datensparsame Messung für ein Neubauprojekt auf.",
+      "items": [
+        {
+          "title": "Bestand aufnehmen",
+          "text": "Prüfen Sie mit den Entwicklertools des Browsers, welche Cookies, Skripte und externen Ressourcen Ihre Seite heute lädt."
+        },
+        {
+          "title": "Fragen festlegen",
+          "text": "Definieren Sie, was Sie wissen wollen: Aufrufe je Quelle, Anfragen je Wohnung, Nutzung von Grundriss und Rundgang."
+        },
+        {
+          "title": "Werkzeug auswählen",
+          "text": "Wählen Sie ein Verfahren ohne Speicherung im Endgerät und ohne IP-Speicherung, möglichst mit Hosting in der EU."
+        },
+        {
+          "title": "Externe Inhalte bereinigen",
+          "text": "Binden Sie Schriftarten lokal ein und laden Sie Karten oder Videos erst nach Klick."
+        },
+        {
+          "title": "UTM-Schema anlegen",
+          "text": "Vergeben Sie für jeden Kanal und jeden QR-Code eine feste Kennung und pflegen Sie diese in einer Tabelle."
+        },
+        {
+          "title": "Datenschutzhinweise anpassen",
+          "text": "Beschreiben Sie das Verfahren, die Rechtsgrundlage und die Speicherdauer verständlich."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Typische Stolperfallen: warum der Banner trotzdem zurückkommt",
+      "body": "Viele Projektseiten setzen eine cookielose Analyse ein und brauchen trotzdem einen Banner, weil andere Elemente Daten übertragen. Häufige Ursachen sind eingebettete Kartendienste, Videos von Plattformen, Schriftarten von externen Servern, Chat-Widgets oder Werbepixel von Social-Media-Netzwerken.\n\nKartendienste lassen sich durch ein statisches Bild mit Lageplan ersetzen, das erst auf Klick die interaktive Karte lädt. Videos können Sie selbst hosten oder als Vorschaubild mit Klick-zum-Laden einbinden. Schriftarten werden lokal ausgeliefert. Werbepixel sind dagegen gerade für die Wiedererkennung gebaut und brauchen eine Einwilligung.\n\nWenn Sie auf Anzeigen-Retargeting nicht verzichten wollen, ist ein Banner die ehrliche Lösung. Viele Bauträger entscheiden sich aber bewusst dagegen und messen Kampagnen über UTM-Parameter und Anfragen.\n\nEin schneller Test: Öffnen Sie die Projektseite in einem privaten Browserfenster, öffnen Sie die Entwicklertools und sehen Sie im Bereich Netzwerk nach, zu welchen Domains Anfragen gehen. Jede fremde Domain ist ein Kandidat für eine Prüfung. Im Bereich Speicher sehen Sie, ob Cookies oder Local-Storage-Einträge angelegt werden."
+    },
+    {
+      "type": "text",
+      "heading": "Datenschutzhinweise für cookielose Messung formulieren",
+      "body": "Auch ohne Banner müssen Sie transparent informieren. Die Datenschutzerklärung sollte beschreiben, welches Verfahren Sie einsetzen, welche Daten erhoben werden, auf welcher Rechtsgrundlage das geschieht und wie lange die Daten gespeichert werden. Nennen Sie auch den Dienstleister, wenn die Messung nicht auf Ihrem eigenen Server läuft, und schließen Sie mit ihm einen Auftragsverarbeitungsvertrag.\n\nEin verständlicher Abschnitt könnte sinngemäß so aufgebaut sein: Zweck (Reichweite und Kampagnen auswerten, Angebot verbessern), erhobene Daten (aufgerufene Seite, Zeitpunkt, verweisende Seite, Kampagnenparameter, grobe Geräteklasse), was nicht passiert (keine Cookies, keine Speicherung der IP-Adresse, keine Profile über mehrere Tage), Rechtsgrundlage und Speicherdauer. Die konkrete Formulierung sollte Ihr Datenschutzbeauftragter freigeben.\n\nHilfreich ist außerdem ein kurzer Hinweis direkt im Fußbereich der Projektseite, etwa „Diese Seite misst Zugriffe ohne Cookies“. Das beantwortet die Frage, warum kein Banner erscheint, bevor sie jemand stellt."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste für eine Projektseite ohne Cookie-Banner",
+      "items": [
+        "Keine Cookies oder Local-Storage-Einträge außer technisch notwendigen",
+        "Analyseverfahren ohne IP-Speicherung und ohne Fingerprinting",
+        "Schriftarten lokal eingebunden",
+        "Karten und Videos erst nach Klick geladen",
+        "Keine Werbepixel ohne Einwilligung",
+        "UTM-Parameter für alle Kampagnenlinks definiert",
+        "Anfragen tragen Wohnungsnummer und Quelle",
+        "Datenschutzerklärung beschreibt Messung und Rechtsgrundlage"
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Welche Kennzahlen für Bauträger zählen",
+      "items": [
+        {
+          "title": "Anfragen je Kanal",
+          "text": "Zeigt, welcher Bauzaun, welches Portal oder welche Anzeige tatsächlich Kontakte bringt."
+        },
+        {
+          "title": "Anfragen je Wohnung",
+          "text": "Macht sichtbar, welche Einheiten gefragt sind und wo Preis oder Darstellung nicht passen."
+        },
+        {
+          "title": "Abrufe je Wohnung",
+          "text": "Frühindikator für Interesse, auch bevor jemand eine Anfrage stellt."
+        },
+        {
+          "title": "Exposé-Bestätigungen",
+          "text": "Ein bestätigtes Exposé nach Double-Opt-in ist ein starkes Kaufsignal."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Hinweis: individuelle Prüfung",
+      "body": "Ob ein Messverfahren ohne Einwilligung zulässig ist, hängt von den technischen Details und der Gesamtgestaltung Ihrer Seite ab. Dieser Beitrag ist keine Rechtsberatung. Stimmen Sie das Setup mit Ihrem Datenschutzbeauftragten ab und dokumentieren Sie die Entscheidung. Hintergründe zu weiteren Datenschutzfragen finden Sie im Beitrag zum [DSGVO-konformen Immobilienmarketing](/blog/dsgvo-immobilienmarketing)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ist Webanalyse ohne Cookie-Banner erlaubt?",
+      "a": "Das kann zulässig sein, wenn nichts im Endgerät gespeichert oder ausgelesen wird, was nicht unbedingt nötig ist, und personenbezogene Daten sparsam verarbeitet werden. Die Bewertung hängt vom konkreten Verfahren ab und sollte individuell geprüft werden."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen TTDSG und TDDDG?",
+      "a": "Es ist dasselbe Gesetz. Das TTDSG wurde im Mai 2024 in Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG) umbenannt. Die Regel zu Cookies und Endgerätezugriff steht weiterhin in § 25."
+    },
+    {
+      "q": "Kann ich ohne Cookies sehen, welcher Kanal Anfragen bringt?",
+      "a": "Ja, über UTM-Parameter in den Kampagnenlinks. Wenn die Anfrage zusammen mit der Quelle gespeichert wird, ist die Zuordnung zum Kanal ohne Cookies möglich."
+    },
+    {
+      "q": "Brauche ich für Google Maps auf der Projektseite einen Banner?",
+      "a": "Ein direkt eingebetteter Kartendienst lädt Inhalte von externen Servern und überträgt dabei Daten. Eine verbreitete Lösung ist ein Vorschaubild, das die Karte erst nach Klick lädt, mit einem Hinweis zur Datenübertragung."
+    },
+    {
+      "q": "Funktioniert Retargeting ohne Cookies?",
+      "a": "Retargeting beruht auf der Wiedererkennung einzelner Nutzer und braucht in aller Regel eine Einwilligung. Wer darauf verzichtet, kann ohne Banner arbeiten."
+    },
+    {
+      "q": "Wie viele Besucher fehlen bei klassischem Tracking mit Banner?",
+      "a": "Das lässt sich pauschal nicht sagen, weil es von Zielgruppe, Gestaltung des Banners und Gerät abhängt. Sicher ist nur: Wer ablehnt, taucht in der Statistik nicht auf. Eine cookielose Zählung zeigt dagegen alle Aufrufe in aggregierter Form."
+    }
+  ],
+  "related": [
+    "neubau-kampagnen-utm-tracking",
+    "dsgvo-immobilienmarketing",
+    "digitaler-bauzaun-qr-marketing"
+  ],
+  "cta": {
+    "title": "Messen ohne Cookie-Banner",
+    "text": "flatplan.de zählt Aufrufe und Anfragen je Wohnung und Kanal, ohne Cookies und ohne IP-Speicherung. So bleibt Ihre Projektseite frei von Overlays."
+  }
+}

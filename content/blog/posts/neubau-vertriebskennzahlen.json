@@ -1,0 +1,288 @@
+{
+  "slug": "neubau-vertriebskennzahlen",
+  "title": "Vertriebskennzahlen für Immobilien: Was Geschäftsführung und Bank sehen wollen",
+  "seoTitle": "Vertriebskennzahlen Immobilien: KPIs im Neubauvertrieb",
+  "description": "Vertriebskennzahlen für Immobilien im Neubau: Trichter, KPIs je Wohnung und Kanal, Frühindikatoren und eine Vorlage für Ihr wöchentliches Dashboard.",
+  "date": "2026-08-19",
+  "category": "Vertrieb",
+  "keyword": "vertriebskennzahlen immobilien",
+  "keywords": [
+    "kpi neubauvertrieb",
+    "vertriebscontrolling bauträger",
+    "dashboard immobilienvertrieb",
+    "vorverkaufsquote",
+    "conversion rate immobilien",
+    "vertriebsreporting"
+  ],
+  "image": "neubau-vertriebskennzahlen.webp",
+  "imageAlt": "Großer Wandmonitor in einem Besprechungsraum mit abstrakten farbigen Balkendiagrammen, Tisch und Stühle unscharf im Vordergrund",
+  "intro": "Vertriebskennzahlen für Immobilien sind im Neubau mehr als eine Pflichtübung für das Monatsmeeting. Die Geschäftsführung will wissen, ob der Vertrieb im Plan liegt, die finanzierende Bank achtet auf den Fortschritt der Vorverkaufsquote, und das Vertriebsteam braucht frühe Hinweise darauf, welche Wohnungen und Kanäle funktionieren. Wer nur die Zahl der Beurkundungen kennt, erfährt von Problemen erst, wenn es spät ist.\n\nDieser Beitrag beschreibt den Vertriebstrichter von Besuch bis Beurkundung, die wichtigsten Kennzahlen je Wohnung und Kanal, Frühindikatoren wie Abrufe und Exposé-Anforderungen, ein schlankes wöchentliches Reporting und die Frage, wie Sie die Datenqualität sichern. Zum Schluss finden Sie eine Vorlage für ein Vertriebsdashboard.\n\nDie Kennzahlen sind bewusst so gewählt, dass sie auch ohne aufwendiges Business-Intelligence-System erhoben werden können.",
+  "takeaways": [
+    "Der Vertriebstrichter im Neubau reicht vom Besuch über Anfrage, Termin und Reservierung bis zur Beurkundung.",
+    "Kennzahlen je Wohnung und je Kanal zeigen, wo Nachfrage entsteht und wo sie verloren geht.",
+    "Abrufe, Exposé-Anforderungen und Suchagenten sind Frühindikatoren, die Wochen vor der Reservierung sichtbar werden.",
+    "Ein wöchentliches Reporting mit wenigen, stabil definierten Zahlen schlägt ein monatliches Zahlenfeuerwerk.",
+    "Ohne eindeutige Wohnungsnummern und gepflegten Status sind alle Kennzahlen unzuverlässig."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Warum Vertriebskennzahlen im Neubau anders funktionieren",
+      "body": "Im Neubau verkaufen Sie eine begrenzte Zahl von Einheiten, die alle unterschiedlich sind, über einen Zeitraum von Monaten bis Jahren. Das unterscheidet den Projektvertrieb vom laufenden Bestandsgeschäft eines Maklers. Es gibt keinen stetigen Strom neuer Objekte, sondern ein festes Inventar, das abgebaut werden muss, idealerweise in einem Tempo, das zur Bau- und Finanzierungsplanung passt.\n\nDaraus ergeben sich zwei Perspektiven. Die **Projektsicht** fragt, wie viel Prozent der Einheiten oder des Verkaufsvolumens reserviert und beurkundet sind und ob das Tempo reicht. Die **Steuerungssicht** fragt, welche Wohnungen und welche Kanäle Nachfrage erzeugen und wo Interessenten verloren gehen. Geschäftsführung und Bank interessieren sich vor allem für die erste, der Vertrieb braucht beide.\n\nGute Kennzahlen verbinden die Perspektiven. Sie zeigen nicht nur, wo das Projekt steht, sondern auch, warum, und geben einen Ausblick auf die kommenden Wochen."
+    },
+    {
+      "type": "steps",
+      "heading": "Der Vertriebstrichter: Besuch, Anfrage, Termin, Reservierung, Beurkundung",
+      "intro": "Jede Stufe hat eine eigene Kennzahl. Die Übergänge zwischen den Stufen zeigen, wo Interessenten abspringen.",
+      "items": [
+        {
+          "title": "Besuch",
+          "text": "Aufrufe der Projektseite und des Wohnungsfinders, idealerweise nach Quelle. Zeigt die Reichweite des Projekts."
+        },
+        {
+          "title": "Anfrage",
+          "text": "Kontaktanfragen und Exposé-Anforderungen mit Wohnungsnummer. Der erste messbare Schritt von Interesse zu Kontakt."
+        },
+        {
+          "title": "Termin",
+          "text": "Vereinbarte und tatsächlich durchgeführte Beratungs- oder Besichtigungstermine. Zeigt, ob Anfragen in Gespräche überführt werden."
+        },
+        {
+          "title": "Reservierung",
+          "text": "Unterzeichnete Reservierungsvereinbarungen je Einheit. In vielen Projekten die wichtigste Steuerungsgröße."
+        },
+        {
+          "title": "Beurkundung",
+          "text": "Notariell beurkundete Kaufverträge. Für Bank und Geschäftsführung die maßgebliche Zahl für die Vorverkaufsquote."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "KPI im Neubauvertrieb: die wichtigsten Kennzahlen",
+      "intro": "Diese Kennzahlen decken Projektfortschritt, Trichter und Tempo ab. Definieren Sie jede einmal schriftlich und ändern Sie die Definition nicht mitten im Projekt.",
+      "columns": [
+        "Kennzahl",
+        "Berechnung",
+        "Wofür sie steht"
+      ],
+      "rows": [
+        [
+          "Vorverkaufsquote",
+          "Beurkundete Einheiten oder Volumen / Gesamtbestand",
+          "Projektfortschritt, Finanzierungsbedingung"
+        ],
+        [
+          "Reservierungsquote",
+          "Reservierte und beurkundete Einheiten / Gesamtbestand",
+          "Vorlaufender Projektfortschritt"
+        ],
+        [
+          "Anfragen pro Woche",
+          "Neue Anfragen mit Wohnungsnummer im Zeitraum",
+          "Nachfrage und Wirkung von Kampagnen"
+        ],
+        [
+          "Anfrage-zu-Termin-Quote",
+          "Durchgeführte Termine / Anfragen",
+          "Qualität der Anfragen und Reaktionsgeschwindigkeit"
+        ],
+        [
+          "Termin-zu-Reservierung-Quote",
+          "Reservierungen / Termine",
+          "Überzeugungskraft in Beratung und Besichtigung"
+        ],
+        [
+          "Reservierung-zu-Beurkundung-Quote",
+          "Beurkundungen / Reservierungen",
+          "Stabilität der Reservierungen, Finanzierungsreife"
+        ],
+        [
+          "Durchschnittliche Dauer bis Beurkundung",
+          "Tage von Reservierung bis Notartermin",
+          "Tempo der Abwicklung"
+        ],
+        [
+          "Verkaufstempo",
+          "Beurkundungen je Monat",
+          "Abgleich mit Bau- und Finanzierungsplan"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Vorverkaufsquote und Bank",
+      "body": "Banken knüpfen die Auszahlung der Bauträgerfinanzierung häufig an eine Vorverkaufsquote. Welche Höhe verlangt wird und ob Einheiten oder Volumen zählen, ist von Institut und Projekt abhängig und wird individuell vereinbart. Klären Sie die genaue Definition früh und richten Sie Ihre Kennzahl danach aus. Mehr dazu im Beitrag [Vorverkaufsquote steigern](/blog/vorverkaufsquote-steigern)."
+    },
+    {
+      "type": "text",
+      "heading": "Kennzahlen je Wohnung und je Kanal",
+      "body": "Projektweite Summen verdecken, was im Detail passiert. Wenn 60 Anfragen pro Woche eingehen, aber 45 davon dieselben fünf Wohnungen betreffen, haben Sie kein Nachfrageproblem, sondern ein Verteilungsproblem. Deshalb sollten alle Trichterzahlen auch **je Wohnung** und **je Wohnungstyp** ausgewertet werden.\n\nDie Auswertung je Wohnung zeigt, welche Einheiten stark gefragt sind und möglicherweise unter Wert angeboten werden und welche kaum Beachtung finden. Sie ist die Grundlage für Preisanpassungen und für gezielte Kampagnen. Voraussetzung ist, dass jede Anfrage die Wohnungsnummer trägt, statt nur „Interesse an Ihrem Projekt“.\n\nDie Auswertung **je Kanal** zeigt, welche Quellen Anfragen bringen und welche davon zu Terminen und Reservierungen führen. Ein Portal mit vielen Anfragen, aus denen kaum Termine entstehen, ist teurer, als es auf den ersten Blick aussieht. Ein Bauzaun mit wenigen, aber sehr konkreten Anfragen ist womöglich der wertvollste Kanal. UTM-Parameter in allen Links und QR-Codes machen diese Zuordnung möglich, wie im Beitrag zum [UTM-Tracking](/blog/neubau-kampagnen-utm-tracking) beschrieben."
+    },
+    {
+      "type": "text",
+      "heading": "Abrufe und Verweildauer als Frühindikator",
+      "body": "Reservierungen und Beurkundungen sind nachlaufende Kennzahlen. Wenn sie einbrechen, ist die Ursache oft schon Wochen alt. Frühindikatoren helfen, Veränderungen rechtzeitig zu bemerken. Dazu zählen Abrufe je Wohnung im Wohnungsfinder, Aufrufe von Grundriss und Rundgang, gemerkte Wohnungen, neu angelegte Suchagenten und Preis-Alarme sowie bestätigte Exposé-Anforderungen.\n\nSteigen die Abrufe einer Wohnung deutlich, ohne dass Anfragen folgen, lohnt ein Blick auf Preis und Darstellung. Fallen die Abrufe des ganzen Projekts, ist vielleicht eine Kampagne ausgelaufen oder ein Portal-Inserat abgelaufen. Viele Suchagenten für einen bereits vergebenen Wohnungstyp sind ein Hinweis auf ungedeckte Nachfrage, die bei einer geplatzten Reservierung sofort genutzt werden kann.\n\nDie Verweildauer ist dagegen mit Vorsicht zu genießen. Eine lange Verweildauer kann großes Interesse bedeuten, aber auch, dass jemand eine Information nicht findet. Aussagekräftiger sind konkrete Handlungen: Grundriss geöffnet, Rundgang gestartet, Exposé bestätigt."
+    },
+    {
+      "type": "cards",
+      "heading": "Frühindikatoren im Überblick",
+      "items": [
+        {
+          "title": "Abrufe je Wohnung",
+          "text": "Zeigen, welche Einheiten Aufmerksamkeit bekommen, lange bevor eine Anfrage eingeht."
+        },
+        {
+          "title": "Bestätigte Exposés",
+          "text": "Nach Double-Opt-in bestätigte Anforderungen gehören zu den stärksten Signalen vor dem Erstkontakt."
+        },
+        {
+          "title": "Suchagenten und Preis-Alarme",
+          "text": "Messen Nachfrage nach bestimmten Typen, auch wenn diese gerade nicht verfügbar sind."
+        },
+        {
+          "title": "Merklisten",
+          "text": "Zeigen, welche Wohnungen Interessenten miteinander vergleichen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wöchentliches Reporting für Geschäftsführung und Bank",
+      "body": "Ein gutes Vertriebsreporting ist kurz, regelmäßig und vergleichbar. Bewährt hat sich ein wöchentlicher Bericht mit wenigen festen Zahlen, ergänzt um einen monatlichen Bericht mit Trends und Maßnahmen. Für die Bank genügt häufig ein monatlicher oder quartalsweiser Stand mit Vorverkaufsquote, Reservierungsliste und Ausblick, je nachdem, was im Kreditvertrag vereinbart ist.\n\nDer Wochenbericht sollte auf eine Seite passen. Er enthält den aktuellen Stand je Status (frei, reserviert, beurkundet), die Veränderung zur Vorwoche, die Trichterzahlen der Woche, die drei auffälligsten Wohnungen und eine kurze Einschätzung des Vertriebs. Wichtig ist, dass jede Zahl jede Woche gleich berechnet wird. Nur dann sind Veränderungen aussagekräftig.\n\nVermeiden Sie, jede Woche neue Kennzahlen hinzuzufügen. Ein Reporting, das ständig wächst, wird irgendwann nicht mehr gelesen. Fragen Sie lieber: Welche Entscheidung soll diese Zahl unterstützen?\n\nFür die Einschätzung des Vertriebs genügen drei kurze Absätze: Was war in dieser Woche auffällig, welche Maßnahmen laufen, und wo sieht das Team Risiken? Diese Einordnung ist für die Geschäftsführung oft wertvoller als jede weitere Zahl, weil sie die Kennzahlen mit dem Wissen aus Gesprächen und Besichtigungen verbindet."
+    },
+    {
+      "type": "compare",
+      "heading": "Vertriebscontrolling für Bauträger: typisch und besser",
+      "left": {
+        "title": "Typisches Reporting",
+        "items": [
+          "Monatliche Excel-Liste, manuell aus mehreren Quellen zusammengetragen",
+          "Nur Reservierungen und Beurkundungen",
+          "Anfragen ohne Wohnungsnummer und ohne Quelle",
+          "Definitionen ändern sich von Bericht zu Bericht",
+          "Probleme werden erst nach Wochen sichtbar"
+        ]
+      },
+      "right": {
+        "title": "Strukturiertes Vertriebscontrolling",
+        "items": [
+          "Wöchentlicher Bericht aus einem gepflegten System",
+          "Vollständiger Trichter von Besuch bis Beurkundung",
+          "Jede Anfrage mit Wohnungsnummer und Kanal",
+          "Schriftlich festgelegte Definitionen",
+          "Frühindikatoren zeigen Veränderungen rechtzeitig"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Kennzahlen richtig lesen: typische Fehlinterpretationen",
+      "body": "Zahlen ohne Kontext führen leicht zu falschen Schlüssen. Ein häufiger Fehler ist, Anfragequoten verschiedener Kanäle direkt zu vergleichen, ohne zu berücksichtigen, in welcher Phase des Projekts sie entstanden sind. Im Launch kommen naturgemäß mehr Anfragen pro Woche als in der Restvermarktung, wenn nur noch wenige Einheiten frei sind.\n\nEin zweiter Fehler betrifft die Bezugsgröße. Wenn nur noch zehn von sechzig Wohnungen frei sind, sinken die Anfragen fast zwangsläufig. Aussagekräftiger ist dann die Zahl der Anfragen je freier Einheit. Ebenso sollten Termin- und Reservierungsquoten immer mit der absoluten Zahl dahinter berichtet werden, denn eine Quote von 50 Prozent aus zwei Terminen sagt wenig.\n\nDrittens werden geplatzte Reservierungen oft übersehen. Eine Reservierungsquote, die stabil aussieht, kann darüber hinwegtäuschen, dass in jeder Woche Einheiten zurück auf „frei“ gehen und neu vergeben werden. Berichten Sie deshalb Rücknahmen getrennt. Sie sind ein wichtiger Hinweis auf Finanzierungsprobleme bei Käufern oder auf zu frühe Reservierungen.\n\nBeispiel: Ein Projekt meldet zwölf Reservierungen im Monat. Davon stammen vier aus Einheiten, die im selben Monat zuvor storniert wurden. Netto ist der Bestand damit nur um acht Einheiten gesunken, was für die Planung der Bank die relevante Zahl ist."
+    },
+    {
+      "type": "checklist",
+      "heading": "Datenqualität sichern",
+      "items": [
+        "Eine Wohnungsnummer je Einheit, identisch in Preisliste, Wohnungsfinder, CRM und Vertrag",
+        "Status wird an einer Stelle gepflegt und überall übernommen",
+        "Festgelegt, wer Status setzen darf und wann eine Reservierung als solche gilt",
+        "Anfragen werden automatisch mit Wohnungsnummer und Quelle erfasst, nicht abgetippt",
+        "UTM-Parameter für alle Kampagnenlinks und QR-Codes nach fester Konvention",
+        "Doppelte Kontakte werden zusammengeführt",
+        "Änderungen an Preis und Status sind protokolliert",
+        "Definitionen aller Kennzahlen schriftlich festgehalten"
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Vorlage für ein Dashboard im Immobilienvertrieb",
+      "intro": "Diese Struktur können Sie als Ausgangspunkt für ein wöchentliches Vertriebsdashboard nutzen. Die Werte sind Platzhalter.",
+      "columns": [
+        "Bereich",
+        "Inhalt",
+        "Rhythmus"
+      ],
+      "rows": [
+        [
+          "Projektstand",
+          "Einheiten frei / reserviert / beurkundet, Vorverkaufsquote nach Einheiten und Volumen",
+          "Wöchentlich"
+        ],
+        [
+          "Trichter",
+          "Besuche, Anfragen, Termine, Reservierungen, Beurkundungen der Woche und Vorwoche",
+          "Wöchentlich"
+        ],
+        [
+          "Wohnungen",
+          "Top 5 nach Abrufen, Top 5 nach Anfragen, Einheiten ohne Anfrage seit vier Wochen",
+          "Wöchentlich"
+        ],
+        [
+          "Kanäle",
+          "Anfragen und Termine je Quelle, Kosten je Anfrage wenn bekannt",
+          "Monatlich"
+        ],
+        [
+          "Frühindikatoren",
+          "Bestätigte Exposés, neue Suchagenten, Preis-Alarme",
+          "Wöchentlich"
+        ],
+        [
+          "Abwicklung",
+          "Offene Reservierungen mit Alter, anstehende Notartermine",
+          "Wöchentlich"
+        ],
+        [
+          "Einschätzung",
+          "Kurztext des Vertriebs: Auffälligkeiten, Maßnahmen, Risiken",
+          "Wöchentlich"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Dashboard und Kennzahlen in der Praxis umsetzen",
+      "body": "Viele dieser Zahlen entstehen heute verstreut: Besuche im Analysewerkzeug, Anfragen im Postfach, Termine im Kalender, Reservierungen in einer Excel-Liste. Je mehr Daten automatisch und mit Wohnungsnummer anfallen, desto weniger Aufwand kostet das Reporting und desto zuverlässiger wird es.\n\nflatplan.de bietet ein Dashboard mit Rollen, in dem Status, Anfragen mit Wohnungsnummer, Abrufe je Wohnung und UTM-Quellen zusammenlaufen. Die Preisliste lässt sich als CSV oder Excel exportieren, und über Webhook oder die lesende REST-API können Daten in ein CRM oder eigenes Reporting fließen. Mehr dazu bei den [Integrationen](/funktionen/integrationen) und für Projektentwickler unter [Projektentwicklung](/branchen/projektentwicklung)."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mit drei Zahlen anfangen",
+      "body": "Wenn es bisher kein Reporting gibt, beginnen Sie mit drei Zahlen pro Woche: neue Anfragen mit Wohnungsnummer, neue Reservierungen, aktueller Stand frei/reserviert/beurkundet. Weitere Kennzahlen kommen erst dazu, wenn diese drei stabil erhoben werden."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Welche Vertriebskennzahlen sind im Neubau am wichtigsten?",
+      "a": "Für Geschäftsführung und Bank vor allem Vorverkaufsquote, Reservierungsquote und Verkaufstempo. Für die Steuerung des Vertriebs zusätzlich Anfragen, Termine und die Quoten zwischen den Trichterstufen, jeweils je Wohnung und Kanal."
+    },
+    {
+      "q": "Wie oft sollte ich Kennzahlen berichten?",
+      "a": "Intern hat sich ein wöchentlicher Kurzbericht bewährt. Für die Bank richtet sich der Rhythmus nach dem Kreditvertrag, häufig monatlich oder quartalsweise."
+    },
+    {
+      "q": "Zählt die Vorverkaufsquote nach Einheiten oder nach Volumen?",
+      "a": "Das hängt von der Vereinbarung mit der Bank ab. Beide Varianten sind verbreitet. Berichten Sie am besten beide Werte und kennzeichnen Sie, welcher für die Finanzierung maßgeblich ist."
+    },
+    {
+      "q": "Was ist ein guter Frühindikator für Reservierungen?",
+      "a": "Bestätigte Exposé-Anforderungen und Abrufe je Wohnung zeigen Interesse, bevor es zu Terminen und Reservierungen kommt. Auch neue Suchagenten für bestimmte Typen sind aufschlussreich."
+    },
+    {
+      "q": "Brauche ich für ein Vertriebsdashboard ein BI-System?",
+      "a": "Nicht zwingend. Für ein einzelnes Projekt genügen oft ein gut gepflegtes Vertriebssystem und eine einfache Tabelle. Entscheidend sind eindeutige Wohnungsnummern und stabile Definitionen."
+    }
+  ],
+  "related": [
+    "vorverkaufsquote-steigern",
+    "projektentwicklung-vertriebsplanung",
+    "neubau-kampagnen-utm-tracking"
+  ],
+  "cta": {
+    "title": "Kennzahlen je Wohnung auf einen Blick",
+    "text": "flatplan.de bündelt Status, Anfragen mit Wohnungsnummer, Abrufe und UTM-Quellen in einem Dashboard. So sehen Vertrieb und Geschäftsführung früh, wo das Projekt steht."
+  }
+}

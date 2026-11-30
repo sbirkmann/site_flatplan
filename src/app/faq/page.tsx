@@ -7,9 +7,9 @@ import { CtaSection } from "@/components/site/CtaSection";
 import { Faq as FaqList } from "@/components/site/Faq";
 
 export const metadata: Metadata = pageMetadata({
-  title: "FAQ zum Wohnungsfinder",
+  title: "Häufige Fragen zum Wohnungsfinder",
   description:
-    "Fragen zum Wohnungsfinder für den Neubau-Vorverkauf: Technik, Einrichtung, Anfragen, Dashboard, CRM-Anbindung, Datenschutz und Messung ohne Cookie-Banner.",
+    "Antworten zu Einbindung, Datenpflege, CRM-Anbindung, Datenschutz, Hosting, Kosten und Ablauf des Wohnungsfinders für den Neubau-Vorverkauf.",
   path: "/faq",
 });
 
@@ -18,78 +18,148 @@ type FaqGroup = { title: string; items: Faq[] };
 
 const groups: FaqGroup[] = [
   {
-    title: "Technik und Betrieb",
+    title: "Grundlagen",
     items: [
       {
         q: "Was ist der Wohnungsfinder?",
-        a: "Die Ansicht für Ihr Bauvorhaben: Fassade, Grundriss, 360°-Rundgang, Preis und Status frei, reserviert oder verkauft — für jede Wohneinheit. Daneben das Dashboard mit Editor, Einstellungen und Auswertung. Läuft im Browser, ohne App. Jedes Projekt hat seinen eigenen Finder.",
-      },
-      {
-        q: "Brauchen Besucher eine App?",
-        a: "Nein. Desktop, Tablet, Handy — ein Link genügt. Optional lässt sich der Finder als PWA auf dem Homescreen ablegen, etwa auf dem Tablet im Verkaufsbüro.",
+        a: "Die interaktive Ansicht für Ihr Bauvorhaben: Wohnungen auf der Fassade oder im 3D-Modell anklicken, Etagenplan, Grundriss, 360°-Rundgang, Preis und Live-Status frei, reserviert oder verkauft für jede Wohneinheit. Dazu gehört das Dashboard, in dem Sie Wohnungen, Inhalte und Anfragen verwalten. Jedes Projekt hat seinen eigenen Finder.",
       },
       {
         q: "Was kann die Ansicht zeigen?",
-        a: "Fassade mit anklickbaren Wohnungen, Etage mit Pins, 360° mit verbundenen Standpunkten, Sonnenstands-Simulation, Galerie, Umgebung mit Gehminuten, Baufortschritt und Video.",
+        a: "Fassade oder 3D-Ansicht mit anklickbaren Wohnungen, Etagenplan, Grundriss, 360°-Rundgang, Sonnenstand-Simulation sowie Filter und Merkliste. Welche Bausteine Sie einsetzen, hängt vom vorhandenen Material und vom Projekt ab.",
       },
       {
-        q: "Eigene Domain?",
-        a: "Ja. Eigene Domain oder Subdomain, etwa wohnen-am-park.de — oder als Einbettung in Ihre bestehende Projektseite. Beides ist derselbe Finder, derselbe Datenstand.",
+        q: "Worin unterscheidet sich der Finder von einem Portal-Inserat oder einer PDF-Preisliste?",
+        a: "Ein Inserat zeigt meist das Projekt als Ganzes, eine PDF-Preisliste ist mit dem ersten Verkauf veraltet. Im Finder ändern Sie den Status einer Wohnung einmal im Dashboard, und die Ansicht ist sofort aktuell. Anfragen kommen mit der Wohnungsnummer statt als allgemeines Interesse am Projekt.",
       },
       {
-        q: "Mehrsprachig?",
-        a: "Ja. Unter anderem Englisch, wenn Kapitalanleger oder internationale Käufer zur Zielgruppe gehören. Status und Fachbegriffe bleiben eindeutig, die Texte pflegen Sie je Sprache.",
+        q: "Brauche ich ein 3D-Modell?",
+        a: "Nein, aber es hilft. Ist noch kein Modell vorhanden, erstellt die Immowoo Group 3D-Modelle und Renderings. Vorhandenes Material wie Pläne, CAD-Daten oder Renderings bereiten wir auf.",
       },
     ],
   },
   {
-    title: "Einrichtung und Material",
+    title: "Einbindung und Nutzung",
     items: [
       {
-        q: "Wie schnell ist ein Projekt online?",
-        a: "Sobald Modell, Bilder, Grundrisse und Wohnungsliste stehen: wenige Tage. Modelle und Renderings erstellen wir von Immowoo selbst, fehlende Grundrisse ebenfalls. Vorhandenes Material — Pläne, CAD, Fotos — bereiten wir auf.",
+        q: "Wie binde ich den Finder in meine Website ein?",
+        a: "Per iframe in Ihre bestehende Projektseite oder unter einer eigenen Domain bzw. Subdomain, etwa wohnungen.ihr-projekt.de. In beiden Fällen ist es derselbe Finder mit demselben Datenstand.",
       },
+      {
+        q: "Brauchen Besucher eine App?",
+        a: "Nein. Der Finder läuft im Browser auf Desktop, Tablet und Smartphone. Ein Link oder ein QR-Code genügt.",
+      },
+      {
+        q: "Funktioniert der Finder auf dem Smartphone?",
+        a: "Ja. Viele Interessenten kommen mobil, etwa über den QR-Code am Bauzaun. Ansicht, Filter, Grundriss und Anfrageformular sind für kleine Bildschirme ausgelegt. Wie sich Ihr Projekt mobil anfühlt, prüfen Sie am besten direkt in der Live-Demo.",
+      },
+      {
+        q: "Kann ich den Finder im Verkaufsbüro nutzen?",
+        a: "Ja. Auf einem Tablet oder großen Bildschirm im Verkaufsbüro zeigt der Finder denselben aktuellen Status wie online. So arbeiten Beratung vor Ort und Website mit einer Datenquelle.",
+      },
+      {
+        q: "Lässt sich die Darstellung an unser Projekt anpassen?",
+        a: "Der Finder zeigt Ihre Bilder, Renderings, Grundrisse und Texte. Welche Anpassungen an Erscheinungsbild und Inhalten möglich sind, besprechen wir am konkreten Projekt.",
+      },
+    ],
+  },
+  {
+    title: "Einrichtung und Datenpflege",
+    items: [
       {
         q: "Welche Unterlagen braucht es?",
-        a: "Zum Start die Wohnungsliste: Fläche, Zimmer, Preis, Ausstattung, Energie. Den Rest erstellen wir oder Sie schicken vorhandenes Material. Exposé-PDF je Wohnung, wenn vorhanden.",
+        a: "Zum Start die Wohnungsliste mit Fläche, Zimmerzahl, Preis und Ausstattung, dazu Grundrisse und Bilder. Fehlt Material, erstellen wir es oder bereiten Vorhandenes auf. Exposé-PDFs je Wohnung binden Sie ein, wenn vorhanden.",
       },
       {
-        q: "Wer pflegt den Finder danach?",
-        a: "Sie, im Dashboard: Status, Preise, Bilder, Texte. Rollen je Projekt, Änderungsprotokoll, tägliche Sicherung. Wir bleiben erreichbar, aber Sie warten auf niemanden.",
+        q: "Wie lange dauert die Einrichtung?",
+        a: "Das hängt vor allem davon ab, ob Modell, Bilder, Grundrisse und Wohnungsliste schon vorliegen. Sind sie vollständig, geht es deutlich schneller, als wenn Renderings erst entstehen müssen. Einen realistischen Zeitplan nennen wir nach Sichtung Ihrer Unterlagen.",
+      },
+      {
+        q: "Wer pflegt den Finder im laufenden Vertrieb?",
+        a: "Sie, im Dashboard: Status, Preise, Bilder und Texte. Mehrere Personen arbeiten mit eigenen Rollen, jede Änderung steht im Änderungsprotokoll, die Daten werden täglich gesichert.",
+      },
+      {
+        q: "Kann ich eine Preisliste exportieren?",
+        a: "Ja. Die Preisliste lässt sich als CSV oder Excel exportieren, etwa für Bank, Geschäftsführung oder Vertriebspartner. Grundlage ist derselbe Datenstand wie im Finder.",
+      },
+      {
+        q: "Gibt es eine Warteliste vor dem Vertriebsstart?",
+        a: "Ja. Eine Warteliste mit Countdown sammelt Interessenten vor dem Launch, mit Bestätigung per Double-Opt-in. Am Starttag haben Sie eine bestätigte Liste statt eines leeren Postfachs.",
       },
     ],
   },
   {
-    title: "Anfragen und Dashboard",
+    title: "Anfragen, Vertrieb und CRM",
     items: [
+      {
+        q: "Woher kommen die Anfragen?",
+        a: "Aus der Wohnung selbst: Anfrageformular mit Merkliste, Exposé nach Double-Opt-in, Suchagent, Preis-Alarm und Warteliste. Jede Anfrage trägt die Wohnungsnummer.",
+      },
       {
         q: "Brauchen wir ein CRM?",
-        a: "Nein. Anfragen liegen im Dashboard, jede mit Wohnungsnummer. onOffice, Propstack oder Flowfact schließen wir an, wenn Sie eines nutzen. Daneben gibt es Webhook, eine lesende REST-API und den OpenImmo-XML-Export.",
+        a: "Nein. Anfragen liegen im Dashboard, jede mit Wohnungsnummer. Die CRM-Anbindung ist optional.",
       },
       {
-        q: "Woher kommt die Anfrage?",
-        a: "Aus der Wohnung selbst: Formular mit Merkliste, Exposé-Gate, Suchagent, Preis-Alarm, Warteliste. Immer mit der Einheit, nie als generisches „Interesse am Projekt“.",
+        q: "Welche CRM-Systeme lassen sich anbinden?",
+        a: "onOffice, Propstack und Flowfact. Anfragen landen dann mit allen Angaben in Ihrem CRM. Für andere Systeme gibt es Webhook und eine lesende REST-API.",
       },
       {
-        q: "Was macht der Vertrieb danach?",
-        a: "Das Board im Dashboard: neu, in Arbeit, erledigt — mit A/B/C-Klasse, Wiedervorlage und iCal-Export für Besichtigungen. Oder Ihr CRM, falls angebunden; die Anfrage landet dann dort mit allen Angaben.",
+        q: "Können wir die Wohnungen auf Immobilienportale exportieren?",
+        a: "Ja, über den OpenImmo-Export. Damit gehen dieselben Wohnungen und Daten an die Portale, die auch im Finder stehen.",
+      },
+      {
+        q: "Wie werden Besichtigungen organisiert?",
+        a: "Besichtigungstermine lassen sich aus der Anfrage heraus vereinbaren. Interessenten erhalten eine Kalenderdatei, damit der Termin direkt im eigenen Kalender steht.",
+      },
+      {
+        q: "Sehen wir, welcher Kanal Anfragen bringt?",
+        a: "Ja. Links und QR-Codes je Projekt und Wohnung lassen sich mit UTM-Parametern versehen. Im Dashboard sehen Sie, ob eine Anfrage vom Bauzaun, aus einer Anzeige oder aus dem Newsletter kam.",
       },
     ],
   },
   {
-    title: "Recht und Datenschutz",
+    title: "Datenschutz, Sicherheit und Barrierefreiheit",
     items: [
       {
-        q: "Cookie-Banner?",
-        a: "Die eingebaute Messung speichert weder Cookie noch IP-Adresse — dafür braucht es keinen Banner. UTM-Auswertung bis zur Anfrage bleibt trotzdem möglich.",
+        q: "Braucht der Finder einen Cookie-Banner?",
+        a: "Die eingebaute Messung arbeitet ohne Cookies und ohne IP-Speicherung, ein Banner ist dafür nicht nötig. Die UTM-Auswertung bis zur Anfrage bleibt trotzdem möglich. Ob Ihre gesamte Website einen Banner braucht, hängt von den übrigen eingesetzten Diensten ab.",
       },
       {
-        q: "Einwilligung und Löschung?",
-        a: "Double-Opt-in mit Nachweis, Löschfristen, Papierkorb statt sofortigem Entfernen, Export für Auskunftsanfragen. Server stehen in Deutschland.",
+        q: "Wo werden die Daten gespeichert?",
+        a: "Auf Servern in Deutschland. Die Daten werden täglich gesichert.",
       },
       {
-        q: "Wie ist der Zugang abgesichert?",
-        a: "Zwei-Faktor-Anmeldung (TOTP), Einladung statt geteiltem Passwort, Rollen pro Projekt, Login-Protokoll. Jede Preis- und Statusänderung steht im Änderungsprotokoll.",
+        q: "Wie ist der Zugang zum Dashboard abgesichert?",
+        a: "Mit Zwei-Faktor-Anmeldung, Rollen je Projekt und einem Änderungsprotokoll, in dem jede Preis- und Statusänderung nachvollziehbar ist.",
+      },
+      {
+        q: "Wie funktioniert die Einwilligung beim Exposé?",
+        a: "Interessenten bestätigen ihre E-Mail-Adresse per Double-Opt-in, erst dann geht das Exposé hinaus. So haben Sie einen Nachweis der Einwilligung und weniger Tippfehler im Verteiler. Dies ist keine Rechtsberatung, die Ausgestaltung im Einzelfall klären Sie mit Ihrer Datenschutzberatung.",
+      },
+      {
+        q: "Ist der Finder barrierefrei im Sinne des BFSG?",
+        a: "Ob und in welchem Umfang das Barrierefreiheitsstärkungsgesetz für Ihr Angebot gilt und welche Anforderungen daraus folgen, hängt vom Einzelfall ab. Sprechen Sie uns an, wenn Barrierefreiheit für Ihr Projekt eine Rolle spielt. Wir besprechen dann, wie wir den Finder mit Ihnen darauf ausrichten.",
+      },
+    ],
+  },
+  {
+    title: "Kosten, Laufzeit und Datenhoheit",
+    items: [
+      {
+        q: "Was kostet der Wohnungsfinder?",
+        a: "Das hängt vom Projekt ab, vor allem von der Zahl der Wohnungen und davon, ob 3D-Modell und Renderings neu entstehen. Was enthalten ist, steht auf der Preisseite. Ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch über Ihr Bauvorhaben.",
+      },
+      {
+        q: "Wie lange läuft der Finder?",
+        a: "Der Finder begleitet in der Regel den Vertrieb eines Bauvorhabens, vom Vertriebsstart bis zur letzten Wohnung. Die Laufzeit stimmen wir mit Ihnen auf den geplanten Vertriebszeitraum ab.",
+      },
+      {
+        q: "Was passiert nach dem Abverkauf?",
+        a: "Ist die letzte Wohnung verkauft, kann der Finder abgeschaltet oder als Referenz mit Status verkauft weiter gezeigt werden. Vorher exportieren Sie die Daten, die Sie behalten möchten. Den Ablauf vereinbaren wir mit Ihnen.",
+      },
+      {
+        q: "Wem gehören die Daten?",
+        a: "Ihre Projekt- und Anfragedaten verwalten Sie selbst im Dashboard. Über den Export der Preisliste als CSV oder Excel, die REST-API, den Webhook oder die CRM-Anbindung bekommen Sie Ihre Daten jederzeit heraus.",
       },
     ],
   },
@@ -123,7 +193,7 @@ export default function FaqPage() {
       <PageHead
         crumbs={[{ name: "Start", href: "/" }, { name: "Häufige Fragen" }]}
         title="Häufige Fragen zum Wohnungsfinder."
-        lead="Technik, Einrichtung, Anfragen und Datenschutz: die Fragen, die vor dem ersten Projekt meist gestellt werden. Was hier fehlt, klären wir gern in der Demo."
+        lead="Einbindung, Datenpflege, CRM-Anbindung, Datenschutz, Kosten und Laufzeit: die Fragen, die vor dem ersten Projekt meist gestellt werden. Was hier fehlt, klären wir gern in der Demo."
       />
 
       <section className="section" style={{ borderTop: 0, paddingTop: "2.5rem" }}>
@@ -138,8 +208,12 @@ export default function FaqPage() {
           ))}
           <p className="note-box" style={{ marginTop: "4rem" }}>
             Begriffe wie WE, Exposé-Gate oder OpenImmo erklärt das{" "}
-            <Link href="/wissen/glossar" className="inline-link">Glossar</Link>. Was die Lizenz umfasst, steht unter{" "}
-            <Link href="/preise" className="inline-link">Preise</Link>.
+            <Link href="/wissen/glossar" className="inline-link">Glossar</Link>. Was enthalten ist, steht unter{" "}
+            <Link href="/preise" className="inline-link">Preise</Link>. Vertiefend:{" "}
+            <Link href="/blog/wohnungsfinder-einbinden-website" className="inline-link">Wohnungsfinder einbinden</Link>,{" "}
+            <Link href="/blog/crm-integration-neubauvertrieb" className="inline-link">CRM-Integration</Link>,{" "}
+            <Link href="/blog/dsgvo-immobilienmarketing" className="inline-link">DSGVO im Immobilienmarketing</Link> und{" "}
+            <Link href="/blog/barrierefreiheit-immobilien-website" className="inline-link">Barrierefreiheit auf Immobilien-Webseiten</Link>.
           </p>
         </div>
       </section>

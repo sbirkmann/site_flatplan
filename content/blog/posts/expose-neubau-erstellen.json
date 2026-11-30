@@ -1,0 +1,162 @@
+{
+  "slug": "expose-neubau-erstellen",
+  "title": "Exposé Neubau: Inhalte, Aufbau und Versand für Neubauwohnungen",
+  "seoTitle": "Exposé Neubau erstellen: Inhalte, Aufbau, Versand",
+  "description": "Exposé Neubau richtig erstellen: Projekt- vs. Wohnungs-Exposé, Pflichtinhalte, aktuelle Preise, Versand nach Double-Opt-in und Abrufe als Kaufsignal.",
+  "date": "2026-03-09",
+  "category": "Vertrieb",
+  "keyword": "exposé neubau",
+  "keywords": ["exposé erstellen", "neubau exposé inhalte", "exposé generator", "wohnungs-exposé", "energieausweis exposé", "exposé versand"],
+  "image": "expose-neubau-erstellen.webp",
+  "imageAlt": "Aufgeschlagene gedruckte Immobilienbroschüre mit Grundriss und Rendering auf einem Cafétisch neben einer Tasse",
+  "intro": "Ein gutes Exposé Neubau ist mehr als eine hübsche Broschüre. Es ist das Dokument, das Interessenten nach dem ersten Klick mit nach Hause nehmen, mit dem Partner besprechen, der Bank vorlegen und Wochen später wieder hervorholen. Entsprechend hoch ist der Anspruch: vollständig, verständlich, aktuell.\n\nIm Neubau kommt eine Besonderheit hinzu. Die Wohnung existiert noch nicht, Preise und Verfügbarkeiten ändern sich laufend, und ein Projekt hat oft Dutzende Einheiten mit eigenen Grundrissen. Ein einziges PDF für alles stößt da schnell an Grenzen.\n\nDieser Leitfaden zeigt, wie Sie ein Exposé für Neubauwohnungen aufbauen, welche Inhalte hineingehören, wie Sie Preise und Status aktuell halten und wie der Versand nach Double-Opt-in Ihnen gleichzeitig ein verwertbares Kaufsignal liefert.",
+  "takeaways": [
+    "Trennen Sie Projekt-Exposé (Lage, Architektur, Konzept) und Wohnungs-Exposé (Grundriss, Fläche, Preis, Status).",
+    "Preis und Verfügbarkeit gehören nur dann ins Exposé, wenn sie beim Abruf aktuell sind; statische PDFs veralten schnell.",
+    "Angaben zum Energieausweis sind bei Immobilienanzeigen nach GEG Pflicht, im Neubau meist auf Basis des Bedarfsausweises.",
+    "Versand nach Double-Opt-in sichert die Einwilligung ab und bestätigt, dass die E-Mail-Adresse echt ist.",
+    "Wer ein Wohnungs-Exposé abruft, zeigt konkretes Interesse an genau dieser Einheit; nutzen Sie das für die Nachfassung."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was ein Exposé im Neubau leisten muss",
+      "body": "Im Bestand beschreibt ein Exposé ein fertiges Objekt, das man besichtigen kann. Im Neubau-Vorverkauf ersetzt das Exposé die Besichtigung teilweise. Interessenten müssen sich auf Pläne, Visualisierungen und Beschreibungen verlassen. Je besser das Exposé die Wohnung greifbar macht, desto weniger Rückfragen entstehen und desto schneller kommt es zu einem ernsthaften Gespräch.\n\nDrei Aufgaben stehen im Vordergrund:\n\n- **Orientierung:** Wo liegt die Wohnung im Gebäude, wohin zeigen die Fenster, wie groß ist sie wirklich?\n- **Entscheidungsgrundlage:** Preis, Nebenkosten, Ausstattung und Zeitplan müssen so klar sein, dass ein Finanzierungsgespräch möglich ist.\n- **Vertrauen:** Bauträger, Architektur und Projektstand sollen seriös und nachvollziehbar wirken.\n\nEin Exposé, das nur Stimmung erzeugt, aber diese Fragen offenlässt, verschiebt die Arbeit in den Vertrieb. Dort kostet jede Rückfrage Zeit."
+    },
+    {
+      "type": "compare",
+      "heading": "Projekt-Exposé vs. Wohnungs-Exposé",
+      "left": {
+        "title": "Projekt-Exposé (eine Broschüre für alles)",
+        "items": [
+          "Lage, Architektur, Ausstattung und alle Grundrisse in einem Dokument",
+          "Preisliste als Anhang, oft schon beim Versand veraltet",
+          "Viele Seiten, die für den einzelnen Interessenten irrelevant sind",
+          "Keine Aussage darüber, welche Wohnung den Interessenten interessiert",
+          "Jede Preisänderung erfordert ein neues Layout"
+        ]
+      },
+      "right": {
+        "title": "Wohnungs-Exposé je Einheit",
+        "items": [
+          "Fokus auf eine Wohnung: Grundriss, Lage im Haus, Fläche, Preis",
+          "Projektinformationen als kompakter, gleichbleibender Teil",
+          "Preis und Status werden beim Erzeugen aktuell eingesetzt",
+          "Jeder Abruf ist einer konkreten Wohnungsnummer zugeordnet",
+          "Änderungen an Stammdaten wirken sofort in allen Exposés"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Welche Variante wann sinnvoll ist",
+      "body": "Das Projekt-Exposé hat nach wie vor seinen Platz: als hochwertige Broschüre für die Launch-Phase, für Messen, für das Verkaufsbüro oder für Kooperationspartner, die einen Überblick brauchen. Es transportiert die Idee des Projekts.\n\nSobald ein Interessent eine bestimmte Wohnung im Blick hat, ist das Wohnungs-Exposé überlegen. Es beantwortet die Fragen dieser einen Person und lässt den Rest weg. In der Praxis bewährt sich die Kombination: eine Projektbroschüre ohne Preise und eine automatisch erzeugte Unterlage je Wohnung mit tagesaktuellen Daten. Wie das technisch aussehen kann, beschreibt die Seite zum [Exposé-Generator](/funktionen/pdf-expose)."
+    },
+    {
+      "type": "table",
+      "heading": "Neubau-Exposé Inhalte: Pflicht und Kür",
+      "intro": "Die folgende Übersicht trennt, was in jedes Wohnungs-Exposé gehört, von dem, was es zusätzlich aufwertet.",
+      "columns": ["Inhalt", "Einordnung", "Hinweis"],
+      "rows": [
+        ["Wohnungsnummer, Haus, Etage", "Pflicht", "Identisch mit Preisliste und Vertrag, sonst entstehen Verwechslungen"],
+        ["Wohnfläche und Zimmerzahl", "Pflicht", "Berechnungsgrundlage nennen (z. B. Wohnflächenverordnung)"],
+        ["Grundriss mit Maßen und Himmelsrichtung", "Pflicht", "Möblierung als Orientierung, nicht als Bestandteil kennzeichnen"],
+        ["Kaufpreis und Preis für Stellplatz", "Pflicht", "Nur mit Stand-Datum oder dynamisch erzeugt"],
+        ["Energiekennwerte", "Pflicht bei Anzeigen nach GEG", "Im Neubau in der Regel aus dem Bedarfsausweis"],
+        ["Voraussichtliche Fertigstellung", "Pflicht", "Als voraussichtlich kennzeichnen"],
+        ["Lage im Gebäude (Fassade, Etagenplan)", "Sehr empfehlenswert", "Hilft bei Ausblick, Lärm, Besonnung"],
+        ["Ausstattungsübersicht", "Sehr empfehlenswert", "Kurzfassung, Verweis auf die Baubeschreibung"],
+        ["Renderings und 3D-Grundriss", "Kür", "Als Visualisierung kennzeichnen"],
+        ["Kaufnebenkosten als Beispielrechnung", "Kür", "Klar als unverbindliches Beispiel ausweisen"],
+        ["Ansprechpartner und nächster Schritt", "Pflicht", "Termin, Reservierung, Rückruf"]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Rechtliche Angaben sorgfältig prüfen",
+      "body": "Das Gebäudeenergiegesetz (GEG) schreibt für kommerzielle Immobilienanzeigen bestimmte Pflichtangaben aus dem Energieausweis vor. Außerdem müssen Visualisierungen und Möblierungen als solche erkennbar sein, und verbindliche Aussagen gehören in Baubeschreibung und Vertrag. Lassen Sie Ihre Vorlage einmal juristisch prüfen. Dieser Artikel ist keine Rechtsberatung."
+    },
+    {
+      "type": "steps",
+      "heading": "Exposé erstellen: Aufbau Schritt für Schritt",
+      "intro": "Ein gut strukturiertes Wohnungs-Exposé folgt der Reihenfolge, in der Interessenten Fragen stellen.",
+      "items": [
+        { "title": "Titelseite mit Kernfakten", "text": "Wohnungsnummer, Zimmer, Fläche, Etage, Preis, ein Rendering. Wer nur diese Seite liest, soll wissen, worum es geht." },
+        { "title": "Grundriss", "text": "Großformatig, mit Maßen, Nordpfeil und Flächenaufstellung je Raum. Bei Bedarf zusätzlich als 3D-Grundriss." },
+        { "title": "Lage im Gebäude", "text": "Fassadenansicht mit markierter Wohnung und Etagenplan. So verstehen Interessenten Ausblick und Nachbarschaft im Haus." },
+        { "title": "Projekt und Umfeld", "text": "Kurzer, gleichbleibender Block zu Lage, Architektur, Energiekonzept und Infrastruktur." },
+        { "title": "Ausstattung", "text": "Die wichtigsten Punkte aus der Baubeschreibung in Alltagssprache, mit Verweis auf das vollständige Dokument." },
+        { "title": "Preis, Nebenkosten, Zeitplan", "text": "Kaufpreis, Stellplatz, Beispielrechnung Kaufnebenkosten, Zahlungsplan nach MaBV in Grundzügen, voraussichtliche Fertigstellung." },
+        { "title": "Nächster Schritt", "text": "Ansprechpartner mit Foto, Direktlink zur Terminbuchung oder Reservierungsanfrage, Hinweis auf Gültigkeit der Angaben." }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Aktualität: Preis und Status im Exposé",
+      "body": "Das häufigste Problem im Neubauvertrieb ist nicht ein schlechtes Layout, sondern ein veraltetes Exposé. Eine Wohnung ist seit zwei Wochen reserviert, steht im PDF aber noch als frei. Oder die Preisliste wurde nach der ersten Vertriebsphase angepasst, doch im Umlauf ist noch die alte Fassung. Das führt zu enttäuschten Interessenten und unangenehmen Gesprächen.\n\nEs gibt zwei saubere Wege:\n\n- **Stand-Datum und Vorbehalt:** Jedes statische Exposé trägt sichtbar das Datum der Erstellung und den Hinweis, dass Preise und Verfügbarkeit sich ändern können. Das ist das Minimum.\n- **Dynamische Erzeugung:** Das Exposé wird erst im Moment der Anforderung aus den aktuellen Projektdaten erzeugt. Preis und Status stimmen dann zum Zeitpunkt des Abrufs.\n\nDie zweite Variante setzt voraus, dass es eine zentrale Datenquelle gibt, in der Preise und Status gepflegt werden. Wer heute noch mit Excel-Listen und InDesign-Dateien arbeitet, findet im Artikel [PDF-Preisliste ersetzen](/blog/pdf-preisliste-ersetzen) einen Weg dorthin."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Ein Datensatz, viele Ausgaben",
+      "body": "Pflegen Sie Preis, Status und Fläche je Wohnung an genau einer Stelle. Wohnungsfinder, Exposé, Preisliste und Portalexport sollten daraus gespeist werden. Jede zweite Quelle ist eine potenzielle Fehlerquelle."
+    },
+    {
+      "type": "text",
+      "heading": "Exposé-Versand nach Double-Opt-in",
+      "body": "Viele Bauträger stellen Exposés frei zum Download bereit. Das ist bequem, verschenkt aber zwei Dinge: den Kontakt und das Wissen, wer sich wofür interessiert. Das Gegenmodell ist der Versand per E-Mail nach Double-Opt-in.\n\nDer Ablauf ist einfach: Der Interessent gibt seine E-Mail-Adresse an und willigt ein. Er erhält eine Bestätigungsmail mit Link. Erst nach dem Klick wird das Exposé zugestellt. So ist belegt, dass die Adresse dem Interessenten gehört, und die Einwilligung ist dokumentiert.\n\nWichtig ist eine klare Trennung: Die Zusendung des angeforderten Exposés ist etwas anderes als regelmäßige Werbe-E-Mails. Für einen Newsletter oder spätere Angebote braucht es eine eigene, ausdrückliche Einwilligung. Details zu Ablauf und Formulierungen finden Sie im Beitrag [Double-Opt-in für Exposés](/blog/double-opt-in-expose)."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste für das Anforderungsformular",
+      "items": [
+        "Nur notwendige Pflichtfelder: Name und E-Mail reichen für den Versand",
+        "Telefon und Finanzierungsstand als freiwillige Felder",
+        "Wohnungsnummer wird automatisch übernommen, nicht vom Nutzer eingetippt",
+        "Datenschutzhinweis verlinkt und verständlich formuliert",
+        "Werbeeinwilligung als separates, nicht vorausgewähltes Kästchen",
+        "Bestätigungsmail kommt sofort und ist klar als solche erkennbar",
+        "Nach der Bestätigung: Exposé plus Hinweis auf den nächsten Schritt"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Exposé-Abrufe als Kaufsignal nutzen",
+      "body": "Ein angefordertes Wohnungs-Exposé ist eines der stärksten Signale, die der Vertrieb bekommen kann. Der Interessent hat eine konkrete Einheit gewählt, seine Adresse bestätigt und will sich vertieft damit beschäftigen. Das unterscheidet ihn deutlich von jemandem, der nur ein allgemeines Kontaktformular ausgefüllt hat.\n\nNutzen Sie dieses Signal gezielt:\n\n- **Zeitnah nachfassen:** Ein kurzer Anruf oder eine persönliche Mail innerhalb von ein bis zwei Werktagen, bezogen auf genau diese Wohnung.\n- **Mehrfachabrufe beachten:** Wer mehrere Exposés anfordert, vergleicht. Fragen Sie nach den Kriterien und bieten Sie Alternativen an.\n- **Nachfrage je Wohnung auswerten:** Viele Abrufe bei wenigen Reservierungen deuten auf ein Preis- oder Grundrissthema hin. Kaum Abrufe deuten auf mangelnde Sichtbarkeit.\n\nDamit diese Auswertung funktioniert, muss jede Anfrage mit Wohnungsnummer im CRM oder Dashboard landen. Wie das aussieht, zeigt die Seite zur [Lead-Generierung mit Wohnungsnummer](/funktionen/lead-generierung)."
+    },
+    {
+      "type": "text",
+      "heading": "Das Exposé auf dem Smartphone und im Gespräch",
+      "body": "Ein großer Teil der Exposés wird heute auf dem Smartphone geöffnet, oft unterwegs und zwischen zwei Terminen. Ein PDF mit vierzig Seiten im Querformat ist dort kaum lesbar. Planen Sie das Wohnungs-Exposé deshalb so, dass die erste Seite allein funktioniert: große Schrift für die Kernfakten, ein gut erkennbarer Grundriss, ein deutlicher Kontaktweg.\n\nIm Verkaufsgespräch übernimmt das Exposé eine andere Rolle. Hier dient es als Leitfaden: Der Vertriebsmitarbeiter geht Grundriss, Lage im Haus und Kosten mit dem Interessenten durch und beantwortet offene Punkte. Hilfreich ist, wenn dieselben Inhalte auch interaktiv verfügbar sind, etwa als Grundriss mit Zoom, Etagenplan oder 360°-Rundgang auf einem Bildschirm. Das Exposé bleibt dann die Zusammenfassung zum Mitnehmen.\n\nAchten Sie außerdem auf die Dateigröße. Hochaufgelöste Renderings blähen PDFs schnell auf mehrere Dutzend Megabyte auf. Das verzögert den Versand und landet bei manchen Postfächern im Spamfilter. Komprimierte Bilder in guter Bildschirmqualität reichen für das Wohnungs-Exposé fast immer aus, die hochwertige Druckfassung bleibt der Projektbroschüre vorbehalten."
+    },
+    {
+      "type": "cards",
+      "heading": "Typische Fehler bei Neubau-Exposés",
+      "items": [
+        { "title": "Zu viel Prosa", "text": "Seitenlange Lagebeschreibungen ersetzen keine klaren Fakten. Interessenten suchen Fläche, Preis und Grundriss zuerst." },
+        { "title": "Unklare Flächenangaben", "text": "Ohne Angabe der Berechnungsmethode und der Anrechnung von Balkonen oder Terrassen entstehen später Diskussionen." },
+        { "title": "Fehlende Lage im Haus", "text": "Ein Grundriss allein sagt nicht, ob die Wohnung zur Straße oder zum Hof liegt. Fassade oder Etagenplan schaffen Klarheit." },
+        { "title": "Kein nächster Schritt", "text": "Ein Exposé ohne Kontaktperson und Terminlink endet als Datei im Download-Ordner." },
+        { "title": "Veraltete Preise", "text": "Ein Preis, der nicht mehr gilt, beschädigt Vertrauen stärker als ein fehlender Preis." }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Exposé-Generator oder Grafikagentur?",
+      "body": "Ein Exposé-Generator erzeugt Unterlagen automatisch aus Projektdaten und Vorlagen. Für Wohnungs-Exposés mit vielen Einheiten und wechselnden Preisen ist das in der Regel die wirtschaftlichere Lösung. Die Gestaltung wird einmal festgelegt, danach entstehen Exposés ohne Handarbeit.\n\nDie Grafikagentur bleibt sinnvoll für die Projektbroschüre, den Markenauftritt und hochwertige Printprodukte. Die Arbeitsteilung lautet: Agentur für Image und Konzept, Generator für die aktuelle, wohnungsbezogene Information. So lässt sich auch die Qualität der Visualisierungen hochhalten, ohne dass jede Preisänderung ein Agenturbriefing auslöst. Mehr zur Bildwelt lesen Sie im Beitrag zu [Kosten von 3D-Visualisierungen](/blog/3d-visualisierung-neubau-kosten)."
+    }
+  ],
+  "faq": [
+    { "q": "Was gehört in ein Exposé für eine Neubauwohnung?", "a": "Wohnungsnummer, Fläche, Zimmer, Grundriss mit Maßen und Himmelsrichtung, Lage im Gebäude, Kaufpreis, Energiekennwerte, voraussichtliche Fertigstellung, Ausstattungsüberblick und ein klarer Ansprechpartner. Visualisierungen sollten als solche gekennzeichnet sein." },
+    { "q": "Muss der Preis im Neubau-Exposé stehen?", "a": "Gesetzlich nicht zwingend, für Interessenten aber entscheidend. Wenn Sie Preise nennen, sollten sie beim Abruf aktuell sein oder ein sichtbares Stand-Datum tragen." },
+    { "q": "Welcher Energieausweis gilt bei Neubauten?", "a": "Für Neubauten wird in der Regel ein Bedarfsausweis auf Basis der Planung erstellt. Die nach GEG geforderten Kennwerte gehören in kommerzielle Anzeigen. Lassen Sie die konkreten Pflichtangaben im Einzelfall prüfen." },
+    { "q": "Warum Exposés nur nach Double-Opt-in versenden?", "a": "Der Double-Opt-in belegt, dass die E-Mail-Adresse dem Interessenten gehört, dokumentiert die Anforderung und liefert dem Vertrieb einen verifizierten Kontakt mit Bezug zu einer bestimmten Wohnung." },
+    { "q": "Wie oft sollte ein Neubau-Exposé aktualisiert werden?", "a": "Bei jeder Änderung von Preis, Status oder wesentlichen Planungsdaten. Mit dynamisch erzeugten Exposés geschieht das automatisch, bei statischen PDFs muss es manuell und mit Versionsdatum erfolgen." }
+  ],
+  "related": ["double-opt-in-expose", "pdf-preisliste-ersetzen", "baubeschreibung-verstaendlich"],
+  "cta": {
+    "title": "Exposés, die immer aktuell sind",
+    "text": "Mit flatplan.de erhält jede Wohnung ein eigenes Exposé mit tagesaktuellem Preis und Status, versendet nach Double-Opt-in und mit Wohnungsnummer im Dashboard."
+  }
+}

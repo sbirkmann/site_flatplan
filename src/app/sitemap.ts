@@ -1,6 +1,8 @@
 import { MetadataRoute } from "next";
-import { blogPosts } from "@/lib/blog";
+import { getAllPosts } from "@/lib/posts";
 import { site } from "@/lib/site";
+
+export const revalidate = 3600;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: { path: string; priority: number; changeFrequency: "weekly" | "monthly" }[] = [
@@ -10,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/funktionen/lead-generierung", priority: 0.9, changeFrequency: "monthly" },
     { path: "/funktionen/pdf-expose", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/integrationen", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/funktionen/sonnenstand", priority: 0.8, changeFrequency: "monthly" },
     { path: "/branchen/bautraeger", priority: 0.9, changeFrequency: "monthly" },
     { path: "/branchen/immobilienmakler", priority: 0.9, changeFrequency: "monthly" },
     { path: "/branchen/projektentwicklung", priority: 0.9, changeFrequency: "monthly" },
@@ -31,9 +34,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: route.changeFrequency,
       priority: route.priority,
     })),
-    ...blogPosts.map((post) => ({
+    ...getAllPosts().map((post) => ({
       url: `${site.url}/blog/${post.slug}`,
-      lastModified: new Date(`${post.date}T12:00:00Z`),
+      lastModified: new Date(`${post.updated ?? post.date}T12:00:00Z`),
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

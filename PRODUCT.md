@@ -29,7 +29,7 @@ Marketing-Hype — Zahlen, Wohnungsnummern, echter Ablauf.
 - Status einmal pflegen, überall live (Fassade, Etagenplan, Exposé, QR).
 - Sonnenstand/Schattenwurf auf der Fassade simulierbar.
 - QR-Code je Wohnung, UTM-Auswertung (Bauzaun-Marketing).
-- Demo-URL: `https://flatfind2.x900.3az.de/p/5` (zeitweise TLS-Probleme;
+- Demo-URL: `https://app.flatplan.de/project/2` (zeitweise TLS-Probleme;
   iframe wird trotzdem eingebaut).
 - Kontakt: Immowoo Group GmbH, Nördliche Münchner Str. 9 c, 82031 Grünwald,
   +49 931 30194458, info@flatplan.de.

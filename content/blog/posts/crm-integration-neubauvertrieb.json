@@ -1,0 +1,247 @@
+{
+  "slug": "crm-integration-neubauvertrieb",
+  "title": "CRM im Neubauvertrieb: onOffice, Propstack und Flowfact anbinden",
+  "seoTitle": "CRM im Neubauvertrieb: onOffice, Propstack, Flowfact",
+  "description": "CRM im Neubauvertrieb richtig anbinden: Aufgabenteilung mit dem Wohnungsfinder, Datenfluss, Status-Führung, mehrere Partner und eine Checkliste.",
+  "date": "2026-08-04",
+  "category": "Technik",
+  "keyword": "crm neubauvertrieb",
+  "keywords": [
+    "onoffice neubau",
+    "propstack neubau",
+    "flowfact schnittstelle",
+    "makler crm bauträger",
+    "wohnungsfinder crm anbindung",
+    "crm integration immobilien"
+  ],
+  "image": "crm-integration-neubauvertrieb.webp",
+  "imageAlt": "Laptop auf einem Holzschreibtisch in einem hellen Büro mit einem abstrakten Dashboard aus farbigen Statuskacheln, daneben unscharfe Baupläne",
+  "intro": "Ein CRM im Neubauvertrieb ist für die meisten Bauträger und Makler gesetzt. Kontakte, Termine, Aufgaben und Verträge laufen über onOffice, Propstack, Flowfact oder ein anderes System. Gleichzeitig verlangt der Vorverkauf eine anschauliche Darstellung der Wohnungen, die ein CRM allein nicht leistet.\n\nDie Frage ist deshalb nicht, ob CRM oder Wohnungsfinder, sondern wie beide sauber zusammenarbeiten. Wo werden Wohnungen und Status gepflegt? Wie kommt eine Anfrage mit Wohnungsnummer ins CRM? Und wie verhindern Sie, dass mehrere Vertriebspartner mit unterschiedlichen Daten arbeiten?\n\nDieser Artikel beschreibt eine sinnvolle Aufgabenteilung, den Datenfluss zwischen den Systemen, typische Stolpersteine bei der Einführung und eine Checkliste, mit der Sie die Anbindung vorbereiten.",
+  "takeaways": [
+    "Das CRM ist das System für Kontakte und Vertriebsprozesse, der Wohnungsfinder das System für Darstellung, Status und Anfragen je Wohnung.",
+    "Für jede Information braucht es genau eine führende Quelle. Doppelte Pflege führt zu Fehlern.",
+    "Anfragen sollten mit Wohnungsnummer, Herkunft und Einwilligungsstatus im CRM ankommen.",
+    "Bei mehreren Vertriebspartnern ist ein gemeinsamer Bestand mit Rollen und Änderungsprotokoll wichtiger als jede Schnittstelle.",
+    "Vor der Anbindung müssen Feldzuordnung, Wohnungsnummern und Zuständigkeiten geklärt sein."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Was gehört ins CRM, was in den Wohnungsfinder?",
+      "intro": "Beide Systeme haben Stärken. Eine klare Aufgabenteilung vermeidet doppelte Pflege und widersprüchliche Daten. Die Tabelle zeigt eine häufig sinnvolle Aufteilung.",
+      "columns": [
+        "Information oder Aufgabe",
+        "CRM",
+        "Wohnungsfinder"
+      ],
+      "rows": [
+        [
+          "Kontaktdaten, Historie, Notizen",
+          "führend",
+          "nur bei Anfrage erfasst und übergeben"
+        ],
+        [
+          "Aufgaben, Wiedervorlagen, Pipeline",
+          "führend",
+          "nicht vorgesehen"
+        ],
+        [
+          "Darstellung auf Fassade, Etagenplan, Grundriss",
+          "nicht vorgesehen",
+          "führend"
+        ],
+        [
+          "Status frei, reserviert, verkauft",
+          "je nach Setup",
+          "öffentlich sichtbar, eine führende Quelle festlegen"
+        ],
+        [
+          "Preise je Wohnung",
+          "je nach Setup",
+          "öffentlich sichtbar, Export als CSV oder Excel"
+        ],
+        [
+          "Anfragen mit Wohnungsnummer",
+          "Weiterbearbeitung",
+          "Erfassung an der Wohnung"
+        ],
+        [
+          "Exposé und Unterlagen",
+          "Versand im Vertriebsprozess",
+          "Exposé nach Double-Opt-in"
+        ],
+        [
+          "Portal-Export",
+          "oft über das CRM",
+          "alternativ OpenImmo-Export"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warum ein Makler-CRM allein für den Bauträger nicht reicht",
+      "body": "Klassische Makler-CRMs sind auf Bestandsobjekte ausgerichtet: ein Objekt, ein Exposé, ein Eigentümer, viele Interessenten. Ein Neubauprojekt besteht dagegen aus Dutzenden oder Hunderten Einheiten, die sich in Lage, Etage, Ausrichtung und Preis unterscheiden. Viele Systeme bieten dafür eigene Projekt- oder Neubaumodule, mit denen sich Einheiten unter einem Projekt verwalten lassen.\n\nWas ein CRM jedoch in der Regel nicht leistet, ist die visuelle Auswahl. Käufer wollen sehen, wo die Wohnung im Gebäude liegt, wohin der Balkon zeigt und wie der Grundriss in 3D wirkt. Eine Tabelle mit Einheiten ersetzt das nicht.\n\nGenau hier ergänzt ein Wohnungsfinder das CRM. Er übernimmt die Präsentation nach außen und sorgt dafür, dass Anfragen mit allen relevanten Informationen entstehen. Das CRM übernimmt ab dem Moment, in dem ein Kontakt bearbeitet wird."
+    },
+    {
+      "type": "steps",
+      "heading": "Datenfluss: Anfrage mit Wohnungsnummer ins CRM",
+      "intro": "Der wichtigste Datenfluss im CRM-gestützten Neubauvertrieb ist der Weg einer Anfrage vom Wohnungsfinder zum zuständigen Berater. So sieht eine saubere Strecke aus:",
+      "items": [
+        {
+          "title": "Anfrage an der Wohnung",
+          "text": "Der Interessent stellt die Anfrage direkt in der Wohnungsansicht. Wohnungsnummer, Projekt und gegebenenfalls Merkliste werden automatisch mitgegeben."
+        },
+        {
+          "title": "Herkunft erfassen",
+          "text": "Über UTM-Parameter ist bekannt, ob die Anfrage vom Bauzaun, einem Portal oder einer Anzeige kam. Diese Information wird mit übertragen."
+        },
+        {
+          "title": "Einwilligung dokumentieren",
+          "text": "Ob und wofür der Interessent eingewilligt hat, etwa zum Erhalt des Exposés nach Double-Opt-in, wird festgehalten und weitergegeben."
+        },
+        {
+          "title": "Übergabe ans CRM",
+          "text": "Die Anfrage wird über eine Anbindung oder einen Webhook an das CRM übergeben. Dort entsteht ein Kontakt oder eine Aktivität mit Bezug zur Einheit."
+        },
+        {
+          "title": "Zuordnung und Bearbeitung",
+          "text": "Das CRM weist die Anfrage dem zuständigen Berater oder Partner zu. Ab hier laufen Wiedervorlagen, Termine und Angebote im CRM."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Was ist ein Webhook?",
+      "body": "Ein Webhook ist eine automatische Benachrichtigung von einem System an ein anderes. Sobald im Wohnungsfinder eine Anfrage eingeht, sendet er die Daten an eine vorher festgelegte Adresse, etwa an das CRM oder an ein Automatisierungswerkzeug. So lassen sich auch Systeme anbinden, für die es keine fertige Integration gibt."
+    },
+    {
+      "type": "text",
+      "heading": "Status-Synchronisation und Single Source of Truth",
+      "body": "Der heikelste Punkt jeder CRM-Integration im Neubau ist der Status der Wohnungen. Wenn der Vertrieb eine Reservierung im CRM einträgt, der Wohnungsfinder die Wohnung aber weiter als frei zeigt, entstehen Doppelanfragen und enttäuschte Interessenten.\n\nDie Lösung heißt **Single Source of Truth**: Für jede Information gibt es genau ein führendes System. Alle anderen Systeme lesen nur oder werden automatisch aktualisiert. Welches System führt, hängt von Ihren Abläufen ab:\n\n- **Wohnungsfinder führt den Status:** Der Vertrieb setzt Reservierungen im Dashboard des Wohnungsfinders. Andere Systeme lesen den Status, etwa über eine REST-API oder einen Export.\n- **CRM führt den Status:** Reservierungen werden im CRM gepflegt, und die Anbindung sorgt dafür, dass der Wohnungsfinder den Stand übernimmt. Ob und wie das geht, hängt vom CRM und der jeweiligen Integration ab.\n\nWichtig ist vor allem, dass niemand den Status in beiden Systemen von Hand ändert. Legen Sie das schriftlich fest und schulen Sie alle Beteiligten."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Doppelte Pflege vermeiden",
+      "body": "Wird der Status an zwei Stellen manuell gepflegt, ist ein Widerspruch nur eine Frage der Zeit. Klären Sie vor dem Start, welches System führt, und sperren Sie die manuelle Änderung im jeweils anderen System, wo das technisch möglich ist."
+    },
+    {
+      "type": "cards",
+      "heading": "onOffice, Propstack und Flowfact im Neubau",
+      "items": [
+        {
+          "title": "onOffice im Neubau",
+          "text": "onOffice ist im deutschsprachigen Raum weit verbreitet und bietet Funktionen für Projekte mit mehreren Einheiten sowie den Portal-Export. Prüfen Sie vor der Anbindung, wie Ihre Projekte und Einheiten im System angelegt sind und welche Felder die Wohnungsnummer tragen."
+        },
+        {
+          "title": "Propstack im Neubau",
+          "text": "Propstack richtet sich an Makler und Vertriebe und bietet Funktionen für Projektvertriebe. Klären Sie, wie Einheiten einem Projekt zugeordnet werden und wie eingehende Anfragen den richtigen Einheiten zugewiesen werden sollen."
+        },
+        {
+          "title": "Flowfact-Schnittstelle",
+          "text": "Flowfact ist ein etabliertes Makler-CRM. Für die Anbindung zählt vor allem, wie Anfragen als Kontakte und Aktivitäten angelegt werden und welche Zusatzfelder für Wohnungsnummer und Herkunft zur Verfügung stehen."
+        },
+        {
+          "title": "Andere Systeme",
+          "text": "Für CRMs ohne fertige Integration lassen sich Anfragen per Webhook übergeben, etwa über ein Automatisierungswerkzeug. Lesende Abfragen zu Wohnungen und Status sind über eine REST-API möglich."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Mehrere Vertriebspartner, ein Bestand",
+      "body": "Viele Neubauprojekte werden von mehreren Partnern verkauft: eigener Vertrieb des Bauträgers, ein oder mehrere Maklerbüros, Vertriebsgesellschaften für Kapitalanleger. Jeder Partner arbeitet mit seinem eigenen CRM. Eine Anbindung an jedes einzelne System ist aufwendig und oft nicht nötig.\n\nWirksamer ist ein gemeinsamer Bestand, auf den alle zugreifen. Im Dashboard des Wohnungsfinders erhalten Partner Rollen mit unterschiedlichen Rechten: Der eine darf reservieren, der andere nur einsehen. Ein Änderungsprotokoll zeigt, wer wann welchen Status gesetzt hat. Das schafft Klarheit, auch bei Fragen zur Provision.\n\nAnfragen können je nach Herkunft oder Zuständigkeit an unterschiedliche Empfänger gehen. Ein Makler, der eigene Bauzaunbanner mit seinem QR-Code betreut, erhält die daraus entstehenden Anfragen. Für [Immobilienmakler](/branchen/immobilienmakler) ist das ein wichtiger Punkt in der Zusammenarbeit mit dem Bauträger."
+    },
+    {
+      "type": "compare",
+      "heading": "CRM-Einführung im Neubauvertrieb: häufiger Weg und besserer Weg",
+      "left": {
+        "title": "Häufiger Weg",
+        "items": [
+          "Technik zuerst, Abläufe später",
+          "Wohnungsnummern in jedem System anders geschrieben",
+          "Status wird überall ein bisschen gepflegt",
+          "Alle Felder werden übertragen, auch ungenutzte",
+          "Kein Test mit echten Anfragen vor dem Launch"
+        ]
+      },
+      "right": {
+        "title": "Besserer Weg",
+        "items": [
+          "Abläufe und Zuständigkeiten zuerst festlegen",
+          "Einheitliches Schema für Wohnungsnummern über alle Systeme",
+          "Ein führendes System je Information",
+          "Nur Felder übertragen, die im CRM genutzt werden",
+          "Testanfragen durchspielen, bevor der Vertrieb startet"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Typische Stolpersteine bei der CRM-Integration",
+      "body": "Die meisten Probleme bei der Anbindung sind keine technischen, sondern organisatorische. Einige Muster treten immer wieder auf:\n\n- **Uneinheitliche Wohnungsnummern:** Im Plan heißt die Wohnung „WE 2.04“, im CRM „Whg. 204“, im Wohnungsfinder „2-04“. Automatische Zuordnung scheitert. Legen Sie ein Schema fest, bevor Daten angelegt werden.\n- **Fehlende Pflichtfelder:** Das CRM erwartet eine Telefonnummer, das Formular fragt sie nicht ab. Die Übergabe bricht ab oder legt unvollständige Kontakte an.\n- **Unklare Zuständigkeit:** Anfragen landen in einem Sammelpostfach, niemand fühlt sich verantwortlich.\n- **Dubletten:** Ein Interessent fragt zu drei Wohnungen an und erscheint dreimal im CRM. Klären Sie, wie das CRM mit bestehenden Kontakten umgeht.\n- **Datenschutz:** Werden Daten an Partner weitergegeben, muss das in Einwilligung und Datenschutzhinweisen abgedeckt sein. Das ist keine Rechtsberatung, sprechen Sie den Punkt mit Ihrem Datenschutzbeauftragten ab."
+    },
+    {
+      "type": "text",
+      "heading": "Kennzahlen aus CRM und Wohnungsfinder zusammenführen",
+      "body": "Eine saubere Anbindung lohnt sich nicht nur für die tägliche Arbeit, sondern auch für die Auswertung. Erst wenn Daten aus beiden Systemen zusammenpassen, lassen sich die entscheidenden Fragen im Neubauvertrieb beantworten.\n\n- **Welche Kanäle bringen Käufer, nicht nur Anfragen?** Der Wohnungsfinder kennt die Herkunft per UTM, das CRM kennt das Ergebnis. Zusammen zeigt sich, welcher Kanal zu Reservierungen führt.\n- **Welche Wohnungen werden angefragt, aber nicht reserviert?** Anfragen je Wohnung aus dem Wohnungsfinder und der Verlauf im CRM zeigen, wo Preis oder Darstellung nicht überzeugen.\n- **Wie schnell reagiert der Vertrieb?** Die Zeit zwischen Anfrage und erstem Kontakt im CRM ist eine der wichtigsten Stellschrauben.\n\nVoraussetzung ist, dass Wohnungsnummer und Herkunft bei der Übergabe ins CRM nicht verloren gehen. Prüfen Sie das bei den Testanfragen ausdrücklich. Diese Zahlen eignen sich auch für das Reporting an Geschäftsführung und finanzierende Bank."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste vor der Anbindung des CRM",
+      "items": [
+        "Führendes System für Status, Preise und Kontakte schriftlich festgelegt",
+        "Einheitliches Schema für Projekt- und Wohnungsnummern definiert",
+        "Feldzuordnung zwischen Anfrageformular und CRM abgestimmt",
+        "Pflichtfelder im CRM mit dem Formular abgeglichen",
+        "Regeln für Dubletten und bestehende Kontakte geklärt",
+        "Zuständigkeiten je Projekt, Partner und Herkunft festgelegt",
+        "Rollen und Rechte im Dashboard für alle Partner eingerichtet",
+        "Einwilligungstexte und Datenschutzhinweise auf Weitergabe geprüft",
+        "Testanfragen für jede Strecke durchgespielt und im CRM kontrolliert",
+        "Ansprechpartner für Störungen auf beiden Seiten benannt"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wohnungsfinder und CRM im Neubauvertrieb mit flatplan.de",
+      "body": "flatplan.de bietet eine optionale CRM-Anbindung an onOffice, Propstack und Flowfact. Für andere Systeme stehen ein Webhook für eingehende Anfragen und eine lesende REST-API für Wohnungen und Status zur Verfügung. Zusätzlich lässt sich die Preisliste als CSV oder Excel exportieren, ein OpenImmo-Export bedient Portale.\n\nDie Details zu den Anbindungen finden Sie unter [Integrationen](/funktionen/integrationen). Wie der gesamte Ablauf vom ersten Klick bis zur Reservierung aussieht, beschreibt die Seite zum [Neubauvertrieb](/use-cases/neubauvertrieb). Wenn Sie Ihre Projekte zusätzlich auf Portalen veröffentlichen, lohnt ein Blick in unseren Beitrag zur [OpenImmo-Schnittstelle](/blog/openimmo-schnittstelle-erklaert)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Brauche ich als Bauträger überhaupt ein CRM?",
+      "a": "Ab einer gewissen Zahl von Interessenten und Einheiten ist ein CRM für Kontakte, Termine und Wiedervorlagen sehr hilfreich. Kleinere Bauträger arbeiten teils mit dem Dashboard des Wohnungsfinders und einfachen Exporten, größere Vertriebe fast immer mit einem CRM."
+    },
+    {
+      "q": "Kann ich mein bestehendes Makler-CRM für den Neubau nutzen?",
+      "a": "Ja, viele CRMs bieten Projekt- oder Neubaufunktionen. Für die visuelle Darstellung der Wohnungen und die Erfassung von Anfragen je Wohnung wird es meist durch einen Wohnungsfinder ergänzt."
+    },
+    {
+      "q": "Was passiert, wenn mein CRM keine fertige Integration hat?",
+      "a": "Dann können Anfragen per Webhook übergeben werden, etwa über ein Automatisierungswerkzeug. Wohnungen und Status lassen sich über eine lesende REST-API abfragen."
+    },
+    {
+      "q": "Welches System sollte den Status der Wohnungen führen?",
+      "a": "Das hängt von Ihren Abläufen ab. Entscheidend ist, dass es genau ein führendes System gibt und der Status nicht an zwei Stellen manuell gepflegt wird."
+    },
+    {
+      "q": "Wie verhindere ich Doppelreservierungen bei mehreren Partnern?",
+      "a": "Mit einem gemeinsamen Bestand, in dem Status für alle sofort sichtbar ist, mit Rollen für Schreib- und Leserechte und einem Änderungsprotokoll, das jede Statusänderung nachvollziehbar macht."
+    },
+    {
+      "q": "Wie lange dauert die Anbindung eines CRM?",
+      "a": "Der technische Teil ist bei einer fertigen Integration oft überschaubar. Mehr Zeit kosten meist die Vorarbeiten: Wohnungsnummern vereinheitlichen, Felder zuordnen, Zuständigkeiten klären und Testanfragen durchspielen. Planen Sie diese Schritte vor dem Vertriebsstart ein, nicht parallel zum Launch."
+    }
+  ],
+  "related": [
+    "openimmo-schnittstelle-erklaert",
+    "makler-neubauvertrieb-zusammenarbeit",
+    "wohnungsfinder-einbinden-website"
+  ],
+  "cta": {
+    "title": "Wohnungsfinder und CRM verbinden",
+    "text": "Anfragen mit Wohnungsnummer direkt in onOffice, Propstack oder Flowfact, oder per Webhook in Ihr eigenes System. Wir besprechen mit Ihnen, welche Anbindung zu Ihren Abläufen passt."
+  }
+}

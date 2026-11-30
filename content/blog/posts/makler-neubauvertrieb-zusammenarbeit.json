@@ -1,0 +1,281 @@
+{
+  "slug": "makler-neubauvertrieb-zusammenarbeit",
+  "title": "Makler im Neubauvertrieb: Zusammenarbeit mit Bauträgern ohne Doppelvergabe",
+  "seoTitle": "Makler im Neubauvertrieb: Zusammenarbeit ohne Konflikte",
+  "description": "Makler im Neubauvertrieb: Vertriebsmodelle, Reservierungsregeln, Provision und Reporting, damit Bauträger und Partner ohne Doppelvergabe arbeiten.",
+  "date": "2026-07-13",
+  "category": "Vertrieb",
+  "keyword": "makler neubauvertrieb",
+  "keywords": [
+    "vertriebspartner bauträger",
+    "alleinauftrag neubau",
+    "doppelreservierung vermeiden",
+    "maklerauftrag bauträger",
+    "reservierungsregeln",
+    "provision neubau"
+  ],
+  "image": "makler-neubauvertrieb-zusammenarbeit.webp",
+  "imageAlt": "Zwei Personen schütteln sich vor einem Rohbau auf einer Baustelle die Hand, Gesichter unscharf, Tageslicht",
+  "intro": "Die Zusammenarbeit von Bauträger und Makler im Neubauvertrieb ist in vielen Projekten der Normalfall. Der Bauträger bringt Projekt und Bestand, der Makler Marktkenntnis, Kontakte und Vertriebskapazität. Funktioniert das gut, verkürzt es die Vermarktung spürbar.\n\nFunktioniert es schlecht, entstehen genau die Konflikte, die jeder Vertriebsleiter kennt: Zwei Partner reservieren dieselbe Wohnung, ein Interessent taucht bei drei Ansprechpartnern auf, der Bauträger weiß nicht, wie viele Termine es tatsächlich gab, und am Ende wird über Provisionen gestritten.\n\nDieser Artikel beschreibt die gängigen Vertriebsmodelle, zeigt, wie ein gemeinsamer Bestand mit klaren Reservierungsregeln und Statusrechten funktioniert, und gibt Hinweise, wie Provisionen und Reporting transparent bleiben.",
+  "takeaways": [
+    "Das passende Modell hängt von Projektgröße, eigener Vertriebskapazität und Zielgruppe ab: Eigenvertrieb, Alleinauftrag oder mehrere Partner.",
+    "Ein gemeinsamer, tagesaktueller Bestand ist die wichtigste Voraussetzung, um Doppelreservierungen zu vermeiden.",
+    "Reservierungsregeln mit Fristen, Statusrechten und Protokoll gehören vor Vertriebsstart schriftlich fixiert.",
+    "Provisionsanspruch und Kundenzuordnung sollten eindeutig und nachvollziehbar geregelt sein.",
+    "Ein einheitliches Reporting gibt dem Bauträger Überblick und den Partnern Fairness."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Modelle im Neubauvertrieb: Eigenvertrieb, Makler, mehrere Partner",
+      "intro": "Es gibt kein richtiges oder falsches Modell. Entscheidend ist, dass es zum Projekt und zur Organisation passt.",
+      "columns": [
+        "Modell",
+        "Wann es passt",
+        "Vorteile",
+        "Herausforderungen"
+      ],
+      "rows": [
+        [
+          "Eigenvertrieb",
+          "Bauträger mit eigenem Vertriebsteam und regionaler Bekanntheit",
+          "Volle Kontrolle, direkte Kundenbeziehung, keine Provision",
+          "Personalaufwand, Spitzen schwer abzufangen"
+        ],
+        [
+          "Alleinauftrag an einen Makler",
+          "Bauträger ohne eigenen Vertrieb oder in fremder Region",
+          "Ein Ansprechpartner, klare Verantwortung",
+          "Abhängigkeit von einem Partner, Leistung schwer vergleichbar"
+        ],
+        [
+          "Mehrere Vertriebspartner",
+          "Große Projekte, Kapitalanlegervertrieb, überregionale Zielgruppen",
+          "Größere Reichweite, verteilte Kapazität",
+          "Koordination, Doppelvergabe, Konkurrenz um Kunden"
+        ],
+        [
+          "Mischmodell",
+          "Eigenvertrieb für Eigennutzer, Partner für Anleger oder Kontingente",
+          "Flexibel, Stärken kombinierbar",
+          "Klare Abgrenzung von Zielgruppen und Einheiten nötig"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Alleinauftrag im Neubau oder mehrere Vertriebspartner?",
+      "body": "Ein qualifizierter Alleinauftrag gibt einem Makler das exklusive Recht, das Projekt zu vermarkten. Für den Makler schafft das Planungssicherheit, er investiert entsprechend in Marketing und Personal. Für den Bauträger ist die Steuerung einfach, aber die Abhängigkeit hoch.\n\nMehrere Vertriebspartner bieten sich an, wenn unterschiedliche Zielgruppen erreicht werden sollen, etwa regionale Eigennutzer und überregionale Kapitalanleger. Hier ist eine Aufteilung sinnvoll, zum Beispiel nach Häusern, Wohnungstypen oder Kontingenten. Ohne klare Aufteilung konkurrieren Partner um dieselben Kunden und dieselben Wohnungen.\n\nUnabhängig vom Modell sollten Laufzeit, Leistungsumfang, Exklusivität, Kündigungsrechte und Provision vertraglich klar geregelt sein. Lassen Sie Maklerverträge rechtlich prüfen. Dieser Artikel ist keine Rechtsberatung.\n\nDas Grundproblem bei mehreren Beteiligten ist nicht böser Wille, sondern Zeitverzug. Ein Partner reserviert eine Wohnung am Vormittag und schickt eine E-Mail an den Bauträger. Der Bauträger trägt die Reservierung abends in seine Excel-Liste ein. In der Zwischenzeit hat ein zweiter Partner dieselbe Wohnung einem anderen Kunden zugesagt.\n\nDie Lösung ist ein gemeinsamer Bestand, auf den alle Beteiligten zugreifen und der den Status in Echtzeit zeigt. Das kann ein gemeinsames CRM sein, ein Vertriebsportal oder ein Wohnungsfinder mit Dashboard und Rollen. Entscheidend sind drei Eigenschaften:\n\n- **Eine Quelle:** Es gibt keine parallelen Listen, auch keine privaten Kopien.\n- **Live-Status:** Jede Änderung ist sofort für alle sichtbar, intern wie auf der öffentlichen Projektseite.\n- **Nachvollziehbarkeit:** Jede Statusänderung wird mit Zeitpunkt und Person protokolliert."
+    },
+    {
+      "type": "compare",
+      "heading": "Doppelreservierung vermeiden: alter und neuer Weg",
+      "left": {
+        "title": "Listen per E-Mail",
+        "items": [
+          "Jeder Partner führt eine eigene Kopie der Preisliste",
+          "Reservierungen werden per Mail gemeldet und manuell übertragen",
+          "Status auf der Projektseite hinkt Tage hinterher",
+          "Streit darüber, wer zuerst reserviert hat",
+          "Bauträger hat keinen Überblick über Termine und Anfragen"
+        ]
+      },
+      "right": {
+        "title": "Gemeinsames Dashboard mit Rollen",
+        "items": [
+          "Alle sehen denselben Live-Status je Wohnung",
+          "Reservierung wird direkt im System gesetzt, mit Zeitstempel",
+          "Projektseite zeigt sofort den neuen Stand",
+          "Änderungsprotokoll klärt die Reihenfolge",
+          "Bauträger sieht Anfragen, Reservierungen und Partner auf einen Blick"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "heading": "Reservierungsregeln und Statusrechte festlegen",
+      "intro": "Technik verhindert Doppelvergaben nur, wenn die Regeln klar sind. Diese Punkte sollten vor dem Vertriebsstart schriftlich vereinbart werden.",
+      "items": [
+        {
+          "title": "Statusstufen definieren",
+          "text": "Zum Beispiel frei, angefragt, reserviert, notarvorbereitet, verkauft. Jede Stufe hat eine klare Bedeutung, die alle Partner gleich verstehen."
+        },
+        {
+          "title": "Rechte je Rolle festlegen",
+          "text": "Wer darf reservieren, wer darf Reservierungen lösen, wer darf Preise ändern? Häufig dürfen Partner reservieren, aber nur der Bauträger gibt frei oder verlängert."
+        },
+        {
+          "title": "Fristen bestimmen",
+          "text": "Wie lange gilt eine Reservierung ohne Finanzierungsnachweis oder Notartermin? Nach Ablauf fällt die Wohnung automatisch oder nach Prüfung zurück."
+        },
+        {
+          "title": "Voraussetzungen klären",
+          "text": "Was muss vorliegen, damit reserviert werden darf: Identität, Finanzierungsbestätigung, unterschriebene Reservierungsvereinbarung?"
+        },
+        {
+          "title": "Konfliktregel vereinbaren",
+          "text": "Bei Überschneidungen gilt der Zeitstempel im System. Ausnahmen entscheidet eine benannte Person beim Bauträger."
+        },
+        {
+          "title": "Kommunikation regeln",
+          "text": "Wie werden Partner über Freigaben informiert? Wer informiert vorgemerkte Nachrücker?"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Reservierung ist kein Kaufvertrag",
+      "body": "Reservierungsvereinbarungen im Neubau sind rechtlich begrenzt verbindlich, der Kaufvertrag bedarf der notariellen Beurkundung. Reservierungsgebühren und ihre Rückzahlung werfen eigene Fragen auf. Lassen Sie Muster und Regeln rechtlich prüfen. Hintergrund im Beitrag [Reservierung einer Neubauwohnung](/blog/reservierung-neubauwohnung-ablauf)."
+    },
+    {
+      "type": "text",
+      "heading": "Kundenschutz und Provisionsfragen transparent klären",
+      "body": "Die meisten Konflikte im Neubauvertrieb drehen sich am Ende um die Frage: Wessen Kunde ist das? Ein Interessent sieht das Projekt auf einem Portal, fragt beim Bauträger an, wurde aber schon vorher von einem Makler angesprochen. Wer bekommt die Provision?\n\nHilfreich sind klare Regeln zur **Kundenzuordnung**:\n\n- Ein Kunde gilt als zugeordnet, sobald er mit Datum im gemeinsamen System erfasst ist.\n- Der Schutz gilt für einen festgelegten Zeitraum und für eine definierte Wohnung oder das ganze Projekt.\n- Direktanfragen über die Projektseite werden nach einer vereinbarten Regel verteilt oder bleiben beim Bauträger.\n- Jeder Lead trägt seine Herkunft, etwa Portal, QR-Code, Partner-Link oder Empfehlung.\n\nFür die Provision selbst gelten im Neubau andere Gepflogenheiten als im Bestand. Häufig zahlt der Bauträger als Auftraggeber eine Innenprovision. Die Regeln zur Provisionsteilung bei Wohnungen und Einfamilienhäusern nach §§ 656a ff. BGB betreffen vor allem Fälle, in denen der Käufer als Verbraucher beteiligt ist. Lassen Sie die konkrete Gestaltung prüfen."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Partner-Links mit eigener Kennung",
+      "body": "Geben Sie jedem Vertriebspartner einen eigenen Link zur Projektseite mit UTM-Parameter oder einen eigenen QR-Code. Anfragen über diesen Weg sind dann automatisch dem Partner zugeordnet. Das reduziert Diskussionen und macht die Leistung je Partner sichtbar."
+    },
+    {
+      "type": "table",
+      "heading": "Reporting an den Bauträger",
+      "intro": "Ein einheitliches Reporting schafft Vertrauen auf beiden Seiten. Diese Kennzahlen haben sich bewährt.",
+      "columns": [
+        "Kennzahl",
+        "Inhalt",
+        "Rhythmus"
+      ],
+      "rows": [
+        [
+          "Anfragen je Partner und Kanal",
+          "Anzahl, mit Wohnungsnummer und Herkunft",
+          "Wöchentlich"
+        ],
+        [
+          "Besichtigungen und Beratungstermine",
+          "Durchgeführt und geplant",
+          "Wöchentlich"
+        ],
+        [
+          "Reservierungen",
+          "Neu, verlängert, gelöst, mit Grund",
+          "Wöchentlich"
+        ],
+        [
+          "Beurkundungen",
+          "Termine und abgeschlossene Verträge",
+          "Monatlich"
+        ],
+        [
+          "Nachfrage je Wohnungstyp",
+          "Welche Einheiten oft angefragt, welche kaum",
+          "Monatlich"
+        ],
+        [
+          "Rückmeldungen aus Gesprächen",
+          "Häufige Einwände zu Preis, Grundriss, Ausstattung",
+          "Monatlich"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vertriebspartner des Bauträgers fair steuern",
+      "body": "Ein gutes Reporting ist nicht nur Kontrolle. Es ist auch die Grundlage für faire Steuerung. Wenn ein Partner viele Anfragen hat, aber kaum Reservierungen, kann das an der Kundenqualität liegen oder an Preisen, die für seine Zielgruppe nicht passen. Wenn ein anderer wenig Anfragen, aber eine hohe Abschlussquote hat, lohnt es sich, ihm mehr Sichtbarkeit zu geben.\n\nFür Projektentwickler, die gegenüber Bank und Gesellschaftern berichten, ist ein konsolidierter Überblick über alle Partner besonders wichtig. Mehr dazu im Beitrag [Vertriebsplanung in der Projektentwicklung](/blog/projektentwicklung-vertriebsplanung)."
+    },
+    {
+      "type": "cards",
+      "heading": "Typische Konflikte und wie Sie sie vermeiden",
+      "items": [
+        {
+          "title": "Doppelte Zusage",
+          "text": "Zwei Partner sagen dieselbe Wohnung zu. Vermeidung: ein Live-Bestand, Reservierung nur im System, Zeitstempel entscheidet."
+        },
+        {
+          "title": "Kunde bei mehreren Partnern",
+          "text": "Ein Interessent fragt bei drei Stellen an. Vermeidung: klare Kundenschutzregel, Erfassung mit Datum, Herkunft je Lead."
+        },
+        {
+          "title": "Dauerreservierung",
+          "text": "Eine Wohnung bleibt wochenlang reserviert, ohne dass etwas passiert. Vermeidung: feste Fristen mit automatischem Rückfall oder Prüfung."
+        },
+        {
+          "title": "Veraltete Preislisten",
+          "text": "Partner arbeiten mit alten PDF-Listen. Vermeidung: Preise nur aus der zentralen Quelle, Export als CSV oder Excel bei Bedarf."
+        },
+        {
+          "title": "Intransparente Leistung",
+          "text": "Der Bauträger weiß nicht, was der Partner tut. Vermeidung: gemeinsames Dashboard und vereinbartes Reporting."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste für den Start mit Vertriebspartnern",
+      "items": [
+        "Vertriebsmodell und Aufteilung nach Häusern, Typen oder Zielgruppen festgelegt",
+        "Maklervertrag mit Laufzeit, Exklusivität und Provision rechtlich geprüft",
+        "Gemeinsamer Live-Bestand eingerichtet, Partnerzugänge mit eigenen Rollen",
+        "Statusstufen, Rechte und Reservierungsfristen schriftlich vereinbart",
+        "Kundenschutzregel und Umgang mit Direktanfragen definiert",
+        "Partner-Links oder QR-Codes mit eigener Kennung erstellt",
+        "Reporting-Format und Rhythmus abgestimmt",
+        "Zwei-Faktor-Anmeldung für alle Zugänge aktiviert"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Einheitliche Unterlagen für alle Partner",
+      "body": "Stellen Sie allen Partnern dieselben Exposés, Grundrisse und Preislisten aus einer zentralen Quelle bereit. Eigene Gestaltungen der Partner sind möglich, sollten aber auf denselben Daten beruhen. Abweichende Flächen- oder Preisangaben in unterschiedlichen Unterlagen gehören zu den häufigsten Ursachen für Rückfragen und Beschwerden von Käufern."
+    },
+    {
+      "type": "text",
+      "heading": "Onboarding neuer Vertriebspartner",
+      "body": "Wenn ein neuer Partner in ein laufendes Projekt einsteigt, entstehen die meisten Fehler in den ersten Wochen. Er kennt die Regeln nicht, arbeitet mit alten Unterlagen oder hat Kunden, die schon beim Bauträger erfasst sind. Ein strukturiertes Onboarding verhindert das.\n\nDazu gehören:\n\n- **Einführungstermin:** Projekt, Zielgruppen, Wohnungsmix, Preise und aktuelle Vertriebslage gemeinsam durchgehen.\n- **Zugang zum gemeinsamen Bestand:** mit eigener Rolle und Zwei-Faktor-Anmeldung, bevor der erste Kunde angesprochen wird.\n- **Abgleich der Kundenlisten:** Welche Kontakte bringt der Partner mit, und gibt es Überschneidungen mit bereits erfassten Interessenten?\n- **Unterlagenpaket:** aktuelle Baubeschreibung, Musterkaufvertrag, Reservierungsvereinbarung, Exposé-Vorlagen, Bildmaterial mit Nutzungsrechten.\n- **Ansprechpartner beim Bauträger:** eine Person für Statusfragen, eine für technische und rechtliche Rückfragen.\n\nVereinbaren Sie nach den ersten vier Wochen ein kurzes Abstimmungsgespräch. Dort lassen sich Missverständnisse klären, bevor sie sich verfestigen. Gleichzeitig erfährt der Bauträger früh, welche Rückmeldungen der Partner aus dem Markt mitbringt, etwa zu Preisen oder zu Wohnungstypen, die seine Kunden besonders interessieren.\n\nEbenso wichtig ist ein geordnetes Ende. Läuft ein Maklervertrag aus, sollten Zugänge deaktiviert, offene Reservierungen übergeben und Kundenschutzfristen dokumentiert werden. Das schützt beide Seiten vor späteren Streitigkeiten."
+    },
+    {
+      "type": "text",
+      "heading": "Zusammenarbeit über flatplan.de",
+      "body": "Mit flatplan.de arbeiten Bauträger und Makler am selben Bestand. Das Dashboard bietet Rollen für interne Mitarbeiter und Partner, ein Änderungsprotokoll zeigt jede Statusänderung mit Zeitpunkt, die Zwei-Faktor-Anmeldung schützt die Zugänge. Der Live-Status erscheint sofort im öffentlichen Wohnungsfinder. Anfragen tragen Wohnungsnummer und UTM-Herkunft und können optional an onOffice, Propstack oder Flowfact übergeben werden. Mehr für Makler unter [Immobilienmakler](/branchen/immobilienmakler), zu den Anbindungen unter [Integrationen](/funktionen/integrationen)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie vermeide ich Doppelreservierungen mit mehreren Maklern?",
+      "a": "Mit einem gemeinsamen, tagesaktuellen Bestand, in dem Reservierungen direkt gesetzt und mit Zeitstempel protokolliert werden, plus klaren Regeln, wer reservieren und freigeben darf."
+    },
+    {
+      "q": "Ist ein Alleinauftrag im Neubau sinnvoll?",
+      "a": "Er bietet einen klaren Verantwortlichen und motiviert den Makler zu Investitionen. Bei großen Projekten oder unterschiedlichen Zielgruppen kann eine Aufteilung auf mehrere Partner sinnvoller sein."
+    },
+    {
+      "q": "Wer zahlt im Neubau die Maklerprovision?",
+      "a": "Häufig der Bauträger als Auftraggeber des Maklers. Die konkrete Gestaltung und die Anwendbarkeit gesetzlicher Regeln sollten Sie rechtlich prüfen lassen."
+    },
+    {
+      "q": "Wie lange sollte eine Reservierung gelten?",
+      "a": "Das legen Bauträger und Partner fest. Üblich sind kurze Fristen bis zum Finanzierungsnachweis oder Notartermin, mit klarer Regel für Verlängerung oder Rückfall."
+    },
+    {
+      "q": "Welche Daten sollte ein Makler dem Bauträger berichten?",
+      "a": "Anfragen mit Wohnungsnummer und Herkunft, Termine, Reservierungen, Beurkundungen sowie wiederkehrende Einwände aus Gesprächen."
+    },
+    {
+      "q": "Wie bewerte ich die Leistung mehrerer Vertriebspartner fair?",
+      "a": "Vergleichen Sie nicht nur die Zahl der Abschlüsse, sondern den ganzen Trichter: Anfragen, Termine, Reservierungen, Beurkundungen und Rücktritte, jeweils bezogen auf die zugeteilten Einheiten oder Zielgruppen. Ein Partner mit schwierigeren Wohnungen braucht naturgemäß länger. Voraussetzung für einen fairen Vergleich ist, dass alle Partner im selben System arbeiten und jeder Lead eindeutig zugeordnet ist."
+    }
+  ],
+  "related": [
+    "reservierung-neubauwohnung-ablauf",
+    "crm-integration-neubauvertrieb",
+    "neubau-vertriebskennzahlen"
+  ],
+  "cta": {
+    "title": "Ein Bestand für Bauträger und Partner",
+    "text": "Mit Rollen, Live-Status und Änderungsprotokoll in flatplan.de reservieren alle Beteiligten am selben Bestand, ohne Doppelvergabe."
+  }
+}

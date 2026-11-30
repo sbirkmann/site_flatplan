@@ -1,41 +1,49 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
 import { trail } from "@/lib/crumbs";
+import { faqSchema, type FaqItem } from "@/lib/faq";
 import { StageHero } from "@/components/site/StageHero";
-import { BrowserShot, ButtonLink, IconCard, PanelHead, Section, ServiceCard, SplitImage } from "@/components/site/blocks";
+import { BrowserShot, ButtonLink, CheckList, IconCard, PanelHead, Section, ServiceCard, SplitImage } from "@/components/site/blocks";
+import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import DemoFrame from "@/components/site/DemoFrame";
 import {
   IconChart,
   IconCode,
   IconExpose,
   IconFacade,
-  IconGlobe,
   IconKey,
-  IconLayers,
   IconLeads,
   IconQr,
   IconShield,
-  IconSun,
-  IconOrbit,
 } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Funktionen des Wohnungsfinders",
+  title: "Wohnungsfinder-Software: alle Funktionen",
   description:
-    "Alle Funktionen im Überblick: Wohnungen auf der Fassade, Live-Status, 3D-Grundriss, 360°-Rundgang, Sonnenstand, Anfragen mit Wohnungsnummer, Exposé-Gate, QR-Codes, Dashboard und CRM-Anbindung.",
+    "Fassade, Etagenplan, 3D-Grundriss, 360°-Rundgang, Sonnenstand, Exposé, Suchagent, QR je Wohnung, Dashboard. Alle Funktionen im Überblick.",
   path: "/features",
 });
 
 const t = trail([{ name: "Funktionen", path: "/features" }]);
 
-const buyer = [
-  { icon: <IconFacade size={20} />, title: "Wohnung auf der Fassade", text: "Jede Einheit als Fläche auf dem Rendering. Wechsel zwischen Ansichten wie Straße, Hof oder Vogelperspektive." },
-  { icon: <IconLayers size={20} />, title: "Etagenplan und Grundriss", text: "Für Wohnungen, die man von außen nicht sieht: Geschoss wählen, Wohnung öffnen, Grundriss und Kennzahlen lesen." },
-  { icon: <IconOrbit size={20} />, title: "360°-Rundgang", text: "Verbundene Panoramen aus dem 3D-Modell. Im Bestand aus Fotografie vor Ort." },
-  { icon: <IconSun size={20} />, title: "Sonnenstand", text: "Tageszeit und Jahreszeit einstellen, der Schattenwurf erscheint auf Fassade und Loggia." },
-  { icon: <IconChart size={20} />, title: "Filter und Merkliste", text: "Nach Preis, Fläche, Zimmern und Verfügbarkeit filtern, Favoriten sammeln und vergleichen." },
-  { icon: <IconGlobe size={20} />, title: "Auf jedem Gerät", text: "Im Browser auf Desktop, Tablet und Smartphone, ohne App. Optional als Web-App im Verkaufsbüro." },
+const jump = [
+  { href: "#fassade", label: "Wohnung auf der Fassade" },
+  { href: "#etagenplan", label: "Etagenplan und Grundriss" },
+  { href: "#rundgang", label: "3D-Grundriss und 360°-Rundgang" },
+  { href: "#sonnenstand", label: "Sonnenstand-Simulation" },
+  { href: "#filter", label: "Filter und Merkliste" },
+  { href: "#live-status", label: "Live-Status" },
+  { href: "#anfragen", label: "Anfragen mit Wohnungsnummer" },
+  { href: "#expose", label: "Exposé und Preisliste" },
+  { href: "#suchagent", label: "Suchagent und Preis-Alarm" },
+  { href: "#qr-utm", label: "QR-Codes und UTM" },
+  { href: "#dashboard", label: "Dashboard und Statistik" },
+  { href: "#verkaufsbuero", label: "Im Verkaufsbüro" },
+  { href: "#schnittstellen", label: "Schnittstellen" },
 ];
 
 const team = [
@@ -47,15 +55,65 @@ const team = [
   { icon: <IconCode size={20} />, title: "Schnittstellen", text: "onOffice, Propstack, Flowfact. Dazu Webhook, lesende REST-API und OpenImmo-Export." },
 ];
 
+const faqs: FaqItem[] = [
+  {
+    q: "Was unterscheidet eine Wohnungsfinder-Software von einer Projektwebsite?",
+    a: "Eine Projektwebsite beschreibt das Bauvorhaben. Der Wohnungsfinder zeigt jede einzelne Einheit mit Grundriss, Preis und aktuellem Status und nimmt Anfragen mit Wohnungsnummer entgegen. Er lässt sich in Ihre bestehende Website einbetten oder unter eigener Projektdomain betreiben.",
+  },
+  {
+    q: "Brauche ich ein 3D-Modell?",
+    a: "Für die Fassadenansicht braucht es Bilder des Gebäudes. Modelle und Renderings erstellt die Immowoo Group, vorhandene Visualisierungen bereiten wir auf. Etagenplan, Grundrisse, Merkliste und Anfragen funktionieren auch ohne 3D.",
+  },
+  {
+    q: "Wer pflegt Preise und Status?",
+    a: "Ihr Team im Dashboard. Ein Statuswechsel erscheint sofort auf Fassade, Etagenplan, Exposé, Preisliste und QR-Zielseite. Jede Änderung steht im Änderungsprotokoll.",
+  },
+  {
+    q: "Läuft der Wohnungsfinder auf dem Smartphone?",
+    a: "Ja, im Browser auf Desktop, Tablet und Smartphone, ohne App-Installation. Bilder liegen in Desktop- und Mobilvariante vor.",
+  },
+  {
+    q: "Brauche ich ein CRM?",
+    a: "Nein. Das Dashboard deckt Anfragen, Termine und Auswertung ab. Wer onOffice, Propstack oder Flowfact nutzt, kann die Anfragen optional dorthin übergeben.",
+  },
+  {
+    q: "Brauche ich für die Auswertung einen Cookie-Banner?",
+    a: "Die Messung im Finder arbeitet ohne Cookies und ohne IP-Speicherung. Ob auf Ihrer Website insgesamt ein Banner nötig ist, hängt von den übrigen Diensten dort ab. Das ist keine Rechtsberatung.",
+  },
+  {
+    q: "Wo werden die Daten gespeichert?",
+    a: "Auf Servern in Deutschland, mit täglicher Sicherung, Rollen und Rechten sowie Anmeldung mit zweitem Faktor.",
+  },
+];
+
+/** Funktionsabschnitt: Überschrift mit Anker links, Text rechts. */
+function Feature({ id, title, lead, children, tone }: { id: string; title: string; lead: string; children: ReactNode; tone?: "page" }) {
+  return (
+    <Section id={id} tone={tone} labelledBy={`${id}-title`}>
+      <div className="split">
+        <div>
+          <h2 id={`${id}-title`} className="type-section">
+            {title}
+          </h2>
+          <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+            {lead}
+          </p>
+        </div>
+        <div className="stack text-body">{children}</div>
+      </div>
+    </Section>
+  );
+}
+
 export default function FeaturesPage() {
   return (
     <main>
-      <JsonLd data={t.schema} />
+      <JsonLd data={[t.schema, faqSchema(faqs)]} />
       <StageHero
         id="features-title"
         crumbs={t.visible}
         eyebrow="Funktionen"
-        title="Alles, was Käufer fragen und Ihr Vertrieb braucht."
+        title="Wohnungsfinder-Software: alle Funktionen für Käufer und Vertrieb."
         lead={
           <p>
             Für Interessenten eine Ansicht, in der jede Wohnung Grundriss, Preis und aktuellen Status hat. Für Ihr Team ein Dashboard, in dem Wohnungen, Anfragen und
@@ -65,7 +123,7 @@ export default function FeaturesPage() {
         actions={
           <>
             <ButtonLink href="/kontakt">Demo anfragen</ButtonLink>
-            <ButtonLink href="/#live-demo" variant="secondary">
+            <ButtonLink href="#live-demo" variant="secondary">
               Live-Demo ansehen
             </ButtonLink>
           </>
@@ -79,42 +137,224 @@ export default function FeaturesPage() {
         ]}
       />
 
-      <Section labelledBy="buyer-title">
+      <Section labelledBy="uebersicht-title">
         <PanelHead
-          id="buyer-title"
-          eyebrow="Für Interessenten"
-          title="Die Wohnung finden, verstehen und vergleichen."
-          aside={<p>Alles läuft im Browser und gehört zu genau einem Bauvorhaben: eingebettet in Ihre Website oder unter eigener Projektdomain.</p>}
+          id="uebersicht-title"
+          title="Die Funktionen auf einen Blick."
+          aside={
+            <p>
+              Eine Wohnungsfinder-Software für genau ein Bauvorhaben: eingebettet in Ihre Website oder unter eigener Projektdomain. Springen Sie direkt zur Funktion, die
+              Sie interessiert.
+            </p>
+          }
         />
-        <div className="panel-body grid grid-3">
-          {buyer.map((c) => (
-            <IconCard key={c.title} {...c} />
-          ))}
+        <div className="panel-body">
+          <CheckList
+            className="grid grid-3"
+            items={jump.map((j) => (
+              <a key={j.href} href={j.href} className="inline-link">
+                {j.label}
+              </a>
+            ))}
+          />
         </div>
       </Section>
 
-      <Section tone="page" labelledBy="shot-title">
+      <Section id="live-demo" tone="page" labelledBy="demo-title">
+        <PanelHead
+          id="demo-title"
+          title="Probieren Sie den Wohnungsfinder selbst aus."
+          aside={<p>Wohnung auf der Fassade wählen, Etagenansicht öffnen, Filter setzen. So sieht es für Ihre Käufer aus.</p>}
+        />
+        <div className="panel-body">
+          <DemoFrame />
+        </div>
+      </Section>
+
+      <Feature
+        id="fassade"
+        title="Wohnung auf der Fassade wählen."
+        lead="Jede Einheit ist eine anklickbare Fläche auf dem Rendering des Gebäudes. Interessenten sehen sofort, wo die Wohnung im Haus liegt."
+      >
+        <p>
+          Farbe und Schraffur zeigen frei, reserviert oder verkauft. Ein Klick öffnet die Wohnung mit Grundriss, Fläche, Zimmerzahl und Preis. Mehrere Ansichten wie
+          Straße, Hof oder Vogelperspektive lassen sich per Klick wechseln, die Wohnungen bleiben dieselben Datensätze.
+        </p>
+        <p>
+          So beantwortet der Finder die erste Frage jedes Käufers, nämlich welche Wohnung wo liegt, ohne Telefonat und ohne PDF-Preisliste. Wie das im Detail
+          funktioniert, lesen Sie im Artikel{" "}
+          <Link href="/blog/interaktiver-wohnungsfinder-was-ist-das" className="inline-link">
+            Was ist ein interaktiver Wohnungsfinder
+          </Link>
+          .
+        </p>
+      </Feature>
+
+      <Feature
+        id="etagenplan"
+        tone="page"
+        title="Etagenplan und Grundriss je Geschoss."
+        lead="Nicht jede Wohnung ist von außen sichtbar. Der Etagenplan zeigt auch Einheiten zur Hofseite, im Erdgeschoss hinter Bäumen oder im Staffelgeschoss."
+      >
+        <p>
+          Interessenten wählen das Geschoss und sehen alle Wohnungen der Etage mit Status. Die Wohnung öffnet sich mit Grundriss, Fläche, Balkonanrechnung,
+          Energieklasse und Fertigstellung. Zwischen 3D-Ansicht und Etagenansicht wechseln sie mit einem Klick.
+        </p>
+        <p>
+          Wie Sie Etagen online verständlich darstellen, beschreibt der Beitrag{" "}
+          <Link href="/blog/etagenplan-online-darstellen" className="inline-link">
+            Etagenplan online darstellen
+          </Link>
+          .
+        </p>
+      </Feature>
+
+      <Feature
+        id="rundgang"
+        title="3D-Grundriss und 360°-Rundgang."
+        lead="Käufer im Vorverkauf kaufen etwas, das es noch nicht gibt. 3D-Grundrisse und verbundene Panoramen machen Räume und Proportionen greifbar."
+      >
+        <p>
+          Im Neubau entstehen die Panoramen aus dem 3D-Modell, im Bestand aus Fotografie vor Ort. Standpunkte sind miteinander verbunden, vom Wohnen bis auf die
+          Loggia. Modelle und Renderings erstellt die Immowoo Group.
+        </p>
+        <p>
+          <Link href="/funktionen/3d-grundrisse" className="inline-link">
+            Mehr zu 3D-Grundrissen und Rundgängen
+          </Link>
+        </p>
+      </Feature>
+
+      <SplitImage
+        id="sonnenstand"
+        tone="page"
+        title="Sonnenstand-Simulation für jede Wohnung."
+        image="/images/sonnenstand-loggia.webp"
+        imageAlt="Loggia eines Neubaus mit Sonnenlicht am Nachmittag"
+      >
+        <p>
+          Tageszeit und Jahreszeit einstellen, der Schattenwurf erscheint auf Fassade und Loggia. So sehen Interessenten vor dem ersten Spatenstich, wann ihr Balkon
+          Sonne hat.
+        </p>
+        <p>
+          <Link href="/funktionen/sonnenstand" className="inline-link">
+            Zur Sonnenstand-Simulation im Detail
+          </Link>
+        </p>
+      </SplitImage>
+
+      <Feature
+        id="filter"
+        title="Filter und Merkliste."
+        lead="Interessenten grenzen die Auswahl selbst ein und sammeln Favoriten, bevor sie Kontakt aufnehmen."
+      >
+        <p>
+          Gefiltert wird nach Kaufpreis, Fläche, Zimmern und Verfügbarkeit. Favoriten landen auf einer Merkliste und lassen sich vergleichen. Fragt der Interessent an,
+          kommt die Merkliste mit, und Ihr Vertrieb sieht, welche Wohnungen in der engeren Wahl sind.
+        </p>
+      </Feature>
+
+      <Section tone="page" id="live-status" labelledBy="status-title">
         <div className="split center">
           <div>
-            <p className="eyebrow">Im Einsatz</p>
-            <h2 id="shot-title" className="type-section">
-              So sieht der Finder für Ihre Käufer aus.
+            <h2 id="status-title" className="type-section">
+              Live-Status: frei, reserviert, verkauft.
             </h2>
             <p className="type-lead" style={{ marginTop: "1.25rem" }}>
-              Links Projektdaten und Filter, rechts das Modell. Zwischen 3D-Ansicht und Etagenansicht wechseln Interessenten mit einem Klick, Tag und Nacht lassen sich
-              umschalten.
+              Sie setzen den Status einmal im Dashboard. Fassade, Etagenplan, Preisliste, Exposé und QR-Seite zeigen sofort denselben Stand.
+            </p>
+            <p className="text-body" style={{ marginTop: "1rem" }}>
+              Preise lassen sich offen anzeigen, als Aktion markieren oder auf Anfrage stellen. Warum das die PDF-Preisliste ablöst, steht in{" "}
+              <Link href="/blog/pdf-preisliste-ersetzen" className="inline-link">
+                PDF-Preisliste ersetzen
+              </Link>
+              .
             </p>
           </div>
           <BrowserShot src="/images/finder-3d-oberflaeche.webp" alt="Oberfläche des Wohnungsfinders mit Projektübersicht, Filtern und 3D-Ansicht des Gebäudes" />
         </div>
       </Section>
 
-      <Section labelledBy="team-title">
+      <Feature
+        id="anfragen"
+        title="Anfragen mit Wohnungsnummer."
+        lead="Wer anfragt, hatte eine bestimmte Wohnung offen. Genau diese steht im Datensatz, zusammen mit Merkliste und Kanal."
+      >
+        <p>
+          Ihr Vertrieb ruft zurück und weiß, worüber er spricht. Anfragen laufen im Dashboard auf einem Board mit neu, in Arbeit und erledigt. Besichtigungstermine
+          lassen sich direkt aus der Wohnungsansicht buchen, der Interessent erhält eine Kalenderdatei.
+        </p>
+        <p>
+          <Link href="/funktionen/lead-generierung" className="inline-link">
+            Mehr zu Anfragen und Leads
+          </Link>
+        </p>
+      </Feature>
+
+      <Feature
+        id="expose"
+        tone="page"
+        title="Exposé nach Double-Opt-in und Preisliste."
+        lead="Das Exposé je Wohnung kommt aus denselben Live-Daten wie die Fassade. Der Download folgt erst nach bestätigter E-Mail-Adresse."
+      >
+        <p>
+          Preis und Status im Exposé sind immer aktuell. Die Preisliste exportieren Sie als CSV oder Excel, ebenfalls mit dem Stand von heute. Wer ein gestaltetes PDF
+          bevorzugt, hinterlegt es unverändert.
+        </p>
+        <p>
+          <Link href="/funktionen/pdf-expose" className="inline-link">
+            Mehr zum Exposé-Generator
+          </Link>
+        </p>
+      </Feature>
+
+      <Feature
+        id="suchagent"
+        title="Suchagent und Preis-Alarm."
+        lead="Ist die Wunschwohnung vergeben, bleibt der Interessent trotzdem erreichbar."
+      >
+        <p>
+          Interessenten hinterlegen ihre Kriterien. Wird eine passende Wohnung frei, etwa nach einer geplatzten Reservierung, oder ändert sich ein Preis, erhalten sie
+          eine Nachricht. Aus „leider vergeben“ wird eine Liste von Nachrückern.
+        </p>
+        <p>
+          Wie Sie Nachrücker gezielt ansprechen, zeigt der Artikel{" "}
+          <Link href="/blog/suchagent-neubau-nachruecker" className="inline-link">
+            Suchagent im Neubau
+          </Link>
+          .
+        </p>
+      </Feature>
+
+      <Feature
+        id="qr-utm"
+        tone="page"
+        title="QR-Codes je Projekt und Wohnung, Auswertung über UTM."
+        lead="Bauzaun, Flyer, Anzeige und Newsletter führen direkt in den Finder, auf Wunsch direkt zur einzelnen Wohnung."
+      >
+        <p>
+          Jeder Code ist als SVG in jeder Größe druckfähig. Über UTM-Parameter steht der Kanal an jeder Anfrage, Sie sehen also, ob der Kontakt vom Bauschild oder aus
+          der Zeitungsanzeige kam.
+        </p>
+        <p>
+          Praxisbeispiele finden Sie unter{" "}
+          <Link href="/blog/digitaler-bauzaun-qr-marketing" className="inline-link">
+            Digitaler Bauzaun mit QR-Codes
+          </Link>
+          .
+        </p>
+      </Feature>
+
+      <Section id="dashboard" labelledBy="dashboard-title">
         <PanelHead
-          id="team-title"
-          eyebrow="Für Ihr Team"
-          title="Anfragen, Pflege und Zahlen an einer Stelle."
-          aside={<p>Das Dashboard reicht für den Alltag. Ein CRM ist willkommen, aber keine Voraussetzung.</p>}
+          id="dashboard-title"
+          title="Dashboard und Statistik für Ihr Team."
+          aside={
+            <p>
+              Wohnungen, Anfragen und Zahlen an einer Stelle. Die Auswertung zeigt Aufrufe, geöffnete Wohnungen und Anfragen je Kanal, ohne Cookies und ohne
+              IP-Speicherung. Ein CRM ist willkommen, aber keine Voraussetzung.
+            </p>
+          }
         />
         <div className="panel-body grid grid-3">
           {team.map((c) => (
@@ -124,37 +364,70 @@ export default function FeaturesPage() {
       </Section>
 
       <SplitImage
-        id="status-title"
+        id="verkaufsbuero"
         tone="page"
-        eyebrow="Live-Status"
-        title="Frei, reserviert, verkauft. Ein Klick im Dashboard."
-        image="/images/neubau-fassade-sued.webp"
-        imageAlt="Südfassade eines fünfgeschossigen Neubaus mit Loggien"
-        objectPosition="center 30%"
+        title="Auch im Verkaufsbüro."
+        image="/images/verkaufsgespraech-tablet.webp"
+        imageAlt="Zwei Personen besprechen eine Wohnung am Tablet im Verkaufsbüro"
+        objectPosition="60% center"
+        reverse
       >
         <p>
-          Sie setzen den Status einmal. Farbe und Schraffur auf der Fassade, Etagenplan, Preisliste, Exposé und QR-Seite zeigen sofort denselben Stand. Preise lassen
-          sich offen anzeigen, als Aktion markieren oder auf Anfrage stellen.
+          Der Wohnungsfinder läuft im Browser, auch auf dem Tablet im Verkaufsbüro, optional als Web-App auf dem Startbildschirm. Im Beratungsgespräch zeigen Sie
+          dieselbe Ansicht, die Interessenten von zu Hause kennen, mit dem aktuellen Status.
+        </p>
+        <p>
+          <Link href="/blog/vertriebsbuero-touchscreen-neubau" className="inline-link">
+            Das digitale Vertriebsbüro im Neubau
+          </Link>
         </p>
       </SplitImage>
 
-      <Section labelledBy="details-title">
-        <PanelHead id="details-title" eyebrow="Im Detail" title="Die Funktionen einzeln erklärt." />
+      <Feature
+        id="schnittstellen"
+        title="Schnittstellen und Einbindung."
+        lead="Der Finder fügt sich in Ihre bestehenden Systeme ein, ohne dass Sie eines davon brauchen."
+      >
+        <CheckList
+          items={[
+            "Optional: Anfragen an onOffice, Propstack oder Flowfact",
+            "Webhook für eigene Systeme, lesende REST-API",
+            "OpenImmo-Export für Immobilienportale",
+            "Einbettung per iframe oder eigene Domain",
+          ]}
+        />
+        <p>
+          <Link href="/funktionen/integrationen" className="inline-link">
+            Mehr zu CRM-Anbindung und Integrationen
+          </Link>
+        </p>
+      </Feature>
+
+      <Section tone="page" labelledBy="details-title">
+        <PanelHead id="details-title" title="Die Funktionen einzeln erklärt." />
         <div className="panel-body grid grid-4">
-          <ServiceCard
-            title="Wohnungsfinder"
-            text="Fassade, Etage, Grundriss und Sonnenstand."
-            image="/images/neubau-fassade-sued.webp"
-            href="/funktionen/3d-grundrisse"
-          />
-          <ServiceCard title="Anfragen" text="Wohnungsnummer, Exposé-Gate, Suchagent." image="/images/neubau-kueche.webp" href="/funktionen/lead-generierung" />
-          <ServiceCard title="Exposé, Preisliste, QR" text="Aus denselben Live-Daten erzeugt." image="/images/neubau-bauzaun.webp" href="/funktionen/pdf-expose" />
-          <ServiceCard
-            title="Dashboard und CRM"
-            text="Pflege, Auswertung und Schnittstellen."
-            image="/images/verkaufsgespraech-tablet.webp"
-            href="/funktionen/integrationen"
-          />
+          <ServiceCard title="3D-Grundrisse" text="Fassade, Etage, Grundriss und 360°." image="/images/neubau-fassade-sued.webp" href="/funktionen/3d-grundrisse" />
+          <ServiceCard title="Anfragen" text="Wohnungsnummer, QR, Suchagent." image="/images/neubau-kueche.webp" href="/funktionen/lead-generierung" />
+          <ServiceCard title="Exposé und Preisliste" text="Aus denselben Live-Daten erzeugt." image="/images/neubau-bauzaun.webp" href="/funktionen/pdf-expose" />
+          <ServiceCard title="Integrationen" text="CRM, Webhook, OpenImmo." image="/images/neubau-loggien.webp" href="/funktionen/integrationen" />
+        </div>
+      </Section>
+
+      <Section labelledBy="faq-title">
+        <div className="split split-4-8">
+          <div>
+            <h2 id="faq-title" className="type-section">
+              Fragen zur Wohnungsfinder-Software.
+            </h2>
+            <p className="text-body" style={{ marginTop: "1rem" }}>
+              Weitere Antworten im{" "}
+              <Link href="/blog/wohnungsfinder-anbieter-vergleich" className="inline-link">
+                Anbietervergleich
+              </Link>
+              .
+            </p>
+          </div>
+          <Faq items={faqs} />
         </div>
       </Section>
 

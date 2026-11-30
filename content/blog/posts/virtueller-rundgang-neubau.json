@@ -1,0 +1,252 @@
+{
+  "slug": "virtueller-rundgang-neubau",
+  "title": "Virtueller Rundgang im Neubau: Besichtigen, bevor gebaut ist",
+  "seoTitle": "Virtueller Rundgang Neubau: CGI-Tour vor Fertigstellung",
+  "description": "Virtueller Rundgang im Neubau: Unterschied zwischen Foto- und CGI-Rundgang, nötige Unterlagen, Ablauf, Einbindung und Grenzen. Leitfaden für Bauträger.",
+  "date": "2026-06-02",
+  "category": "Visualisierung",
+  "keyword": "virtueller rundgang neubau",
+  "keywords": [
+    "360 grad rundgang neubau",
+    "cgi rundgang",
+    "virtuelle besichtigung neubau",
+    "virtueller rundgang vor fertigstellung",
+    "3d rundgang wohnung",
+    "musterwohnung alternative"
+  ],
+  "image": "virtueller-rundgang-neubau.webp",
+  "imageAlt": "Fotorealistische Visualisierung eines hellen, unmöblierten Neubau-Wohnzimmers mit bodentiefen Fenstern und Eichenparkett im Morgenlicht",
+  "intro": "Ein virtueller Rundgang im Neubau löst ein Grundproblem des Vorverkaufs: Käufer sollen sich für eine Wohnung entscheiden, die es noch nicht gibt. Grundrisse und Außenrenderings vermitteln Fläche und Fassade, aber kaum ein Gefühl für Raumhöhe, Lichteinfall und die Wirkung der Räume.\n\nAnders als bei Bestandsimmobilien lässt sich im Vorverkauf nichts mit der Kamera aufnehmen. Der Rundgang entsteht vollständig am Computer, auf Basis von Plänen und Ausstattungsbeschreibung. Das eröffnet Möglichkeiten, verlangt aber auch eine saubere Datengrundlage und klares Erwartungsmanagement.\n\nDieser Leitfaden erklärt, worin sich Foto- und CGI-Rundgang unterscheiden, was ein Rundgang vor Fertigstellung leisten muss, welche Unterlagen Sie brauchen, wie Sie ihn in Wohnungsfinder und Exposé einbinden und wie ein realistischer Zeitplan aussieht.",
+  "takeaways": [
+    "Im Vorverkauf kommt nur ein CGI-Rundgang infrage, also ein am Computer erzeugter Rundgang auf Basis der Planung.",
+    "Ein guter Rundgang zeigt Raumwirkung, Lichteinfall, Ausstattungsniveau und Ausblick, nicht nur hübsche Bilder.",
+    "Die Qualität steht und fällt mit der Datengrundlage: Pläne, Materialliste, Fenster- und Türpositionen.",
+    "Ein Rundgang wirkt am stärksten, wenn er direkt an der Wohnung im Wohnungsfinder hängt.",
+    "Visualisierungen sind keine vertragliche Zusage. Ein klarer Hinweis schützt vor Missverständnissen."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Foto-Rundgang vs. CGI-Rundgang: der Unterschied",
+      "intro": "Der Begriff „virtueller Rundgang“ wird für zwei sehr unterschiedliche Verfahren verwendet. Für den Neubau-Vorverkauf ist die Unterscheidung entscheidend.",
+      "columns": [
+        "Kriterium",
+        "Foto-Rundgang (360°-Kamera)",
+        "CGI-Rundgang (computergeneriert)"
+      ],
+      "rows": [
+        [
+          "Grundlage",
+          "bestehende, gebaute Räume",
+          "Pläne, Ausstattungsbeschreibung, 3D-Modell"
+        ],
+        [
+          "Einsatz im Vorverkauf",
+          "nicht möglich, da nichts gebaut ist",
+          "genau dafür gemacht"
+        ],
+        [
+          "Typische Nutzer",
+          "Makler im Bestand, Vermietung",
+          "Bauträger, Projektentwickler"
+        ],
+        [
+          "Varianten",
+          "nur der Ist-Zustand",
+          "Möblierung, Ausstattungslinien, Tageszeiten darstellbar"
+        ],
+        [
+          "Aufwand",
+          "Aufnahme vor Ort, schnelle Bearbeitung",
+          "Modellierung, Materialien, Rendering"
+        ],
+        [
+          "Aussagekraft",
+          "zeigt real Vorhandenes",
+          "zeigt den geplanten Zustand"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was ein virtueller Rundgang im Neubau leisten muss",
+      "body": "Ein **CGI-Rundgang** (CGI steht für Computer Generated Imagery) besteht in der Regel aus mehreren 360°-Panoramen, die an festen Standpunkten in der Wohnung berechnet werden. Der Betrachter wechselt per Klick zwischen den Räumen und kann sich an jedem Standpunkt frei umsehen. Das ist ein 360-Grad-Rundgang im Neubau, nur dass die Bilder nicht fotografiert, sondern gerendert sind.\n\nDamit er im Verkauf hilft, muss er mehr leisten als schön auszusehen. Käufer wollen wissen, wie groß der Wohnbereich wirkt, ob die Küche offen oder abgetrennt ist, wohin der Balkon zeigt und welche Ausstattung im Kaufpreis enthalten ist.\n\nDie wichtigsten Anforderungen:\n\n- **Maßstabsgetreue Räume:** Raumhöhe, Fenstergrößen und Türpositionen entsprechen der Planung.\n- **Realistisches Licht:** Der Lichteinfall passt zur tatsächlichen Ausrichtung der Wohnung.\n- **Ausstattung laut Baubeschreibung:** Böden, Fliesen, Sanitärobjekte und Schalter zeigen das, was der Käufer bekommt.\n- **Ausblick:** Der Blick aus dem Fenster gibt die tatsächliche Umgebung zumindest annähernd wieder.\n- **Orientierung:** Ein Grundriss mit Standpunktmarkierung zeigt, wo man sich gerade befindet."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Möbliert oder leer?",
+      "body": "Leere Räume wirken oft kleiner, als sie sind, und machen die Möblierbarkeit schwer einschätzbar. Eine dezente, realistische Möblierung hilft Käufern, Größen einzuordnen. Kennzeichnen Sie Möbel und Dekoration aber klar als nicht im Kaufpreis enthalten."
+    },
+    {
+      "type": "checklist",
+      "heading": "Datengrundlage: Pläne, Materialien, Ausstattung",
+      "items": [
+        "Grundrisse je Wohnungstyp im Maßstab, idealerweise als CAD- oder DWG-Datei",
+        "Schnitte und Ansichten mit Raumhöhen, Brüstungen und Fensterformaten",
+        "Lageplan mit Nordpfeil für die korrekte Ausrichtung und Sonnenrichtung",
+        "Baubeschreibung mit Bodenbelägen, Fliesen, Sanitär, Türen und Fenstern",
+        "Muster oder Herstellerangaben für Materialien und Farben",
+        "Angaben zu Balkonen, Loggien, Terrassen und Geländern",
+        "Informationen zur Umgebung für den Ausblick, etwa Fotos vom Grundstück",
+        "Festlegung, welche Wohnungstypen und Standpunkte visualisiert werden sollen"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Welche Wohnungen bekommen einen Rundgang?",
+      "body": "Nicht jede Einheit braucht einen eigenen Rundgang. In vielen Projekten wiederholen sich Wohnungstypen über mehrere Etagen. Dann reicht ein Rundgang je Typ, ergänzt um Hinweise zu Unterschieden wie Ausblick oder Spiegelung des Grundrisses.\n\nSinnvoll ist eine Priorisierung nach Verkaufsrelevanz:\n\n- **Häufigster Wohnungstyp:** Er erreicht die meisten Interessenten.\n- **Penthouse und Dachgeschoss:** Hohe Preise verlangen besonders überzeugende Darstellung.\n- **Schwer vorstellbare Grundrisse:** Wohnungen mit Schrägen, ungewöhnlicher Raumaufteilung oder großen Durchwohnbereichen profitieren am meisten.\n- **Gartenwohnungen:** Der Bezug zwischen Innen- und Außenraum ist auf dem Grundriss schwer zu erkennen.\n\nSo bleibt der Aufwand überschaubar, und die Wohnungen mit dem größten Erklärungsbedarf werden am besten präsentiert."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Pläne vor der Visualisierung einfrieren",
+      "body": "Jede Planänderung nach Beginn der Modellierung verursacht Nacharbeit. Starten Sie den Rundgang erst, wenn Grundrisse, Fensterpositionen und die Baubeschreibung für die gezeigten Wohnungstypen weitgehend feststehen. Kleinere Änderungen lassen sich einarbeiten, eine verschobene Wand im Wohnbereich bedeutet dagegen oft, dass mehrere Panoramen neu berechnet werden müssen. Eine kurze Freigaberunde mit Architekt und Vertrieb vor dem Start spart Zeit und Kosten."
+    },
+    {
+      "type": "compare",
+      "heading": "Virtuelle Besichtigung im Neubau statt Musterwohnung",
+      "left": {
+        "title": "Musterwohnung",
+        "items": [
+          "Erst verfügbar, wenn ein Gebäudeteil steht",
+          "Ein Ort, ein Wohnungstyp, feste Öffnungszeiten",
+          "Einrichtung und Unterhalt verursachen laufende Kosten",
+          "Fehlt in der wichtigsten Phase vor Baubeginn"
+        ]
+      },
+      "right": {
+        "title": "Virtueller Rundgang",
+        "items": [
+          "Bereits vor dem ersten Spatenstich verfügbar",
+          "Mehrere Wohnungstypen, rund um die Uhr, auf jedem Gerät",
+          "Einmalige Erstellung, beliebig oft nutzbar",
+          "Im Verkaufsbüro, auf der Website und im Exposé einsetzbar"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Einbindung in Wohnungsfinder und Exposé",
+      "body": "Ein Rundgang entfaltet seine Wirkung erst, wenn Interessenten ihn im richtigen Moment finden. Als einzelner Link auf der Projektseite wird er schnell übersehen. Besser ist die direkte Verknüpfung mit der Wohnung: Wer im Wohnungsfinder eine Einheit auf der Fassade anklickt, sieht Grundriss, Etagenplan, Status und kann von dort den Rundgang öffnen.\n\nIn flatplan.de hängen 360°-Rundgang, [3D-Grundriss](/funktionen/3d-grundrisse) und Sonnenstand-Simulation direkt an der Wohnung. Interessenten können anschließend eine Anfrage mit Wohnungsnummer stellen oder das Exposé nach Double-Opt-in anfordern. Die 3D-Modelle und Renderings können über die Immowoo Group erstellt werden.\n\nAuch im Verkaufsgespräch ist der Rundgang ein starkes Werkzeug. Am großen Bildschirm im Verkaufsbüro gehen Berater und Käufer gemeinsam durch die Wohnung und klären Fragen zu Möblierung, Stauraum oder Ausblick. Mehr dazu auf unserer Seite zur [virtuellen Besichtigung](/use-cases/virtuelle-besichtigung)."
+    },
+    {
+      "type": "list",
+      "heading": "Den 360-Grad-Rundgang im Neubau-Vertrieb einsetzen",
+      "intro": "Ein Rundgang ist kein einmaliger Effekt auf der Website, sondern ein Werkzeug für mehrere Stationen im Vertriebsprozess. Je öfter er an der richtigen Stelle auftaucht, desto besser rechnet sich die Erstellung.",
+      "items": [
+        "**Projektseite und Wohnungsfinder:** Interessenten öffnen den Rundgang direkt an der Wohnung, die sie gerade ansehen, und stellen danach eine Anfrage mit Wohnungsnummer.",
+        "**Exposé:** Ein Link oder QR-Code im [Exposé](/funktionen/pdf-expose) führt aus dem Dokument zurück in den Rundgang. Das hilft vor allem bei der Abstimmung mit Partnern oder Finanzierungsberatern.",
+        "**Verkaufsbüro:** Am großen Bildschirm wird der Rundgang zur gemeinsamen Besichtigung. Berater können gezielt Stauraum, Sichtachsen oder Fensterflächen zeigen.",
+        "**Bauzaun und Anzeigen:** Ein QR-Code mit dem Hinweis „Wohnung jetzt virtuell besichtigen“ ist ein konkreter Anreiz, stehen zu bleiben und zu scannen.",
+        "**Nachfassen nach dem Termin:** Nach einem Beratungsgespräch erhalten Käufer den Link zum Rundgang ihrer Wunschwohnung, um ihn mit Familie oder Partner erneut anzusehen.",
+        "**Vertriebspartner:** Makler und Vertriebsgesellschaften nutzen denselben Rundgang, sodass alle mit identischem Bild arbeiten."
+      ],
+      "ordered": false
+    },
+    {
+      "type": "text",
+      "heading": "Varianten, Ausstattungslinien und Tageszeiten",
+      "body": "Ein Vorteil des CGI-Rundgangs gegenüber der Fotografie ist die Möglichkeit, Varianten zu zeigen. Statt nur einer Ausstattung können Sie zum Beispiel eine Standardlinie und eine gehobene Linie nebeneinanderstellen. Käufer sehen so, wie sich ein Aufpreis für einen anderen Boden oder eine andere Badausstattung im Raum auswirkt.\n\nAuch Tageszeiten lassen sich darstellen: ein Wohnzimmer am Vormittag und am frühen Abend, ein Balkon im Sommer und im Winter. Das ergänzt die Sonnenstand-Simulation, die den Lichteinfall für jede Wohnung im Jahresverlauf zeigt.\n\nVarianten erhöhen allerdings den Aufwand. Beschränken Sie sich auf die Unterschiede, die für die Kaufentscheidung wirklich relevant sind. Für die Grundrissdarstellung selbst lohnt ein Blick in unseren Beitrag, wie Sie einen [3D-Grundriss erstellen](/blog/3d-grundriss-erstellen) und wann er den Rundgang sinnvoll ergänzt.\n\nFür [Bauträger](/branchen/bautraeger) mit mehreren Projekten zahlt sich zudem aus, Materialbibliotheken und Ausstattungslinien wiederzuverwenden. Das senkt Aufwand und Abstimmungszeit beim nächsten Rundgang deutlich."
+    },
+    {
+      "type": "steps",
+      "heading": "Ablauf und Zeitplan für einen CGI-Rundgang",
+      "intro": "Die Dauer hängt von Anzahl der Wohnungstypen, Detailtiefe und Abstimmungsrunden ab. Der folgende Ablauf zeigt die typischen Phasen.",
+      "items": [
+        {
+          "title": "Briefing und Unterlagen",
+          "text": "Sie legen fest, welche Wohnungstypen und Standpunkte visualisiert werden, und stellen Pläne, Baubeschreibung und Materialangaben bereit."
+        },
+        {
+          "title": "3D-Modell",
+          "text": "Auf Basis der Pläne entsteht ein maßstabsgetreues 3D-Modell. Fehler in den Unterlagen fallen hier oft zum ersten Mal auf."
+        },
+        {
+          "title": "Materialien und Licht",
+          "text": "Böden, Wände, Fliesen und Sanitärobjekte werden gemäß Baubeschreibung angelegt. Das Licht wird zur Ausrichtung der Wohnung passend eingestellt."
+        },
+        {
+          "title": "Erste Vorschau",
+          "text": "Sie erhalten eine Vorschau einzelner Panoramen und prüfen Grundriss, Materialien und Ausblick. Diese Abstimmung ist die wichtigste Phase."
+        },
+        {
+          "title": "Finales Rendering",
+          "text": "Nach Freigabe werden die Panoramen in hoher Qualität berechnet und zu einem Rundgang verknüpft."
+        },
+        {
+          "title": "Einbindung und Test",
+          "text": "Der Rundgang wird mit der Wohnung im Wohnungsfinder verknüpft und auf Smartphone, Tablet und Bildschirm im Verkaufsbüro getestet."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Visualisierung ist keine Zusage",
+      "body": "Ein Rundgang zeigt den geplanten Zustand. Abweichungen bei Farben, Materialien und Details sind im Bauablauf möglich, Möbel und Dekoration sind nicht Teil des Kaufgegenstands. Verbindlich sind Baubeschreibung und Kaufvertrag. Ein gut sichtbarer Hinweis im Rundgang und im Exposé schützt beide Seiten. Dieser Hinweis ersetzt keine rechtliche Prüfung Ihrer Vertragsunterlagen."
+    },
+    {
+      "type": "text",
+      "heading": "Grenzen und Erwartungsmanagement beim virtuellen Rundgang im Neubau",
+      "body": "Je realistischer ein Rundgang wirkt, desto eher halten Käufer ihn für ein Abbild des Endzustands. Das ist im Verkauf gewollt, birgt aber Risiken. Wenn die Fliese am Ende einen anderen Farbton hat oder der Ausblick durch ein Nachbargebäude eingeschränkt ist, kann Enttäuschung entstehen.\n\nDrei Regeln helfen:\n\n- **Nur zeigen, was geplant ist:** Keine Ausstattung visualisieren, die nicht in der Baubeschreibung steht, es sei denn, sie ist klar als Option gekennzeichnet.\n- **Optionen sichtbar trennen:** Wenn Sie Ausstattungslinien zeigen, benennen Sie Standard und Aufpreis eindeutig.\n- **Umgebung ehrlich darstellen:** Geplante Nachbarbebauung nicht ausblenden, wenn sie bekannt ist.\n\nSo bleibt der Rundgang ein Vertriebswerkzeug, das Vertrauen schafft, statt später Diskussionen auszulösen."
+    },
+    {
+      "type": "cards",
+      "heading": "Typische Fehler bei der virtuellen Besichtigung im Neubau",
+      "items": [
+        {
+          "title": "Zu viele Standpunkte",
+          "text": "Ein Rundgang mit zwanzig Panoramen für eine Dreizimmerwohnung ermüdet. Ein Standpunkt je Raum, im Wohnbereich vielleicht zwei, reicht meist aus."
+        },
+        {
+          "title": "Falsches Licht",
+          "text": "Ein sonnendurchflutetes Wohnzimmer bei Nordausrichtung weckt falsche Erwartungen. Das Licht muss zur Himmelsrichtung passen."
+        },
+        {
+          "title": "Keine Verbindung zur Wohnung",
+          "text": "Ein Rundgang ohne Bezug zur konkreten Einheit lässt offen, welche Wohnung gezeigt wird und ob sie noch frei ist."
+        },
+        {
+          "title": "Langsame Ladezeiten",
+          "text": "Viele Interessenten öffnen den Rundgang auf dem Smartphone. Panoramen müssen für mobile Verbindungen optimiert sein. Testen Sie den Rundgang vor dem Launch auch über eine langsame Mobilfunkverbindung, nicht nur im Büro-WLAN."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was kostet ein virtueller Rundgang für einen Neubau?",
+      "a": "Die Kosten hängen von Anzahl der Wohnungstypen, Standpunkte, Detailtiefe und Varianten ab. Seriöse Angebote lassen sich erst mit Plänen und Briefing kalkulieren. Mehr zur Kostenstruktur lesen Sie in unserem Beitrag zu den Kosten der 3D-Visualisierung im Neubau."
+    },
+    {
+      "q": "Wie lange dauert die Erstellung eines CGI-Rundgangs?",
+      "a": "Das hängt von Umfang und Abstimmungsrunden ab. Planen Sie die Erstellung so ein, dass der Rundgang zum Vertriebsstart fertig ist, und rechnen Sie Zeit für mindestens eine Korrekturrunde ein."
+    },
+    {
+      "q": "Kann ein virtueller Rundgang die Musterwohnung ersetzen?",
+      "a": "Im Vorverkauf vor Baubeginn ist er oft die einzige Möglichkeit, Räume erlebbar zu machen. Später kann eine Musterwohnung ergänzen, viele Projekte kommen aber ohne aus."
+    },
+    {
+      "q": "Funktioniert ein 360-Grad-Rundgang auf dem Smartphone?",
+      "a": "Ja, sofern die Panoramen für mobile Geräte optimiert sind. Interessenten können sich durch Wischen oder durch Bewegen des Geräts umsehen."
+    },
+    {
+      "q": "Muss der Rundgang jeden Wohnungstyp abdecken?",
+      "a": "Nein. Häufig reicht ein Rundgang je Grundrisstyp. Priorisieren Sie die häufigsten Typen und Wohnungen mit hohem Erklärungsbedarf."
+    },
+    {
+      "q": "Welche Unterlagen braucht der Visualisierer?",
+      "a": "Mindestens maßstäbliche Grundrisse, Schnitte mit Raumhöhen, einen Lageplan mit Nordpfeil und die Baubeschreibung mit Materialangaben. Je vollständiger die Unterlagen, desto weniger Korrekturrunden sind nötig."
+    }
+  ],
+  "related": [
+    "3d-visualisierung-neubau-kosten",
+    "besichtigung-digital-organisieren",
+    "sonnenstand-simulation-wohnung"
+  ],
+  "cta": {
+    "title": "Rundgang direkt an der Wohnung",
+    "text": "Verknüpfen Sie 360°-Rundgang, 3D-Grundriss und Sonnenstand-Simulation mit jeder Wohnung im Wohnungsfinder. Wir zeigen Ihnen, wie das an Ihrem Projekt aussieht."
+  }
+}

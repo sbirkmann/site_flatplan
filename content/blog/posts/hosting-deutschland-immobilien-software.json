@@ -1,0 +1,244 @@
+{
+  "slug": "hosting-deutschland-immobilien-software",
+  "title": "Hosting in Deutschland und DSGVO: Warum der Serverstandort im Vertrieb zählt",
+  "seoTitle": "Hosting in Deutschland & DSGVO im Immobilienvertrieb",
+  "description": "Hosting in Deutschland und DSGVO im Neubauvertrieb: welche Daten anfallen, was Drittlandtransfer bedeutet und welche Fragen Sie Software-Anbietern stellen.",
+  "date": "2026-03-08",
+  "category": "Recht",
+  "keyword": "hosting deutschland dsgvo",
+  "keywords": [
+    "serverstandort deutschland",
+    "dsgvo software immobilien",
+    "auftragsverarbeitung",
+    "drittlandtransfer",
+    "auftragsverarbeitungsvertrag",
+    "datensicherheit immobilienvertrieb"
+  ],
+  "image": "hosting-deutschland-immobilien-software.webp",
+  "imageAlt": "Heller Serverraum in einem Rechenzentrum mit Reihen von Serverschränken und spiegelndem Boden",
+  "intro": "Hosting in Deutschland und DSGVO-Konformität gehören im Neubauvertrieb zusammen: Wer Interessenten über eine Projektwebseite, einen Wohnungsfinder oder ein CRM gewinnt, verarbeitet Namen, E-Mail-Adressen, Telefonnummern und oft auch Angaben zu Finanzierung und Lebenssituation. Wo diese Daten liegen und wer darauf zugreifen kann, ist keine Nebensache der IT, sondern eine Frage von Haftung, Vertrauen und Vertriebsfähigkeit.\n\nDieser Artikel zeigt, welche Daten im Immobilienvertrieb typischerweise anfallen, warum der Serverstandort Deutschland viele Fragen rund um den Drittlandtransfer vereinfacht, was in einen Auftragsverarbeitungsvertrag gehört und welche Fragen Sie jedem Software-Anbieter stellen sollten. Am Ende finden Sie eine kurze Checkliste für die Auswahl.\n\nWichtig vorab: Der Text ersetzt keine Rechtsberatung. Er soll Bauträgern, Projektentwicklern und Maklern helfen, die richtigen Fragen zu stellen und Anbieter fundiert zu vergleichen.",
+  "takeaways": [
+    "Im Neubauvertrieb fallen viele personenbezogene Daten an, von der Wartelisten-Anmeldung bis zur Reservierung.",
+    "Hosting in Deutschland vermeidet Drittlandtransfers auf Serverebene, ersetzt aber nicht die Prüfung von Unterauftragnehmern.",
+    "Mit jedem Software-Anbieter, der Interessentendaten verarbeitet, brauchen Sie einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO.",
+    "Sicherheit zeigt sich an konkreten Maßnahmen: Rollen, Zwei-Faktor-Anmeldung, Protokolle, Backups.",
+    "Ein fester Fragenkatalog macht Anbieter vergleichbar und spart Abstimmung mit dem Datenschutzbeauftragten."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Welche personenbezogenen Daten im Immobilienvertrieb anfallen",
+      "body": "Personenbezogene Daten sind nach Art. 4 DSGVO alle Informationen, die sich auf eine identifizierte oder identifizierbare Person beziehen. Im Neubauvertrieb kommen davon mehr zusammen, als viele zunächst denken. Schon die Anmeldung zur Warteliste enthält Name und E-Mail-Adresse, oft auch eine Telefonnummer und den gewünschten Wohnungstyp.\n\nMit jeder weiteren Stufe wächst der Datensatz. Bei einer Anfrage zu einer konkreten Wohnung kommt die Wohnungsnummer dazu, bei einem Besichtigungstermin Datum und Uhrzeit, bei einer Reservierung häufig Angaben zur Finanzierung, zum Haushalt oder zum Verwendungszweck (Eigennutzung oder Kapitalanlage). Hinzu kommen Nutzungsdaten: welche Wohnungen jemand angesehen, gemerkt oder als Exposé angefordert hat.\n\nDiese Daten sind für den Vertrieb wertvoll, weil sie zeigen, wer wirklich kaufbereit ist. Genau deshalb sollten sie geschützt sein. Ein Datenleck in der Vertriebsphase schadet nicht nur rechtlich, sondern auch dem Ruf des Projekts, das man gerade aufbauen will."
+    },
+    {
+      "type": "table",
+      "heading": "Datenarten je Vertriebsphase",
+      "intro": "Die Übersicht hilft beim Verzeichnis der Verarbeitungstätigkeiten und bei der Frage, welche Systeme welche Daten speichern.",
+      "columns": [
+        "Phase",
+        "Typische Daten",
+        "Wo sie meist liegen"
+      ],
+      "rows": [
+        [
+          "Warteliste",
+          "Name, E-Mail, Wunschgröße, Einwilligung",
+          "Formular, Newsletter-Tool, Wohnungsfinder"
+        ],
+        [
+          "Anfrage",
+          "Kontaktdaten, Wohnungsnummer, Nachricht",
+          "Wohnungsfinder, CRM, Postfach"
+        ],
+        [
+          "Exposé-Abruf",
+          "E-Mail, Bestätigungszeitpunkt, Wohnung",
+          "Wohnungsfinder, E-Mail-Versand"
+        ],
+        [
+          "Besichtigung",
+          "Termin, Teilnehmer, Notizen",
+          "Kalender, CRM"
+        ],
+        [
+          "Reservierung",
+          "Finanzierungsstatus, Haushalt, Reservierungsvereinbarung",
+          "CRM, Dokumentenablage"
+        ],
+        [
+          "Beurkundung",
+          "Ausweisdaten, Vertragsentwurf",
+          "Notar, CRM, Ablage"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Serverstandort Deutschland und Drittlandtransfer",
+      "body": "Die DSGVO erlaubt die Verarbeitung in Drittländern, also außerhalb der EU und des EWR, nur unter zusätzlichen Voraussetzungen (Kapitel V, Art. 44 ff. DSGVO). Dazu zählen ein Angemessenheitsbeschluss der EU-Kommission, Standardvertragsklauseln oder andere geeignete Garantien. Für die USA gibt es seit 2023 das EU-U.S. Data Privacy Framework, das aber nur für zertifizierte Unternehmen gilt und dessen Bestand politisch und rechtlich diskutiert wird.\n\nWer Daten auf Servern in Deutschland verarbeitet, vermeidet auf Ebene des Hostings den Drittlandtransfer. Das vereinfacht die Dokumentation, die Datenschutzerklärung und die Gespräche mit dem Datenschutzbeauftragten. Für Interessenten ist der **Serverstandort Deutschland** zudem ein leicht verständliches Vertrauenssignal.\n\nAber Vorsicht: Der Serverstandort allein sagt nicht alles. Entscheidend ist auch, wer den Server betreibt und welche Dienste zusätzlich eingebunden sind. Ein deutsches Rechenzentrum nützt wenig, wenn E-Mails über einen Versanddienst in einem Drittland laufen oder Schriftarten und Karten von externen Servern geladen werden.\n\nPrüfen Sie außerdem, ob der Anbieter selbst oder sein Rechenzentrumsbetreiber zu einem Konzern mit Sitz außerhalb der EU gehört. In der Datenschutzdiskussion wird dann regelmäßig gefragt, ob ausländische Behörden auf Grundlage ihres eigenen Rechts Zugriff verlangen könnten. Ein europäischer Betreiber mit Rechenzentrum in Deutschland nimmt diese Frage weitgehend aus der Bewertung heraus. Für Ihre Dokumentation genügt dann meist eine kurze Feststellung statt einer ausführlichen Transfer-Folgenabschätzung."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Unterauftragnehmer nicht vergessen",
+      "body": "Fragen Sie immer nach der vollständigen Liste der Unterauftragnehmer: Hosting, E-Mail-Versand, Support-Tools, Fehlerüberwachung, Kartendienste. Ein einziger Dienst mit Sitz in einem Drittland kann einen Drittlandtransfer auslösen, auch wenn die Hauptdatenbank in Deutschland liegt."
+    },
+    {
+      "type": "text",
+      "heading": "Auftragsverarbeitung: was in den Vertrag gehört",
+      "body": "Wenn ein Dienstleister personenbezogene Daten in Ihrem Auftrag verarbeitet, liegt eine **Auftragsverarbeitung** nach Art. 28 DSGVO vor. Das betrifft praktisch jede Software, in der Interessentendaten landen: Wohnungsfinder, CRM, Newsletter-Tool, Terminbuchung. Sie bleiben als Bauträger oder Makler Verantwortlicher, der Anbieter ist Auftragsverarbeiter.\n\nDer Auftragsverarbeitungsvertrag (AVV) regelt, was der Anbieter mit den Daten tun darf und welche Pflichten er hat. Art. 28 Abs. 3 DSGVO nennt Mindestinhalte. Ein seriöser Anbieter stellt den AVV ohne Aufforderung bereit, oft als Teil der Vertragsunterlagen.\n\nIn der Praxis lohnt es sich, den AVV nicht nur abzuheften, sondern gezielt auf die folgenden Punkte zu prüfen."
+    },
+    {
+      "type": "checklist",
+      "heading": "Prüfpunkte im Auftragsverarbeitungsvertrag",
+      "items": [
+        "Gegenstand, Dauer, Art und Zweck der Verarbeitung sind konkret beschrieben.",
+        "Kategorien der Daten und betroffenen Personen sind genannt (z. B. Interessenten, Käufer, Mitarbeitende).",
+        "Weisungsgebundenheit: Der Anbieter verarbeitet nur auf Ihre dokumentierte Weisung.",
+        "Liste der Unterauftragnehmer mit Sitz und Verarbeitungsort liegt bei, Änderungen werden angekündigt.",
+        "Technische und organisatorische Maßnahmen (TOM) sind als Anlage beschrieben.",
+        "Unterstützung bei Auskunfts- und Löschanfragen ist geregelt.",
+        "Meldung von Datenschutzverletzungen ohne unangemessene Verzögerung ist zugesagt.",
+        "Rückgabe oder Löschung der Daten nach Vertragsende ist geregelt, inklusive Frist."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "DSGVO-Software für Immobilien: Fragen an Anbieter",
+      "body": "Viele Anbieter schreiben „DSGVO-konform“ auf ihre Webseite. Das ist allein wenig aussagekräftig, denn Konformität hängt immer auch davon ab, wie Sie das Werkzeug einsetzen. Hilfreicher sind konkrete Fragen, deren Antworten Sie dokumentieren und vergleichen können.\n\nStellen Sie diese Fragen schriftlich und bitten Sie um schriftliche Antworten. Das erleichtert später die Abstimmung mit Ihrem Datenschutzbeauftragten und dient als Nachweis Ihrer Sorgfalt bei der Auswahl des Dienstleisters."
+    },
+    {
+      "type": "list",
+      "heading": "Fragenkatalog für die Anbieterauswahl",
+      "intro": "Diese Fragen decken Standort, Vertrag, Sicherheit und Ausstieg ab.",
+      "ordered": true,
+      "items": [
+        "In welchem Land und bei welchem Rechenzentrumsbetreiber liegen die Daten, auch Backups?",
+        "Welche Unterauftragnehmer gibt es und wo verarbeiten sie Daten?",
+        "Werden externe Dienste im Frontend geladen, etwa Schriftarten, Karten, Videos oder Analysewerkzeuge?",
+        "Setzt die Webseite oder der Wohnungsfinder Cookies oder ähnliche Technologien, die eine Einwilligung erfordern?",
+        "Wie werden Einwilligungen, etwa beim Exposé-Versand, protokolliert?",
+        "Welche Rollen und Rechte gibt es im Verwaltungsbereich, und gibt es Zwei-Faktor-Anmeldung?",
+        "Wird protokolliert, wer wann Preise, Status oder Kontaktdaten geändert hat?",
+        "Wie oft werden Daten gesichert und wie schnell ist eine Wiederherstellung möglich?",
+        "Wie exportiere ich meine Daten bei Vertragsende, und wann werden sie gelöscht?"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Sicherheit und Verfügbarkeit im Vertriebsalltag",
+      "body": "Art. 32 DSGVO verlangt geeignete technische und organisatorische Maßnahmen, die dem Risiko angemessen sind. Für Vertriebssoftware heißt das konkret: Zugriff nur für Personen, die ihn brauchen, sichere Anmeldung, nachvollziehbare Änderungen und zuverlässige Sicherungen.\n\n**Rollen und Rechte** verhindern, dass etwa ein externer Makler Preise ändern oder alle Kontakte exportieren kann. **Zwei-Faktor-Anmeldung** schützt vor übernommenen Passwörtern. Ein **Änderungsprotokoll** zeigt, wer eine Wohnung auf „reserviert“ gesetzt oder einen Preis angepasst hat, was bei Rückfragen von Käufern oder Geschäftsführung hilft.\n\nVerfügbarkeit ist im Vertrieb ebenfalls ein Datenschutzthema, denn Art. 32 nennt ausdrücklich die Fähigkeit, Daten nach einem Zwischenfall rasch wiederherzustellen. Gerade am Launch-Tag, wenn viele Interessenten gleichzeitig zugreifen, wäre ein Ausfall doppelt ärgerlich. Fragen Sie deshalb nach täglicher Sicherung und dem Ablauf einer Wiederherstellung.\n\nAchten Sie auch auf organisatorische Punkte. Wer scheidet aus dem Vertriebsteam aus, und wird sein Zugang sofort deaktiviert? Arbeiten externe Makler mit eigenen Konten, deren Rechte auf ihre Projekte beschränkt sind? Werden Exporte von Kontaktlisten nur von wenigen Personen durchgeführt? Solche Regeln kosten wenig Aufwand, reduzieren aber das Risiko im Alltag deutlich stärker als jede Zertifizierung auf dem Papier.\n\nEin letzter Punkt ist die Datenhoheit beim Wechsel. Projekte laufen oft mehrere Jahre, und Anbieter oder Strategie können sich ändern. Klären Sie vorab, in welchem Format Sie Wohnungsdaten, Anfragen und Protokolle exportieren können, etwa als CSV oder Excel, und ob eine Schnittstelle zum Auslesen bereitsteht. So bleiben Sie unabhängig und können Löschfristen selbst steuern."
+    },
+    {
+      "type": "compare",
+      "heading": "Typische Lösung und bessere Lösung im Vergleich",
+      "left": {
+        "title": "Zusammengestückelt",
+        "items": [
+          "Formular auf der Webseite schickt Anfragen ins allgemeine Postfach",
+          "Preisliste als PDF per E-Mail an alle, ohne Nachweis der Einwilligung",
+          "Analysewerkzeug mit Cookie-Banner und Datenübermittlung in Drittländer",
+          "Gemeinsamer Login für das ganze Vertriebsteam",
+          "Unklar, wer wann einen Status geändert hat"
+        ]
+      },
+      "right": {
+        "title": "Durchdacht aufgesetzt",
+        "items": [
+          "Anfragen mit Wohnungsnummer landen strukturiert in einem System mit AVV",
+          "Exposé erst nach Double-Opt-in, Zeitpunkt wird protokolliert",
+          "Messung ohne Cookies und ohne IP-Speicherung",
+          "Persönliche Zugänge mit Rollen und Zwei-Faktor-Anmeldung",
+          "Änderungsprotokoll und tägliche Sicherung, Hosting in Deutschland"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Was Hosting in Deutschland für die DSGVO konkret vereinfacht",
+      "body": "Zusammengefasst bringt Hosting in Deutschland drei praktische Vorteile. Erstens entfällt auf Serverebene die Prüfung von Drittlandgarantien, was Datenschutzerklärung und Verarbeitungsverzeichnis schlanker macht. Zweitens gilt für den Anbieter deutsches und europäisches Recht ohne Zugriffsbefugnisse ausländischer Behörden auf Grundlage fremder Gesetze. Drittens können Sie Interessenten in einem Satz erklären, wo ihre Daten liegen.\n\nflatplan.de wird zum Beispiel in Deutschland gehostet, misst Zugriffe ohne Cookie-Banner und ohne IP-Speicherung und bietet Rollen, Zwei-Faktor-Anmeldung, Änderungsprotokoll und tägliche Sicherung. Welche Funktionen im Einzelnen enthalten sind, finden Sie unter [Funktionen](/features). Wie Sie Exposés rechtssicher versenden, beschreibt der Beitrag zum [Double-Opt-in beim Exposé](/blog/double-opt-in-expose).\n\nWenn Sie Anfragen zusätzlich an ein CRM übergeben, prüfen Sie auch dort Standort und AVV. Hinweise zur Anbindung finden Sie bei den [Integrationen](/funktionen/integrationen) und im Artikel zur [CRM-Integration im Neubauvertrieb](/blog/crm-integration-neubauvertrieb)."
+    },
+    {
+      "type": "steps",
+      "heading": "So gehen Sie bei der Auswahl vor",
+      "intro": "Ein strukturierter Ablauf spart Zeit und schafft einen sauberen Nachweis.",
+      "items": [
+        {
+          "title": "Datenflüsse aufzeichnen",
+          "text": "Skizzieren Sie, welche Daten in welchem System landen: Webseite, Wohnungsfinder, CRM, E-Mail, Kalender."
+        },
+        {
+          "title": "Fragenkatalog versenden",
+          "text": "Schicken Sie allen Anbietern denselben Katalog und vergleichen Sie die Antworten nebeneinander."
+        },
+        {
+          "title": "AVV und TOM prüfen",
+          "text": "Lassen Sie AVV, TOM und Unterauftragnehmerliste von Ihrem Datenschutzbeauftragten gegenlesen."
+        },
+        {
+          "title": "Zugänge sauber einrichten",
+          "text": "Legen Sie persönliche Konten mit passenden Rollen an und aktivieren Sie die Zwei-Faktor-Anmeldung."
+        },
+        {
+          "title": "Datenschutzerklärung anpassen",
+          "text": "Ergänzen Sie neue Dienste, Zwecke und Speicherfristen, bevor das Projekt online geht."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Kurz-Checkliste Hosting und DSGVO",
+      "items": [
+        "Serverstandort und Backup-Standort schriftlich bestätigt",
+        "Unterauftragnehmerliste liegt vor, kein ungeprüfter Drittlanddienst",
+        "AVV unterzeichnet, TOM als Anlage vorhanden",
+        "Keine Cookies ohne Einwilligung, externe Inhalte geprüft",
+        "Double-Opt-in für Exposé und Newsletter mit Protokoll",
+        "Rollen, Zwei-Faktor-Anmeldung, Änderungsprotokoll aktiv",
+        "Tägliche Sicherung und Exportmöglichkeit bei Vertragsende geklärt",
+        "Datenschutzerklärung und Verarbeitungsverzeichnis aktualisiert"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Keine Rechtsberatung",
+      "body": "Dieser Beitrag gibt einen allgemeinen Überblick und ersetzt keine individuelle rechtliche Prüfung. Ziehen Sie für Ihr Projekt Ihren Datenschutzbeauftragten oder eine spezialisierte Kanzlei hinzu. Den Gesetzestext der DSGVO finden Sie unter [dsgvo-gesetz.de](https://dsgvo-gesetz.de)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ist Hosting in Deutschland für die DSGVO Pflicht?",
+      "a": "Nein. Die DSGVO schreibt keinen Serverstandort vor. Hosting in der EU oder in Deutschland vermeidet aber Drittlandtransfers auf Serverebene und vereinfacht damit Dokumentation und Prüfung erheblich."
+    },
+    {
+      "q": "Reicht ein deutsches Rechenzentrum aus?",
+      "a": "Nicht automatisch. Entscheidend ist auch, wer den Server betreibt und welche Unterauftragnehmer und externen Dienste eingebunden sind, etwa für E-Mail-Versand, Support oder Schriftarten."
+    },
+    {
+      "q": "Brauche ich mit jedem Software-Anbieter einen AVV?",
+      "a": "Mit jedem Anbieter, der personenbezogene Daten in Ihrem Auftrag verarbeitet, ja. Das betrifft in der Regel Wohnungsfinder, CRM, Newsletter-Tool und Terminbuchung."
+    },
+    {
+      "q": "Was sind TOM?",
+      "a": "Technische und organisatorische Maßnahmen nach Art. 32 DSGVO, etwa Zugriffskontrolle, Verschlüsselung, Protokollierung und Datensicherung. Sie werden meist als Anlage zum AVV beschrieben."
+    },
+    {
+      "q": "Was passiert mit den Daten nach dem Abverkauf?",
+      "a": "Das sollte der AVV regeln. Üblich ist, dass Sie die Daten exportieren und der Anbieter sie nach einer vereinbarten Frist löscht. Gesetzliche Aufbewahrungsfristen gelten auf Ihrer Seite weiter."
+    },
+    {
+      "q": "Wie erkläre ich Interessenten den Serverstandort?",
+      "a": "Ein kurzer Satz in der Datenschutzerklärung und am Formular genügt, etwa: „Ihre Angaben werden auf Servern in Deutschland gespeichert und nur zur Bearbeitung Ihrer Anfrage verwendet.“ Wichtig ist, dass die Aussage auch für alle eingebundenen Dienste stimmt."
+    }
+  ],
+  "related": [
+    "dsgvo-immobilienmarketing",
+    "cookie-banner-vermeiden-messung",
+    "crm-integration-neubauvertrieb"
+  ],
+  "cta": {
+    "title": "Vertriebsdaten in Deutschland gehostet",
+    "text": "flatplan.de läuft auf Servern in Deutschland, misst ohne Cookie-Banner und schützt Ihr Dashboard mit Rollen und Zwei-Faktor-Anmeldung. Sprechen Sie uns zu Ihrem Projekt an."
+  }
+}

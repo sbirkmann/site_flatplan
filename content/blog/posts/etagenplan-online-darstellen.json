@@ -1,0 +1,236 @@
+{
+  "slug": "etagenplan-online-darstellen",
+  "title": "Etagenplan online: Wohnungen je Geschoss übersichtlich darstellen",
+  "seoTitle": "Etagenplan für Wohnungen online übersichtlich darstellen",
+  "description": "Etagenplan für Wohnungen online: was ein guter Geschossplan zeigt, wie Status-Farben verständlich werden und wie es mobil und barrierearm gelingt.",
+  "date": "2026-06-03",
+  "category": "Visualisierung",
+  "keyword": "etagenplan wohnungen",
+  "keywords": [
+    "geschossplan",
+    "wohnungsübersicht neubau",
+    "verfügbarkeit je etage",
+    "etagenübersicht",
+    "wohnungsfinder",
+    "status farben"
+  ],
+  "image": "etagenplan-online-darstellen.webp",
+  "imageAlt": "Draufsicht auf den Grundriss eines Geschosses mit mehreren Wohnungen in sanften Pastelltönen",
+  "intro": "Ein Etagenplan für Wohnungen zeigt alle Einheiten eines Geschosses auf einen Blick: wo sie im Gebäude liegen, wie sie zueinander stehen, wohin sie ausgerichtet sind und welche noch frei sind. Für Interessenten im Neubau ist das oft der Moment, in dem aus einem Projekt eine konkrete Wohnung wird. Für den Vertrieb ist es eine der wirksamsten Ansichten, um Rückfragen zu sparen.\n\nDieser Beitrag beschreibt die drei typischen Einstiege in eine Wohnungsübersicht im Neubau, was ein guter Geschossplan zeigen sollte, wie Status-Farben verständlich werden und worauf es auf dem Smartphone ankommt. Außerdem geht es um barrierearme Alternativen und um Beispiele, wie sich der Etagenplan in unterschiedlichen Projekttypen einsetzen lässt.\n\nDie Hinweise gelten unabhängig davon, mit welcher Software Sie arbeiten. Sie helfen bei der Abstimmung mit Architekten, Visualisierern und Webagenturen.",
+  "takeaways": [
+    "Fassade, Etagenplan und Liste sind drei Einstiege mit unterschiedlichem Zweck; gute Wohnungsfinder bieten alle drei.",
+    "Ein Etagenplan zeigt Lage, Ausrichtung, Nachbarschaft und Verfügbarkeit je Etage, nicht nur Umrisse.",
+    "Status-Farben brauchen zusätzlich Text oder Muster, damit sie auch ohne Farbwahrnehmung verständlich sind.",
+    "Auf dem Smartphone funktioniert der Etagenplan nur mit großen Tippflächen und klarer Etagenauswahl.",
+    "Eine filterbare Liste ist die barrierearme Ergänzung zu jeder grafischen Ansicht."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Fassade, Etagenplan, Liste: drei Einstiege in die Wohnungsübersicht",
+      "body": "Interessenten suchen auf unterschiedliche Weise. Manche wollen zuerst das Gebäude als Ganzes sehen und eine Wohnung auf der Fassade anklicken. Andere wissen schon, dass sie im dritten Obergeschoss wohnen möchten, und wollen sehen, was dort frei ist. Wieder andere haben klare Kriterien wie drei Zimmer, Balkon, unter einem bestimmten Preis, und wollen eine sortierbare Liste.\n\nEin guter Wohnungsfinder bietet deshalb drei Einstiege, die ineinandergreifen. Die **Fassadenansicht** oder 3D-Ansicht vermittelt Lage und Höhe im Gebäude. Der **Etagenplan** oder Geschossplan zeigt die Anordnung der Wohnungen in einem Stockwerk. Die **Liste** mit Filtern bedient die Suche nach Kriterien. Wer in einer Ansicht eine Wohnung auswählt, sollte in den anderen dieselbe Wohnung markiert sehen.\n\nDer Etagenplan ist dabei das Bindeglied. Er übersetzt das räumliche Bild der Fassade in eine Draufsicht, die man lesen kann wie einen Stadtplan, und führt von dort zum Grundriss der einzelnen Wohnung."
+    },
+    {
+      "type": "table",
+      "heading": "Welche Ansicht welche Frage beantwortet",
+      "intro": "Die drei Einstiege ergänzen sich, keiner ersetzt die anderen vollständig.",
+      "columns": [
+        "Ansicht",
+        "Beantwortet die Frage",
+        "Stärke",
+        "Schwäche"
+      ],
+      "rows": [
+        [
+          "Fassade / 3D",
+          "Wo im Gebäude liegt die Wohnung?",
+          "Emotional, räumlich verständlich",
+          "Innenliegende Einheiten schwer erkennbar"
+        ],
+        [
+          "Etagenplan",
+          "Was gibt es auf dieser Etage, wie liegt es zueinander?",
+          "Ausrichtung, Nachbarschaft, Verfügbarkeit je Etage",
+          "Braucht Platz, mobil anspruchsvoll"
+        ],
+        [
+          "Liste mit Filtern",
+          "Welche Wohnungen erfüllen meine Kriterien?",
+          "Schnell, vergleichbar, barrierearm",
+          "Wenig räumliches Gefühl"
+        ],
+        [
+          "Grundriss",
+          "Wie ist die einzelne Wohnung geschnitten?",
+          "Detail, Möblierbarkeit, Maße",
+          "Kein Überblick über das Projekt"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was ein guter Etagenplan für Wohnungen zeigt",
+      "body": "Ein Etagenplan ist mehr als die Umrisse der Wohnungen. Er sollte das Treppenhaus und den Aufzug zeigen, damit Interessenten die Erschließung verstehen. Er sollte die Himmelsrichtung angeben, denn ob der Balkon nach Süden oder Norden geht, ist für viele Käufer eines der wichtigsten Kriterien. Und er sollte Balkone, Loggien, Terrassen und Gärten als Freiflächen erkennbar machen.\n\nJede Wohnung braucht eine gut lesbare Bezeichnung, idealerweise dieselbe Wohnungsnummer, die auch in Preisliste, Exposé und Kaufvertrag verwendet wird. Beim Überfahren oder Antippen sollten die wichtigsten Eckdaten erscheinen: Zimmerzahl, Wohnfläche, Preis und Status. Ein Klick führt zum Grundriss der Wohnung.\n\nHilfreich sind außerdem Orientierungspunkte außerhalb des Gebäudes, etwa Straße, Innenhof oder Park. Sie beantworten Fragen wie „Liegt die Wohnung zur Straße oder zum Hof?“, bevor sie gestellt werden. Das spart dem Vertrieb Telefonate und verbessert die Qualität der Anfragen."
+    },
+    {
+      "type": "checklist",
+      "heading": "Inhalte eines Geschossplans",
+      "items": [
+        "Umrisse aller Wohnungen der Etage, maßstäblich",
+        "Wohnungsnummer identisch mit Preisliste und Vertrag",
+        "Treppenhaus, Aufzug und Zugänge",
+        "Nordpfeil oder Himmelsrichtungen",
+        "Balkone, Loggien, Terrassen und Gärten",
+        "Orientierung zu Straße, Hof oder Grünfläche",
+        "Status je Wohnung in Farbe und Text",
+        "Eckdaten beim Antippen: Zimmer, Fläche, Preis",
+        "Direkter Weg zum Grundriss und zur Anfrage",
+        "Etagenauswahl mit Hinweis auf die Zahl freier Einheiten"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Verfügbarkeit je Etage mit Status-Farben verständlich zeigen",
+      "body": "Die meisten Wohnungsfinder arbeiten mit drei Zuständen: frei, reserviert und verkauft. Die Farbgebung wirkt einfach, wird aber oft unklar umgesetzt. Grün für frei, Gelb oder Orange für reserviert und Rot oder Grau für verkauft sind verbreitete Konventionen. Wichtig ist weniger die konkrete Farbe als die Konsistenz über alle Ansichten hinweg.\n\nRot für „verkauft“ hat einen Nachteil: Es wirkt wie ein Warnsignal und kann ein gut laufendes Projekt negativ erscheinen lassen. Ein gedecktes Grau signalisiert dagegen sachlich „nicht mehr verfügbar“ und lenkt den Blick auf die freien Einheiten. Viele Projekte heben freie Wohnungen kräftig hervor und nehmen vergebene Einheiten optisch zurück.\n\nNoch wichtiger: Farbe darf nie die einzige Information sein. Ergänzen Sie den Status als Text im Tooltip oder in einer Legende, nutzen Sie Muster oder Symbole und achten Sie auf ausreichenden Kontrast. Ein Teil der Bevölkerung hat eine Farbsehschwäche, bei der sich Rot und Grün kaum unterscheiden lassen.\n\nLegen Sie außerdem fest, wer den Status ändern darf und wann. Eine Reservierung sollte im System erst gesetzt werden, wenn sie tatsächlich vereinbart ist, und nach Ablauf der Reservierungsfrist zurückgenommen werden. Nur dann bleibt die Verfügbarkeit je Etage verlässlich."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Verfügbarkeit in der Etagenauswahl anzeigen",
+      "body": "Zeigen Sie schon bei der Auswahl der Etage, wie viele Wohnungen dort noch frei sind, etwa „3. OG · 2 frei“. Interessenten müssen dann nicht jede Etage einzeln öffnen, und voll vergebene Geschosse fallen sofort auf."
+    },
+    {
+      "type": "compare",
+      "heading": "Statischer Geschossplan und interaktiver Etagenplan",
+      "left": {
+        "title": "PDF-Geschossplan",
+        "items": [
+          "Statisches Bild ohne Status",
+          "Verfügbarkeit nur in separater Preisliste",
+          "Auf dem Smartphone mühsam zu zoomen",
+          "Nach jeder Reservierung neu zu verteilen",
+          "Keine Verbindung zu Grundriss und Anfrage"
+        ]
+      },
+      "right": {
+        "title": "Interaktiver Etagenplan",
+        "items": [
+          "Live-Status frei, reserviert, verkauft",
+          "Eckdaten direkt an der Wohnung",
+          "Mobile Etagenauswahl mit großen Tippflächen",
+          "Statusänderung zentral, sofort überall sichtbar",
+          "Klick führt zu Grundriss, Rundgang und Anfrage mit Wohnungsnummer"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Mobile Darstellung des Etagenplans",
+      "body": "Auf dem Smartphone ist Platz knapp. Ein Etagenplan, der am Bildschirm im Büro gut aussieht, wird auf einem schmalen Hochformat schnell unlesbar. Drei Prinzipien helfen. Erstens sollte die Etagenauswahl als gut tippbare Leiste oder Auswahlliste über oder unter dem Plan stehen, nicht als kleine Beschriftungen am Rand des Gebäudes. Zweitens müssen die Wohnungsflächen selbst groß genug sein, um sie mit dem Finger sicher zu treffen.\n\nDrittens funktionieren Tooltips, die beim Überfahren mit der Maus erscheinen, auf Touchscreens nicht. Ersetzen Sie sie durch ein Infofeld, das nach dem Antippen unter dem Plan erscheint und die Eckdaten zeigt, mit einem klaren Knopf zum Grundriss. Bei Gebäuden mit sehr vielen Einheiten pro Etage kann es sinnvoll sein, den Plan in Abschnitte zu teilen oder Zoomen zu erlauben.\n\nTesten Sie die mobile Ansicht mit echten Geräten und echten Daten, nicht nur in einer verkleinerten Browseransicht. Gerade Interessenten, die über einen QR-Code am Bauzaun kommen, sehen den Etagenplan zuerst auf dem Smartphone."
+    },
+    {
+      "type": "steps",
+      "heading": "Einen Etagenplan für den Wohnungsfinder vorbereiten",
+      "intro": "So kommen Sie von den Architektenplänen zu einem interaktiven Geschossplan.",
+      "items": [
+        {
+          "title": "Pläne bereitstellen",
+          "text": "Stellen Sie die aktuellen Geschosspläne als CAD-Datei oder hochauflösendes PDF bereit, mit eindeutigen Wohnungsnummern."
+        },
+        {
+          "title": "Wohnungsdaten abgleichen",
+          "text": "Gleichen Sie Nummern, Flächen und Zimmerzahlen mit der Preisliste ab, damit alle Quellen übereinstimmen."
+        },
+        {
+          "title": "Darstellung festlegen",
+          "text": "Entscheiden Sie über Stil, Farben für die Status, Orientierungspunkte und den Detailgrad der Darstellung."
+        },
+        {
+          "title": "Status einpflegen",
+          "text": "Hinterlegen Sie für jede Wohnung den aktuellen Status und legen Sie fest, wer ihn im Vertrieb ändern darf."
+        },
+        {
+          "title": "Mobil und barrierearm testen",
+          "text": "Prüfen Sie die Ansicht auf Smartphones, mit Tastatur und mit vergrößerter Schrift, bevor das Projekt online geht."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Typische Fehler bei der Wohnungsübersicht im Neubau",
+      "intro": "Diese Probleme tauchen in Projekten immer wieder auf und lassen sich mit wenig Aufwand vermeiden.",
+      "ordered": false,
+      "items": [
+        "Wohnungsnummern im Etagenplan weichen von Preisliste und Vertrag ab, Interessenten fragen nach der falschen Einheit.",
+        "Der Status wird nur in der Liste gepflegt, der grafische Plan zeigt noch „frei“, obwohl die Wohnung reserviert ist.",
+        "Der Nordpfeil fehlt, sodass die Ausrichtung der Balkone nicht erkennbar ist.",
+        "Abstellräume, Tiefgaragenplätze oder Gewerbeeinheiten sehen aus wie Wohnungen und verwirren die Suche.",
+        "Der Plan ist ein großes Bild ohne klickbare Flächen und auf dem Smartphone nur durch Zoomen lesbar.",
+        "Planänderungen aus der Ausführungsplanung werden nicht nachgezogen, Flächen und Zuschnitte stimmen nicht mehr."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Barrierearme Alternativen zum grafischen Etagenplan",
+      "body": "Ein grafischer Plan ist für Menschen, die nicht oder schlecht sehen, nur eingeschränkt nutzbar. Deshalb sollte es zu jeder Etage eine gleichwertige Textalternative geben. Die einfachste Lösung ist eine Liste der Wohnungen je Etage mit Nummer, Zimmerzahl, Fläche, Ausrichtung, Preis und Status, die sich mit Tastatur und Screenreader bedienen lässt.\n\nAuch im grafischen Plan selbst lässt sich viel tun. Jede Wohnungsfläche sollte per Tabulatortaste erreichbar sein und eine Beschriftung tragen, die ein Screenreader vorlesen kann, etwa „Wohnung 3.02, 3 Zimmer, 78 Quadratmeter, frei“. Der Fokus sollte sichtbar sein, damit Tastaturnutzer sehen, wo sie sich befinden.\n\nWas das Barrierefreiheitsstärkungsgesetz für Immobilien-Webseiten bedeutet und wie Sie eine Prüfung angehen, erklärt der Beitrag zur [Barrierefreiheit auf Immobilien-Webseiten](/blog/barrierefreiheit-immobilien-website)."
+    },
+    {
+      "type": "cards",
+      "heading": "Beispiele aus der Praxis: Etagenplan je Projekttyp",
+      "items": [
+        {
+          "title": "Stadthaus mit wenigen Einheiten",
+          "text": "Bei zwei bis vier Wohnungen pro Etage reicht ein einfacher Plan. Wichtig sind Ausrichtung und Freiflächen, weil sich die Einheiten oft nur darin unterscheiden."
+        },
+        {
+          "title": "Großes Wohnquartier",
+          "text": "Bei mehreren Häusern führt zuerst ein Lageplan zum Gebäude, dann der Etagenplan zum Geschoss. Eine Etagenauswahl mit Zahl freier Einheiten spart viele Klicks."
+        },
+        {
+          "title": "Projekt mit Penthouse und Gartenwohnungen",
+          "text": "Dachgeschoss und Erdgeschoss haben andere Zuschnitte. Eigene Etagenpläne mit klar markierten Terrassen und Gärten zeigen die Besonderheiten."
+        },
+        {
+          "title": "Kapitalanleger-Projekt mit Mikroapartments",
+          "text": "Bei vielen kleinen, ähnlichen Einheiten ist die Liste oft wichtiger als der Plan. Der Etagenplan dient dann vor allem der Orientierung im Gebäude."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Etagenplan, Grundriss und Rundgang verbinden",
+      "body": "Der größte Nutzen entsteht, wenn der Etagenplan nicht isoliert steht. Aus dem Plan sollte ein Klick zum Grundriss der Wohnung führen, von dort zum 360°-Rundgang oder zur Sonnenstand-Simulation, wenn vorhanden, und schließlich zur Anfrage oder zum Exposé. Jede dieser Ansichten zeigt dieselbe Wohnungsnummer und denselben Status.\n\nIn flatplan.de klicken Interessenten Wohnungen auf der Fassade oder in der 3D-Ansicht an, wechseln in den Etagenplan, öffnen den Grundriss und stellen eine Anfrage mit Wohnungsnummer. Der Status frei, reserviert oder verkauft ist überall live. Einen Überblick über alle Ansichten finden Sie unter [Funktionen](/features) und bei den [3D-Grundrissen](/funktionen/3d-grundrisse). Wie Sie den Grundriss selbst gestalten, beschreibt der Beitrag [3D-Grundriss erstellen](/blog/3d-grundriss-erstellen)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Etagenplan und Grundriss?",
+      "a": "Der Etagenplan zeigt alle Wohnungen eines Geschosses und ihre Lage zueinander. Der Grundriss zeigt eine einzelne Wohnung mit Räumen, Maßen und Möblierung im Detail."
+    },
+    {
+      "q": "Welche Farben eignen sich für den Wohnungsstatus?",
+      "a": "Verbreitet sind Grün für frei, Gelb oder Orange für reserviert und Grau für verkauft. Wichtiger als die Farbe ist, dass sie überall gleich ist und der Status zusätzlich als Text erscheint."
+    },
+    {
+      "q": "Brauche ich einen Etagenplan, wenn ich eine 3D-Fassade habe?",
+      "a": "Meist ja. Die Fassade zeigt Höhe und Lage im Gebäude, aber innenliegende oder rückseitige Wohnungen sind darauf schwer erkennbar. Der Etagenplan schließt diese Lücke."
+    },
+    {
+      "q": "Welche Unterlagen braucht man für einen interaktiven Etagenplan?",
+      "a": "Aktuelle Geschosspläne als CAD-Datei oder hochauflösendes PDF, eine Liste der Wohnungen mit Nummern, Flächen und Zimmerzahlen sowie den aktuellen Status jeder Einheit."
+    },
+    {
+      "q": "Wie mache ich den Etagenplan barrierearm?",
+      "a": "Bieten Sie eine gleichwertige Liste je Etage an, machen Sie jede Wohnung per Tastatur erreichbar, beschriften Sie sie für Screenreader und verlassen Sie sich nicht allein auf Farben."
+    }
+  ],
+  "related": [
+    "3d-grundriss-erstellen",
+    "interaktiver-wohnungsfinder-was-ist-das",
+    "barrierefreiheit-immobilien-website"
+  ],
+  "cta": {
+    "title": "Etagenplan mit Live-Status",
+    "text": "Mit flatplan.de sehen Interessenten je Etage, welche Wohnungen frei sind, und kommen mit einem Klick zu Grundriss und Anfrage. Fragen Sie eine Demo für Ihr Projekt an."
+  }
+}

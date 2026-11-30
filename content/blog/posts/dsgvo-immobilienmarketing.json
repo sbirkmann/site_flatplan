@@ -1,0 +1,154 @@
+{
+  "slug": "dsgvo-immobilienmarketing",
+  "title": "DSGVO im Immobilienmarketing: Formulare, Exposé-Versand und Tracking",
+  "seoTitle": "DSGVO im Immobilienmarketing: Praxisleitfaden Neubau",
+  "description": "DSGVO im Immobilienmarketing: welche Daten im Neubauvertrieb anfallen, Double-Opt-in beim Exposé, Tracking ohne Cookie-Banner, AV-Verträge. Mit Checkliste.",
+  "date": "2026-04-14",
+  "category": "Recht",
+  "keyword": "dsgvo immobilienmarketing",
+  "keywords": ["dsgvo makler", "double opt in immobilien", "cookie banner immobilien website", "hosting deutschland dsgvo", "auftragsverarbeitung immobilien", "datenschutz bauträger"],
+  "image": "dsgvo-immobilienmarketing.webp",
+  "imageAlt": "Nahaufnahme eines Vorhängeschlosses auf ausgedruckten Architekturgrundrissen auf einem Schreibtisch im weichen Tageslicht",
+  "intro": "Die DSGVO im Immobilienmarketing betrifft jeden Schritt im Neubauvertrieb: das Anfrageformular auf der Projektseite, den Versand des Exposés, den Newsletter an die Warteliste, die Messung von Kampagnen und die Weitergabe von Kontakten an Makler oder CRM. Wer hier sauber arbeitet, vermeidet Abmahnungen und gewinnt Vertrauen bei Käufern, die gerade eine der größten Entscheidungen ihres Lebens vorbereiten.\n\nDieser Leitfaden ordnet die wichtigsten Pflichten praxisnah ein: Welche Daten fallen an, wann brauchen Sie eine Einwilligung, wie funktioniert Double-Opt-in beim Exposé, welche Optionen gibt es beim Tracking, und worauf kommt es bei Dienstleistern und Hosting an.\n\nWichtig vorab: Dieser Artikel gibt einen allgemeinen Überblick und ersetzt keine Rechtsberatung. Lassen Sie Ihre konkrete Umsetzung von Ihrem Datenschutzbeauftragten oder einer Kanzlei prüfen.",
+  "takeaways": [
+    "Im Neubauvertrieb fallen mehr personenbezogene Daten an, als oft gedacht: Kontaktdaten, Wohnungsinteresse, Finanzierungsangaben, Termine und Nutzungsdaten der Website.",
+    "Für die Bearbeitung einer Anfrage reicht meist die Vertragsanbahnung als Rechtsgrundlage. Für Newsletter und Werbung brauchen Sie eine Einwilligung, idealerweise per Double-Opt-in.",
+    "Ein Cookie-Banner ist nur nötig, wenn nicht notwendige Informationen auf dem Endgerät gespeichert oder ausgelesen werden. Datensparsame Messung kann es überflüssig machen.",
+    "Mit jedem Dienstleister, der personenbezogene Daten in Ihrem Auftrag verarbeitet, brauchen Sie einen Vertrag zur Auftragsverarbeitung.",
+    "Hosting in Deutschland oder der EU vermeidet die Fragen des Drittlandtransfers, ersetzt aber keine anderen Pflichten."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Welche Daten im Neubauvertrieb anfallen",
+      "intro": "Der erste Schritt zu einem sauberen Datenschutzkonzept ist eine Bestandsaufnahme. Diese Übersicht zeigt typische Datenarten entlang des Vertriebsprozesses.",
+      "columns": ["Prozessschritt", "Typische Daten", "Mögliche Rechtsgrundlage"],
+      "rows": [
+        ["Besuch der Projektseite", "Seitenaufrufe, technische Daten, ggf. Gerätekennungen", "Berechtigtes Interesse; bei Cookies bzw. Endgerätezugriff ggf. Einwilligung"],
+        ["Anfrage zu einer Wohnung", "Name, E-Mail, Telefon, gewünschte Wohnung, Nachricht", "Vorvertragliche Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO)"],
+        ["Exposé-Anforderung", "E-Mail, ggf. Name, angeforderte Wohnung", "Vertragsanbahnung; bei Werbung zusätzlich Einwilligung"],
+        ["Warteliste und Newsletter", "E-Mail, Interessenprofil", "Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)"],
+        ["Suchagent und Preis-Alarm", "E-Mail, Suchkriterien", "Einwilligung bzw. auf Wunsch des Nutzers erbrachter Dienst"],
+        ["Besichtigungstermin", "Kontaktdaten, Termin, Teilnehmer", "Vorvertragliche Maßnahmen"],
+        ["Reservierung und Kaufvorbereitung", "Personalien, Finanzierungsnachweis, Vertragsdaten", "Vertrag und rechtliche Pflichten"]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Grundsätze der DSGVO für Makler und Bauträger",
+      "body": "Die DSGVO formuliert in Artikel 5 einige Grundsätze, die im Alltag die meisten Fragen beantworten. Für Makler und Bauträger sind vor allem vier relevant.\n\n**Zweckbindung:** Daten, die für eine Wohnungsanfrage erhoben wurden, dürfen nicht ohne Weiteres für Werbung zu anderen Projekten genutzt werden. Wer Interessenten später über neue Projekte informieren will, braucht dafür in der Regel eine eigene Einwilligung.\n\n**Datenminimierung:** Fragen Sie im Anfrageformular nur ab, was Sie für die Bearbeitung brauchen. Ein Pflichtfeld für das Haushaltsnettoeinkommen bei der Erstanfrage ist schwer zu begründen. Optional angebotene Felder sind etwas anderes.\n\n**Speicherbegrenzung:** Legen Sie fest, wie lange Anfragen gespeichert bleiben, wenn kein Kauf zustande kommt. Nach Abschluss der Vermarktung sollten Kontakte gelöscht oder sauber in eine Einwilligung für künftige Projekte überführt werden.\n\n**Transparenz:** Die Datenschutzerklärung muss beschreiben, was Sie tun, nicht eine Vorlage von 2018 wiedergeben. Bei jedem Formular sollte ein Hinweis auf die Datenschutzerklärung stehen. Den Gesetzestext finden Sie zum Nachlesen unter [dsgvo-gesetz.de](https://dsgvo-gesetz.de/)."
+    },
+    {
+      "type": "text",
+      "heading": "Einwilligung und Double-Opt-in beim Exposé",
+      "body": "Das Exposé ist im Neubau oft der erste Kontakt, bei dem eine E-Mail-Adresse übermittelt wird. Hier entscheiden sich zwei Fragen: Ist die Adresse wirklich die des Interessenten, und darf ich ihm danach weitere Informationen schicken?\n\nDouble-Opt-in (zweistufige Bestätigung) löst die erste Frage. Der Interessent trägt seine Adresse ein und erhält eine E-Mail mit Bestätigungslink. Erst nach dem Klick wird das Exposé freigegeben oder versendet. So ist belegbar, dass der Inhaber der Adresse die Anforderung ausgelöst hat. Tippfehler und Spaßanmeldungen fallen ebenfalls weg.\n\nFür Newsletter und Werbe-E-Mails ist Double-Opt-in in Deutschland gängige Praxis, um die Einwilligung nachweisen zu können. Beim reinen Exposé-Versand ist es zumindest ein starkes Mittel gegen Missbrauch und schlechte Datenqualität. Die Bestätigungs-E-Mail selbst sollte keine Werbung enthalten.\n\nDie zweite Frage, ob Sie den Interessenten später kontaktieren dürfen, beantworten Sie mit einer getrennten, nicht vorausgewählten Checkbox für Newsletter oder Projektinformationen. Koppeln Sie den Exposé-Erhalt nicht an diese Einwilligung. Ausführlicher beschreibt das der Artikel [Double-Opt-in beim Exposé](/blog/double-opt-in-expose)."
+    },
+    {
+      "type": "steps",
+      "heading": "Double-Opt-in für Immobilien-Exposés umsetzen",
+      "intro": "Ein sauberer Ablauf in sechs Schritten.",
+      "items": [
+        { "title": "Formular schlank halten", "text": "E-Mail-Adresse als Pflichtfeld, Name optional. Die gewünschte Wohnung wird automatisch übernommen, wenn das Formular direkt bei der Einheit sitzt." },
+        { "title": "Getrennte Einwilligung anbieten", "text": "Eine eigene, nicht vorausgewählte Checkbox für weitere Projektinformationen. Klarer Text, was der Interessent erhält und wie er widerrufen kann." },
+        { "title": "Bestätigungsmail senden", "text": "Kurze E-Mail mit Bestätigungslink, ohne Werbung. Betreff und Absender klar erkennbar." },
+        { "title": "Bestätigung protokollieren", "text": "Zeitpunkt der Anmeldung und der Bestätigung speichern, damit Sie die Einwilligung später nachweisen können." },
+        { "title": "Exposé freigeben", "text": "Erst nach Bestätigung das Exposé als Download oder E-Mail-Anhang bereitstellen." },
+        { "title": "Widerruf einfach machen", "text": "In jeder weiteren E-Mail ein funktionierender Abmeldelink. Abmeldungen zeitnah umsetzen." }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Kein Kopplungsgeschäft",
+      "body": "Machen Sie den Erhalt des Exposés nicht davon abhängig, dass der Interessent einem Newsletter zustimmt. Eine solche Kopplung ist datenschutzrechtlich problematisch, weil die Einwilligung dann nicht mehr freiwillig ist. Bieten Sie beides getrennt an."
+    },
+    {
+      "type": "text",
+      "heading": "Cookie-Banner auf der Immobilien-Website: Optionen beim Tracking",
+      "body": "Ob ein Cookie-Banner nötig ist, regelt in Deutschland vor allem § 25 TDDDG (früher TTDSG), in Verbindung mit der DSGVO für die anschließende Verarbeitung. Der Kern: Wer Informationen auf dem Endgerät speichert oder ausliest, braucht eine Einwilligung, es sei denn, der Zugriff ist für den vom Nutzer gewünschten Dienst unbedingt erforderlich.\n\nFür Projektseiten ergeben sich drei typische Wege:\n\n- **Volles Marketing-Tracking mit Banner:** Werbe-Pixel, Retargeting und klassische Webanalyse mit Cookies. Ermöglicht umfangreiche Auswertung, erfordert aber eine Einwilligung. Ein Teil der Besucher lehnt ab, die Daten werden lückenhaft.\n- **Datensparsame Messung ohne Banner:** Zählung von Aufrufen und Quellen ohne Speicherung auf dem Endgerät und ohne Wiedererkennung von Personen. Kanalvergleiche über UTM-Parameter funktionieren, Retargeting nicht.\n- **Mischform:** Datensparsame Grundmessung für alle, zusätzliche Dienste nur nach Einwilligung.\n\nVorsicht bei eingebetteten Inhalten: Ein Video, eine Karte oder eine Schriftart von externen Servern kann ebenfalls Daten übertragen. Die Frage nach dem Banner betrifft also die ganze Seite, nicht nur das Analyse-Werkzeug. Welche Kanäle sich auch ohne Cookies vergleichen lassen, zeigt der Artikel zum [UTM-Tracking für Neubau-Kampagnen](/blog/neubau-kampagnen-utm-tracking)."
+    },
+    {
+      "type": "compare",
+      "heading": "Tracking im Immobilienmarketing: zwei Ansätze",
+      "left": {
+        "title": "Klassisches Tracking mit Banner",
+        "items": [
+          "Cookie-Banner verdeckt beim Einstieg Fassade und Wohnungen",
+          "Daten nur von Besuchern, die zustimmen",
+          "Mehrere Drittanbieter, oft mit Sitz außerhalb der EU",
+          "Aufwendige Pflege von Einwilligungen und Dokumentation",
+          "Retargeting und Werbezielgruppen möglich"
+        ]
+      },
+      "right": {
+        "title": "Datensparsame Messung",
+        "items": [
+          "Kein Banner, sofern keine weiteren Dienste eines erfordern",
+          "Kanalvergleich für alle Besuche",
+          "Keine IP-Speicherung, keine Wiedererkennung von Personen",
+          "Weniger Dienstleister, weniger Verträge",
+          "Kein Retargeting, keine personenbezogenen Profile"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Auftragsverarbeitung mit Dienstleistern",
+      "body": "Im Neubauvertrieb sind fast immer mehrere Dienstleister beteiligt: Webhoster, Wohnungsfinder, E-Mail-Versand, CRM, Terminbuchung, eventuell eine Agentur. Verarbeitet ein Dienstleister personenbezogene Daten in Ihrem Auftrag und nach Ihren Weisungen, ist er Auftragsverarbeiter im Sinne von Artikel 28 DSGVO. Dann brauchen Sie einen Vertrag zur Auftragsverarbeitung (AV-Vertrag).\n\nDer AV-Vertrag regelt unter anderem Gegenstand und Dauer der Verarbeitung, Art der Daten, technische und organisatorische Maßnahmen (TOM) sowie den Einsatz von Unterauftragnehmern. Seriöse Anbieter stellen ihn standardmäßig bereit.\n\nEin Sonderfall ist die Zusammenarbeit zwischen Bauträger und Makler. Hier ist nicht immer eindeutig, ob der Makler im Auftrag handelt oder eigenständig verantwortlich ist. Das hängt von der vertraglichen Gestaltung ab und sollte zu Beginn geklärt werden, bevor Kontakte ausgetauscht werden. Mehr zur Rollenverteilung im Artikel [Makler und Bauträger im Neubauvertrieb](/blog/makler-neubauvertrieb-zusammenarbeit)."
+    },
+    {
+      "type": "text",
+      "heading": "Hosting in Deutschland und Drittlandtransfer",
+      "body": "Werden personenbezogene Daten in Länder außerhalb der EU und des EWR übertragen, gelten zusätzliche Anforderungen nach Kapitel V der DSGVO. Für die USA besteht seit 2023 das EU-U.S. Data Privacy Framework, auf das sich zertifizierte Unternehmen stützen können. Die Rechtslage war in der Vergangenheit mehrfach im Wandel, und viele Unternehmen bevorzugen deshalb Anbieter mit Sitz und Servern in der EU.\n\nHosting in Deutschland hat für Immobilienunternehmen zwei Vorteile. Rechtlich entfallen die Fragen des Drittlandtransfers für diesen Dienst. Und im Vertrieb ist es ein verständliches Vertrauensargument gegenüber Käufern, die Finanzierungsunterlagen und persönliche Daten übermitteln.\n\nAchten Sie aber darauf, dass auch Unterauftragnehmer betrachtet werden. Ein deutscher Anbieter, der E-Mails über einen Versanddienst außerhalb der EU verschickt, überträgt trotzdem Daten ins Drittland. Lassen Sie sich die Liste der Unterauftragnehmer zeigen. flatplan.de wird in Deutschland gehostet, misst ohne Cookie-Banner und ohne IP-Speicherung und sichert Daten täglich."
+    },
+    {
+      "type": "text",
+      "heading": "Zugriffsrechte und Protokollierung im Vertriebsteam",
+      "body": "Datenschutz ist nicht nur eine Frage der Formulare. Artikel 32 DSGVO verlangt angemessene technische und organisatorische Maßnahmen. Im Vertriebsalltag heißt das vor allem: Nicht jeder braucht Zugriff auf alles.\n\nEin externer Makler muss Anfragen zu seinen Einheiten sehen, aber nicht die Finanzierungsunterlagen aller Käufer. Eine Agentur, die Bilder pflegt, braucht keinen Zugriff auf Kontaktdaten. Ein Rollenkonzept im Vertriebssystem, eine Zwei-Faktor-Anmeldung und ein Änderungsprotokoll, das zeigt, wer wann einen Status geändert hat, sind praktikable Bausteine. flatplan.de bietet ein Dashboard mit Rollen, Zwei-Faktor-Anmeldung und Änderungsprotokoll."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste DSGVO im Immobilienmarketing",
+      "items": [
+        "Verarbeitungsverzeichnis für Vertrieb und Marketing angelegt oder aktualisiert",
+        "Datenschutzerklärung beschreibt tatsächlich eingesetzte Dienste und Zwecke",
+        "Anfrageformulare fragen nur notwendige Daten als Pflichtfelder ab",
+        "Hinweis auf die Datenschutzerklärung an jedem Formular",
+        "Newsletter-Einwilligung getrennt und nicht vorausgewählt",
+        "Double-Opt-in für Newsletter, Warteliste und Exposé-Versand eingerichtet",
+        "Einwilligungen mit Zeitpunkt protokolliert",
+        "Prüfung, ob ein Cookie-Banner nötig ist, für alle eingebundenen Dienste durchgeführt",
+        "AV-Verträge mit allen Auftragsverarbeitern abgeschlossen",
+        "Unterauftragnehmer und Serverstandorte der Dienstleister bekannt",
+        "Rollen und Zugriffsrechte im Vertriebssystem festgelegt",
+        "Löschfristen für nicht erfolgreiche Anfragen definiert",
+        "Ablauf für Auskunfts- und Löschanfragen von Interessenten beschrieben",
+        "Umsetzung vom Datenschutzbeauftragten oder einer Kanzlei geprüft"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Kein Ersatz für Rechtsberatung",
+      "body": "Diese Checkliste hilft bei der Orientierung. Sie ersetzt nicht die Prüfung Ihres konkreten Setups durch Ihren Datenschutzbeauftragten oder eine spezialisierte Kanzlei. Gesetze, Rechtsprechung und Behördenauffassungen ändern sich."
+    },
+    {
+      "type": "text",
+      "heading": "Datenschutz als Vertriebsargument",
+      "body": "Käufer im Neubau übermitteln früh sensible Daten: Einkommen, Finanzierungszusagen, Familiensituation. Ein Vertrieb, der erkennbar sorgfältig damit umgeht, wirkt seriös. Kein Banner beim Einstieg, ein kurzes Formular, eine klare Bestätigungsmail und ein Hinweis auf den Hosting-Standort sind kleine Signale, die sich summieren.\n\nWer die Projektseite und den Wohnungsfinder datensparsam aufsetzt, hat außerdem weniger Dienstleister, weniger Verträge und weniger Pflegeaufwand. Welche Funktionen flatplan.de dafür mitbringt, finden Sie unter [PDF-Exposé](/funktionen/pdf-expose) und [Lead-Generierung](/funktionen/lead-generierung)."
+    }
+  ],
+  "faq": [
+    { "q": "Brauche ich für eine Wohnungsanfrage eine Einwilligung?", "a": "In der Regel nicht. Die Bearbeitung einer Anfrage zu einer Wohnung lässt sich meist auf vorvertragliche Maßnahmen stützen. Für Werbung über die konkrete Anfrage hinaus, etwa einen Newsletter, brauchen Sie dagegen eine Einwilligung. Prüfen Sie Ihren Einzelfall mit Ihrem Datenschutzbeauftragten." },
+    { "q": "Ist Double-Opt-in Pflicht?", "a": "Die DSGVO schreibt Double-Opt-in nicht ausdrücklich vor. Für Newsletter und Werbe-E-Mails ist es in Deutschland aber gängige Praxis, um die Einwilligung nachweisen zu können." },
+    { "q": "Darf ich Interessenten eines Projekts später über ein neues Projekt informieren?", "a": "Nur, wenn dafür eine Rechtsgrundlage besteht, typischerweise eine Einwilligung, die sich auf Informationen zu weiteren Projekten erstreckt. Eine Anfrage zu einer bestimmten Wohnung reicht dafür in der Regel nicht." },
+    { "q": "Wann kann ich auf ein Cookie-Banner verzichten?", "a": "Wenn auf der Seite keine Informationen auf dem Endgerät gespeichert oder ausgelesen werden, die nicht unbedingt erforderlich sind, und keine eingebundenen Dienste eine Einwilligung erfordern. Das muss für die gesamte Seite geprüft werden." },
+    { "q": "Wie lange darf ich Anfragen speichern?", "a": "So lange, wie es für den Zweck erforderlich ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Legen Sie feste Löschfristen fest, etwa nach Abschluss der Vermarktung, und dokumentieren Sie diese." },
+    { "q": "Muss ich mit dem Anbieter meines Wohnungsfinders einen AV-Vertrag schließen?", "a": "Wenn der Anbieter Anfragen oder andere personenbezogene Daten in Ihrem Auftrag verarbeitet, ja. Seriöse Anbieter stellen einen AV-Vertrag bereit." }
+  ],
+  "related": ["double-opt-in-expose", "cookie-banner-vermeiden-messung", "hosting-deutschland-immobilien-software"],
+  "cta": {
+    "title": "Datensparsam vermarkten",
+    "text": "flatplan.de wird in Deutschland gehostet, misst ohne Cookie-Banner und ohne IP-Speicherung und versendet Exposés nach Double-Opt-in. Lassen Sie sich zeigen, wie das im Projekt aussieht."
+  }
+}

@@ -1,0 +1,1013 @@
+[
+  {
+    "slug": "vorverkaufsquote-steigern",
+    "title": "Vorverkaufsquote steigern: Wie Bauträger die Bankvorgabe schneller erreichen",
+    "keyword": "vorverkaufsquote steigern",
+    "secondary": [
+      "vorverkaufsquote bauträger",
+      "vorverkaufsquote bank",
+      "bauträgerfinanzierung vorverkauf"
+    ],
+    "intent": "informational",
+    "category": "Finanzierung",
+    "outline": [
+      "Was die Vorverkaufsquote ist und warum Banken sie verlangen",
+      "Welche Quoten in der Praxis verlangt werden (Spannen statt Fixwert)",
+      "Engpässe im Vorverkauf: Sichtbarkeit, Rückfragen, veraltete Preislisten",
+      "Warteliste und Launch vor Baubeginn",
+      "Status live statt PDF: Reservierungen schneller in Verträge drehen",
+      "Reporting an die Bank: welche Kennzahlen überzeugen",
+      "Checkliste für die ersten 90 Tage"
+    ],
+    "links": [
+      "/use-cases/neubauvertrieb",
+      "/branchen/bautraeger",
+      "/funktionen/lead-generierung"
+    ],
+    "image": "Construction site of a modern mid-rise apartment building at golden hour, cranes and scaffolding, sales pavilion in the foreground, realistic photography"
+  },
+  {
+    "slug": "warteliste-launch-strategie",
+    "title": "Warteliste vor dem Vertriebsstart: Launch-Strategie für Neubauprojekte",
+    "keyword": "warteliste neubau",
+    "secondary": [
+      "vertriebsstart neubau",
+      "interessentenliste bauträger",
+      "pre-launch immobilien"
+    ],
+    "intent": "informational",
+    "category": "Vorverkauf",
+    "outline": [
+      "Warum eine Warteliste vor dem Vertriebsstart lohnt",
+      "Landingpage und Formular: welche Daten abfragen",
+      "Double-Opt-in und Einwilligung sauber lösen",
+      "Wellenvergabe: Wer bekommt zuerst Zugang zur Preisliste",
+      "Kommunikation bis zum Launch-Tag",
+      "Vom Wartelisten-Kontakt zur Reservierung",
+      "Typische Fehler beim Launch"
+    ],
+    "links": [
+      "/funktionen/lead-generierung",
+      "/use-cases/neubauvertrieb"
+    ],
+    "image": "Elegant sales lounge for a new residential development with architectural model on a table, soft daylight, nobody present, realistic interior photography"
+  },
+  {
+    "slug": "preisstrategie-neubau",
+    "title": "Preisstrategie im Neubau: Preise je Wohnung, Etage und Ausrichtung festlegen",
+    "keyword": "preisstrategie neubau",
+    "secondary": [
+      "preisliste neubau",
+      "preisgestaltung bauträger",
+      "etagenzuschlag",
+      "preisstaffelung wohnungen"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Grundpreis, Etagen- und Lagezuschläge",
+      "Ausrichtung, Aussicht und Besonnung im Preis",
+      "Preisstufen über die Vertriebsphasen",
+      "Preise anpassen ohne Vertrauensverlust",
+      "Preisliste online vs. PDF",
+      "Nachfrage-Signale aus Anfragen je Wohnung auswerten"
+    ],
+    "links": [
+      "/funktionen/pdf-expose",
+      "/branchen/projektentwicklung"
+    ],
+    "image": "Close-up of an architectural massing model of an apartment block with sunlight casting shadows across balconies, studio photography"
+  },
+  {
+    "slug": "virtueller-rundgang-neubau",
+    "title": "Virtueller Rundgang im Neubau: Besichtigen, bevor gebaut ist",
+    "keyword": "virtueller rundgang neubau",
+    "secondary": [
+      "360 grad rundgang neubau",
+      "cgi rundgang",
+      "virtuelle besichtigung neubau"
+    ],
+    "intent": "informational",
+    "category": "Visualisierung",
+    "outline": [
+      "Foto-Rundgang vs. CGI-Rundgang: der Unterschied",
+      "Was ein Rundgang vor Fertigstellung leisten muss",
+      "Datengrundlage: Pläne, Materialien, Ausstattung",
+      "Einbindung in Wohnungsfinder und Exposé",
+      "Grenzen und Erwartungsmanagement (Visualisierung ist keine Zusage)",
+      "Ablauf und Zeitplan"
+    ],
+    "links": [
+      "/use-cases/virtuelle-besichtigung",
+      "/funktionen/3d-grundrisse"
+    ],
+    "image": "Photorealistic interior of a bright, unfurnished new-build living room with floor-to-ceiling windows and oak flooring, morning light"
+  },
+  {
+    "slug": "besichtigung-digital-organisieren",
+    "title": "Besichtigungen im Neubau digital organisieren – ohne Musterwohnung",
+    "keyword": "besichtigung neubau organisieren",
+    "secondary": [
+      "musterwohnung alternative",
+      "besichtigungstermine digital",
+      "verkaufsbüro neubau"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Warum es im Vorverkauf keine Wohnung zum Besichtigen gibt",
+      "Digitale Vorqualifizierung vor dem Termin",
+      "Termin mit Wohnungsnummer statt allgemeiner Anfrage",
+      "Verkaufsbüro und Bildschirm-Präsentation",
+      "Nachbereitung: Exposé und Folgeangebote",
+      "Kennzahlen für Besichtigungen"
+    ],
+    "links": [
+      "/use-cases/virtuelle-besichtigung",
+      "/funktionen/lead-generierung"
+    ],
+    "image": "Modern real estate sales office with a large wall screen showing a building facade, empty chairs, calm daylight, realistic photo"
+  },
+  {
+    "slug": "crm-integration-neubauvertrieb",
+    "title": "CRM-Integration im Neubauvertrieb: onOffice, Propstack und Flowfact anbinden",
+    "keyword": "crm neubauvertrieb",
+    "secondary": [
+      "onoffice neubau",
+      "propstack neubau",
+      "flowfact schnittstelle",
+      "makler crm bauträger"
+    ],
+    "intent": "commercial",
+    "category": "Technik",
+    "outline": [
+      "Was gehört ins CRM, was in den Wohnungsfinder",
+      "Datenfluss: Anfrage mit Wohnungsnummer ins CRM",
+      "Status-Synchronisation und Single Source of Truth",
+      "Mehrere Vertriebspartner, ein Bestand",
+      "Typische Stolpersteine bei der Einführung",
+      "Checkliste vor der Anbindung"
+    ],
+    "links": [
+      "/funktionen/integrationen",
+      "/branchen/immobilienmakler"
+    ],
+    "image": "Laptop on a wooden desk in a bright office showing an abstract dashboard with colored status tiles, blurred building plans beside it"
+  },
+  {
+    "slug": "openimmo-schnittstelle-erklaert",
+    "title": "OpenImmo-Schnittstelle erklärt: Neubauprojekte auf Portale exportieren",
+    "keyword": "openimmo schnittstelle",
+    "secondary": [
+      "openimmo export",
+      "openimmo xml",
+      "neubauprojekt portale",
+      "immobilienportale schnittstelle"
+    ],
+    "intent": "informational",
+    "category": "Technik",
+    "outline": [
+      "Was OpenImmo ist und wofür es genutzt wird",
+      "Projekt und Einheiten: wie Neubau abgebildet wird",
+      "Export an ImmoScout24, Immowelt und Co.",
+      "Bilder, Grundrisse und Dokumente im Export",
+      "Statusänderungen: verkauft heißt offline",
+      "Fehlerquellen und Prüfung"
+    ],
+    "links": [
+      "/funktionen/integrationen",
+      "/wissen/glossar"
+    ],
+    "image": "Abstract close-up of server racks in a German data center with soft blue lighting, realistic photography"
+  },
+  {
+    "slug": "digitaler-bauzaun-qr-marketing",
+    "title": "Bauzaun-Marketing mit QR-Code: Vom Passanten zur Anfrage je Wohnung",
+    "keyword": "bauzaun marketing",
+    "secondary": [
+      "qr code bauzaun",
+      "bauzaunbanner neubau",
+      "bauschild immobilien"
+    ],
+    "intent": "informational",
+    "category": "Marketing",
+    "outline": [
+      "Der Bauzaun als stärkster lokaler Kanal",
+      "QR-Code je Wohnung statt ein Code fürs Projekt",
+      "Gestaltung: Rendering, Botschaft, Platzierung",
+      "Messung mit UTM-Parametern",
+      "Datenschutz: Messung ohne Cookie-Banner",
+      "Beispiele für Bauzaun-Varianten"
+    ],
+    "links": [
+      "/funktionen/lead-generierung",
+      "/use-cases/neubauvertrieb"
+    ],
+    "image": "Construction fence banner with a large photorealistic building rendering along an urban sidewalk, pedestrians blurred, overcast daylight"
+  },
+  {
+    "slug": "neubau-kampagnen-utm-tracking",
+    "title": "UTM-Tracking für Neubau-Kampagnen: Welcher Kanal bringt Käufer?",
+    "keyword": "utm tracking immobilien",
+    "secondary": [
+      "utm parameter",
+      "kampagnen tracking neubau",
+      "marketing attribution immobilien"
+    ],
+    "intent": "informational",
+    "category": "Marketing",
+    "outline": [
+      "UTM-Parameter in zwei Minuten erklärt",
+      "Namenskonvention für Bauzaun, Portale, Social, Print",
+      "Auswertung bis zur Wohnungsnummer",
+      "Messung ohne Cookies: was geht, was nicht",
+      "Budget umschichten nach Daten",
+      "Vorlage für die UTM-Tabelle"
+    ],
+    "links": [
+      "/funktionen/lead-generierung",
+      "/vorteile"
+    ],
+    "image": "Marketing desk with printed flyers of a residential project, a smartphone scanning a code, natural window light, no readable text"
+  },
+  {
+    "slug": "dsgvo-immobilienmarketing",
+    "title": "DSGVO im Immobilienmarketing: Formulare, Exposé-Versand und Tracking",
+    "keyword": "dsgvo immobilienmarketing",
+    "secondary": [
+      "dsgvo makler",
+      "double opt in immobilien",
+      "cookie banner immobilien website",
+      "hosting deutschland dsgvo"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Welche Daten im Neubauvertrieb anfallen",
+      "Einwilligung und Double-Opt-in beim Exposé",
+      "Tracking und Cookie-Banner: Optionen",
+      "Auftragsverarbeitung mit Dienstleistern",
+      "Hosting-Standort und Drittlandtransfer",
+      "Checkliste (kein Ersatz für Rechtsberatung)"
+    ],
+    "links": [
+      "/vorteile",
+      "/faq",
+      "/funktionen/pdf-expose"
+    ],
+    "image": "Close-up of a padlock resting on architectural floor plans on a desk, soft natural light, shallow depth of field"
+  },
+  {
+    "slug": "lead-qualitaet-verdoppeln",
+    "title": "Lead-Qualität im Neubau verbessern: Anfragen mit Wohnungsnummer statt Streuverlust",
+    "keyword": "lead qualität immobilien",
+    "secondary": [
+      "leads bauträger",
+      "qualifizierte anfragen neubau",
+      "lead generierung immobilien"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Warum generische Anfragen Zeit kosten",
+      "Kontext in der Anfrage: Wohnung, Preis, Etage",
+      "Vorqualifizierung durch Selbstauswahl",
+      "Suchagent für vergebene Einheiten",
+      "Lead-Scoring einfach halten",
+      "Was der Vertrieb daraus macht"
+    ],
+    "links": [
+      "/funktionen/lead-generierung",
+      "/branchen/immobilienmakler"
+    ],
+    "image": "Sales consultant's desk with a tablet showing a floor plan and a coffee cup, warm office light, realistic photography"
+  },
+  {
+    "slug": "ki-immobilienvertrieb-mcp",
+    "title": "KI im Immobilienvertrieb: Was MCP und Assistenten im Neubau leisten können",
+    "keyword": "ki immobilienvertrieb",
+    "secondary": [
+      "ki makler",
+      "mcp immobilien",
+      "ki bauträger",
+      "chatgpt immobilien"
+    ],
+    "intent": "informational",
+    "category": "Technik",
+    "outline": [
+      "Wo KI im Neubauvertrieb heute sinnvoll ist",
+      "Was MCP (Model Context Protocol) ist",
+      "Strukturierte Projektdaten als Voraussetzung",
+      "Anfragen beantworten mit Live-Status",
+      "Grenzen, Haftung und Datenschutz",
+      "Erste Schritte"
+    ],
+    "links": [
+      "/funktionen/integrationen",
+      "/features"
+    ],
+    "image": "Minimal modern office at dusk with a monitor glowing softly, city skyline with new apartment towers through the window"
+  },
+  {
+    "slug": "interaktiver-wohnungsfinder-was-ist-das",
+    "title": "Was ist ein interaktiver Wohnungsfinder? Funktionen, Varianten, Auswahlkriterien",
+    "keyword": "interaktiver wohnungsfinder",
+    "secondary": [
+      "wohnungsfinder neubau",
+      "apartment selector",
+      "wohnungsselektor",
+      "flatfinder"
+    ],
+    "intent": "informational",
+    "category": "Vorverkauf",
+    "outline": [
+      "Definition und Abgrenzung zum Portal-Inserat",
+      "Einstieg über Fassade, Lageplan oder Liste",
+      "Pflichtfunktionen: Status, Grundriss, Filter, Anfrage",
+      "Individuell gebaut oder SaaS je Projekt",
+      "Einbindung in die Projektwebseite",
+      "Auswahlkriterien und Fragen an Anbieter"
+    ],
+    "links": [
+      "/features",
+      "/"
+    ],
+    "image": "Photorealistic modern residential building facade at blue hour with warmly lit windows in a regular grid, wide angle"
+  },
+  {
+    "slug": "wohnungsfinder-anbieter-vergleich",
+    "title": "Wohnungsfinder-Anbieter im Vergleich: Kriterien für Bauträger",
+    "keyword": "wohnungsfinder anbieter",
+    "secondary": [
+      "wohnungsfinder software",
+      "3d wohnungsfinder",
+      "apartment selector software"
+    ],
+    "intent": "commercial",
+    "category": "Vorverkauf",
+    "outline": [
+      "Agentur-Lösung, Plattform oder CRM-Modul",
+      "Kosten-Modelle: Festpreis, Lizenz, Laufzeit",
+      "Datenpflege und Statuspflege im Alltag",
+      "Hosting, Datenschutz, Cookie-Banner",
+      "Schnittstellen und Exporte",
+      "Fragenkatalog für die Anbieterauswahl"
+    ],
+    "links": [
+      "/preise",
+      "/features",
+      "/vorteile"
+    ],
+    "image": "Two people in a meeting room reviewing large printed building renderings on a table, faces not visible, natural light"
+  },
+  {
+    "slug": "neubau-vermarkten-leitfaden",
+    "title": "Neubau vermarkten: Leitfaden vom Grundstück bis zur letzten Wohnung",
+    "keyword": "neubau vermarkten",
+    "secondary": [
+      "neubauprojekt vermarkten",
+      "neubauvermarktung",
+      "bauträger marketing"
+    ],
+    "intent": "informational",
+    "category": "Marketing",
+    "outline": [
+      "Phasen der Neubauvermarktung",
+      "Projektname, Branding und Projektwebseite",
+      "Kanäle: Portale, Bauzaun, Social, Newsletter",
+      "Vorverkauf und Warteliste",
+      "Vertriebsphase mit Live-Status",
+      "Restvermarktung der letzten Einheiten"
+    ],
+    "links": [
+      "/use-cases/neubauvertrieb",
+      "/branchen/bautraeger"
+    ],
+    "image": "Aerial view of a new residential quarter under construction with several buildings at different stages, soft afternoon light"
+  },
+  {
+    "slug": "projektwebseite-neubau",
+    "title": "Die Projektwebseite fürs Neubauprojekt: Aufbau, Inhalte, Pflichtangaben",
+    "keyword": "projektwebseite neubau",
+    "secondary": [
+      "landingpage neubauprojekt",
+      "immobilien projektseite",
+      "website bauträger"
+    ],
+    "intent": "informational",
+    "category": "Marketing",
+    "outline": [
+      "Welche Fragen die Projektseite beantworten muss",
+      "Struktur: Lage, Architektur, Wohnungen, Ausstattung, Kontakt",
+      "Wohnungsfinder als Herzstück",
+      "Pflichtangaben: Impressum, Energieausweis, Datenschutz",
+      "Ladezeit und Mobilnutzung",
+      "Messung und Optimierung"
+    ],
+    "links": [
+      "/features",
+      "/branchen/projektentwicklung"
+    ],
+    "image": "Smartphone held in hand in front of a construction site, screen showing an abstract building image, shallow depth of field"
+  },
+  {
+    "slug": "pdf-preisliste-ersetzen",
+    "title": "Warum die PDF-Preisliste im Neubau veraltet – und was sie ersetzt",
+    "keyword": "preisliste neubau",
+    "secondary": [
+      "verfügbarkeitsliste wohnungen",
+      "preisliste pdf",
+      "live verfügbarkeit"
+    ],
+    "intent": "informational",
+    "category": "Vorverkauf",
+    "outline": [
+      "Das Problem: Versionen, Weiterleitungen, Rückfragen",
+      "Was eine Live-Verfügbarkeit leisten muss",
+      "Status einmal pflegen, überall anzeigen",
+      "Exposé auf Abruf statt Massenversand",
+      "Umgang mit Maklern und Vertriebspartnern",
+      "Umstieg in einer Woche"
+    ],
+    "links": [
+      "/funktionen/pdf-expose",
+      "/vorteile"
+    ],
+    "image": "Stack of printed price lists with crossed-out pages on a desk next to a laptop, realistic office photography, no readable text"
+  },
+  {
+    "slug": "reservierung-neubauwohnung-ablauf",
+    "title": "Reservierung im Neubau: Ablauf, Fristen und Statuspflege",
+    "keyword": "reservierung neubauwohnung",
+    "secondary": [
+      "reservierungsvereinbarung bauträger",
+      "reservierungsgebühr",
+      "reservierungsmanagement immobilien"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Was eine Reservierung rechtlich ist (und was nicht)",
+      "Reservierungsgebühr: Grenzen und Risiken",
+      "Typische Fristen bis zum Notartermin",
+      "Status reserviert: wann setzen, wann zurücknehmen",
+      "Kommunikation mit Nachrückern",
+      "Hinweis: individuelle Rechtsberatung"
+    ],
+    "links": [
+      "/use-cases/neubauvertrieb",
+      "/wissen/glossar"
+    ],
+    "image": "Fountain pen on a blank contract beside a house key on a light wooden table, natural light"
+  },
+  {
+    "slug": "mabv-ratenplan-erklaert",
+    "title": "MaBV-Ratenplan erklärt: Was Bauträger und Käufer wissen müssen",
+    "keyword": "mabv ratenplan",
+    "secondary": [
+      "mabv raten",
+      "makler und bauträgerverordnung",
+      "zahlungsplan bauträger"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Was die MaBV regelt",
+      "Die Raten nach Baufortschritt",
+      "Sicherheiten für Käufer",
+      "Bedeutung für Vertrieb und Kommunikation",
+      "Häufige Käuferfragen",
+      "Hinweis: keine Rechtsberatung"
+    ],
+    "links": [
+      "/wissen/glossar",
+      "/branchen/bautraeger"
+    ],
+    "image": "Construction progress view of a concrete shell building with formwork and a tower crane, clear sky, realistic photography"
+  },
+  {
+    "slug": "bautraegervertrag-ablauf-notar",
+    "title": "Vom Interessenten zum Notartermin: Der Ablauf beim Bauträgerkauf",
+    "keyword": "bauträgervertrag ablauf",
+    "secondary": [
+      "notartermin bauträger",
+      "kaufvertrag neubau",
+      "14 tage frist notar"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Phasen vom Erstkontakt bis zur Beurkundung",
+      "Unterlagen, die Käufer erwarten",
+      "Vertragsentwurf und Prüffrist",
+      "Finanzierungsbestätigung",
+      "Rolle des Vertriebs in jeder Phase",
+      "Statusführung im Wohnungsfinder"
+    ],
+    "links": [
+      "/use-cases/neubauvertrieb",
+      "/faq"
+    ],
+    "image": "Bright notary office meeting table with documents and pens, empty chairs, soft daylight, realistic"
+  },
+  {
+    "slug": "baubeschreibung-verstaendlich",
+    "title": "Baubeschreibung verständlich machen: Was Käufer online sehen wollen",
+    "keyword": "baubeschreibung neubau",
+    "secondary": [
+      "ausstattung neubau",
+      "baubeschreibung pflichtangaben",
+      "bau- und leistungsbeschreibung"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Gesetzliche Anforderungen an die Baubeschreibung",
+      "Was Käufer wirklich lesen",
+      "Ausstattung visualisieren statt beschreiben",
+      "Sonderwünsche transparent machen",
+      "Verknüpfung mit Exposé und Grundriss",
+      "Fehler, die Rückfragen erzeugen"
+    ],
+    "links": [
+      "/funktionen/pdf-expose",
+      "/funktionen/3d-grundrisse"
+    ],
+    "image": "Material samples of oak flooring, tiles and fabric arranged on a table in a showroom, soft daylight"
+  },
+  {
+    "slug": "3d-grundriss-erstellen",
+    "title": "3D-Grundriss erstellen lassen: Ablauf, Daten, Einsatz im Vertrieb",
+    "keyword": "3d grundriss erstellen",
+    "secondary": [
+      "3d grundriss",
+      "grundriss visualisierung",
+      "2d grundriss vs 3d"
+    ],
+    "intent": "commercial",
+    "category": "Visualisierung",
+    "outline": [
+      "2D, 3D und isometrisch: die Varianten",
+      "Welche Planunterlagen nötig sind",
+      "Möblierung und Maßstäblichkeit",
+      "Einsatz in Exposé und Wohnungsfinder",
+      "Aktualisierung bei Planänderungen",
+      "Ablauf und Abstimmung"
+    ],
+    "links": [
+      "/funktionen/3d-grundrisse",
+      "/use-cases/virtuelle-besichtigung"
+    ],
+    "image": "Photorealistic isometric 3D floor plan of a furnished three-room apartment seen from above, soft shadows, white background"
+  },
+  {
+    "slug": "sonnenstand-simulation-wohnung",
+    "title": "Sonnenstand und Schattenwurf: Warum Käufer die Besonnung sehen wollen",
+    "keyword": "sonnenstand simulation",
+    "secondary": [
+      "schattenwurf simulation",
+      "besonnung wohnung",
+      "verschattung neubau"
+    ],
+    "intent": "informational",
+    "category": "Visualisierung",
+    "outline": [
+      "Die Frage nach Licht: Balkon, Ausrichtung, Jahreszeit",
+      "Was eine Sonnenstand-Simulation zeigt",
+      "Grenzen: geometrische Simulation vs. Gutachten",
+      "Besonnung als Verkaufsargument und Preisfaktor",
+      "Einbindung auf der Fassade",
+      "Häufige Käuferfragen"
+    ],
+    "links": [
+      "/features",
+      "/use-cases/virtuelle-besichtigung"
+    ],
+    "image": "Apartment building facade with balconies showing a sharp diagonal shadow line in late afternoon sun, photorealistic"
+  },
+  {
+    "slug": "3d-visualisierung-neubau-kosten",
+    "title": "3D-Visualisierung im Neubau: Wofür sie sich lohnt und was sie umfasst",
+    "keyword": "3d visualisierung neubau",
+    "secondary": [
+      "architekturvisualisierung",
+      "rendering immobilien",
+      "visualisierung bauträger"
+    ],
+    "intent": "commercial",
+    "category": "Visualisierung",
+    "outline": [
+      "Außen-, Innen- und Luftbild-Renderings",
+      "Vom Rendering zum 3D-Modell für den Finder",
+      "Datengrundlage und Abstimmungsrunden",
+      "Einsatzorte: Bauzaun, Webseite, Exposé, Portale",
+      "Was die Kosten treibt (qualitativ)",
+      "Visualisierung ehrlich halten"
+    ],
+    "links": [
+      "/funktionen/3d-grundrisse",
+      "/referenzen"
+    ],
+    "image": "Photorealistic exterior rendering of a contemporary four-storey apartment building with landscaped garden at dusk"
+  },
+  {
+    "slug": "expose-neubau-erstellen",
+    "title": "Exposé für Neubauwohnungen: Inhalte, Aufbau und Versand",
+    "keyword": "exposé neubau",
+    "secondary": [
+      "exposé erstellen",
+      "neubau exposé inhalte",
+      "exposé generator"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Projekt-Exposé vs. Wohnungs-Exposé",
+      "Pflicht- und Kürinhalte",
+      "Aktualität: Preis und Status",
+      "Versand nach Double-Opt-in",
+      "Exposé-Abrufe als Kaufsignal",
+      "Checkliste"
+    ],
+    "links": [
+      "/funktionen/pdf-expose",
+      "/funktionen/lead-generierung"
+    ],
+    "image": "Printed property brochure with floor plan and rendering open on a café table beside a cup, no readable text, natural light"
+  },
+  {
+    "slug": "suchagent-neubau-nachruecker",
+    "title": "Suchagent im Neubau: Interessenten für vergebene Wohnungen halten",
+    "keyword": "suchagent immobilien",
+    "secondary": [
+      "suchauftrag neubau",
+      "nachrücker reservierung",
+      "benachrichtigung wohnung frei"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Warum verkaufte Wohnungen Interessenten erzeugen",
+      "Suchagent nach Kriterien",
+      "Benachrichtigung bei Rücktritt oder Freigabe",
+      "Datenschutzkonforme Einwilligung",
+      "Nachrücker-Management im Vertrieb",
+      "Messung"
+    ],
+    "links": [
+      "/funktionen/lead-generierung",
+      "/features"
+    ],
+    "image": "Person's hand holding a smartphone with a notification glow, blurred residential building in background, evening light"
+  },
+  {
+    "slug": "immobilienportale-neubau-projektinsertion",
+    "title": "Projektinsertion auf Immobilienportalen: Wann sie reicht und wann nicht",
+    "keyword": "neubauprojekt inserieren",
+    "secondary": [
+      "projektinsertion immoscout24",
+      "immowelt neubau",
+      "neubau inserieren"
+    ],
+    "intent": "commercial",
+    "category": "Marketing",
+    "outline": [
+      "Wie Projektinserate funktionieren",
+      "Stärken: Reichweite bei aktiven Suchenden",
+      "Schwächen: Vergleichbarkeit, Kontext, Kosten",
+      "Eigene Projektseite als Ziel der Portale",
+      "Status-Abgleich über Export",
+      "Kombinationsstrategie"
+    ],
+    "links": [
+      "/funktionen/integrationen",
+      "/vorteile"
+    ],
+    "image": "Desk with two monitors showing abstract listing grids with property photos, office background blurred, no readable text"
+  },
+  {
+    "slug": "vertriebsbuero-touchscreen-neubau",
+    "title": "Verkaufsbüro im Neubau: Bildschirm, Modell und Wohnungsfinder kombinieren",
+    "keyword": "verkaufsbüro neubau",
+    "secondary": [
+      "showroom bauträger",
+      "touchscreen immobilien",
+      "musterwohnung kosten"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Rolle des Verkaufsbüros heute",
+      "Physisches Modell und digitaler Finder",
+      "Touchscreen-Präsentation im Gespräch",
+      "Musterwohnung: wann sie sich lohnt",
+      "Übergabe vom Termin ins CRM",
+      "Ausstattung und Checkliste"
+    ],
+    "links": [
+      "/use-cases/virtuelle-besichtigung",
+      "/branchen/bautraeger"
+    ],
+    "image": "Contemporary sales pavilion interior with a large touchscreen on a stand and a white architectural model, daylight, no people"
+  },
+  {
+    "slug": "makler-neubauvertrieb-zusammenarbeit",
+    "title": "Bauträger und Makler im Neubauvertrieb: Zusammenarbeit ohne Doppelvergabe",
+    "keyword": "makler neubauvertrieb",
+    "secondary": [
+      "vertriebspartner bauträger",
+      "alleinauftrag neubau",
+      "doppelreservierung vermeiden"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Modelle: Eigenvertrieb, Makler, mehrere Partner",
+      "Ein Bestand, viele Vertriebler",
+      "Reservierungsregeln und Statusrechte",
+      "Provisionsfragen transparent klären",
+      "Reporting an den Bauträger",
+      "Typische Konflikte vermeiden"
+    ],
+    "links": [
+      "/branchen/immobilienmakler",
+      "/funktionen/integrationen"
+    ],
+    "image": "Two professionals shaking hands on a construction site in front of a building shell, faces not in focus, daylight"
+  },
+  {
+    "slug": "projektentwicklung-vertriebsplanung",
+    "title": "Vertriebsplanung in der Projektentwicklung: Vom Wohnungsmix bis zur Restvermarktung",
+    "keyword": "vertriebsplanung projektentwicklung",
+    "secondary": [
+      "wohnungsmix planen",
+      "absatzplanung bauträger",
+      "vertriebscontrolling immobilien"
+    ],
+    "intent": "informational",
+    "category": "Vorverkauf",
+    "outline": [
+      "Wohnungsmix und Zielgruppen",
+      "Vertriebsphasen und Meilensteine",
+      "Kennzahlen: Anfragen, Reservierungen, Beurkundungen",
+      "Nachfragesignale je Wohnungstyp nutzen",
+      "Restvermarktung planen",
+      "Dashboard für Geschäftsführung und Bank"
+    ],
+    "links": [
+      "/branchen/projektentwicklung",
+      "/use-cases/neubauvertrieb"
+    ],
+    "image": "Architect's desk with site plan, scale ruler and a small massing model, overhead view, natural light"
+  },
+  {
+    "slug": "bautraegerfinanzierung-grundlagen",
+    "title": "Bauträgerfinanzierung: Eigenkapital, Vorverkauf und was die Bank sehen will",
+    "keyword": "bauträgerfinanzierung",
+    "secondary": [
+      "projektfinanzierung immobilien",
+      "vorverkaufsquote bank",
+      "eigenkapital bauträger"
+    ],
+    "intent": "informational",
+    "category": "Finanzierung",
+    "outline": [
+      "Bausteine einer Bauträgerfinanzierung",
+      "Eigenkapital und Vorverkauf als Voraussetzungen",
+      "Auszahlung nach Baufortschritt",
+      "Reporting: welche Nachweise üblich sind",
+      "Was digitale Vertriebsdaten beitragen",
+      "Hinweis: keine Finanzierungsberatung"
+    ],
+    "links": [
+      "/branchen/bautraeger",
+      "/use-cases/neubauvertrieb"
+    ],
+    "image": "Modern bank meeting room overlooking a city with cranes on the skyline, empty table with documents, daylight"
+  },
+  {
+    "slug": "kapitalanleger-neubau-ansprechen",
+    "title": "Kapitalanleger im Neubau ansprechen: Informationen, die Anleger brauchen",
+    "keyword": "neubau kapitalanlage vermarkten",
+    "secondary": [
+      "anlegerwohnung",
+      "kapitalanleger immobilien",
+      "rendite neubauwohnung"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Eigennutzer vs. Anleger: andere Fragen",
+      "Daten, die Anleger erwarten",
+      "Mietansatz und Unterlagen",
+      "Filter und Ansichten für Anleger",
+      "Kommunikation ohne Renditeversprechen",
+      "Rechtliche Hinweise"
+    ],
+    "links": [
+      "/branchen/projektentwicklung",
+      "/funktionen/pdf-expose"
+    ],
+    "image": "Calm modern studio apartment interior with compact kitchen and large window, photorealistic, daylight"
+  },
+  {
+    "slug": "hosting-deutschland-immobilien-software",
+    "title": "Hosting in Deutschland: Warum der Serverstandort im Immobilienvertrieb zählt",
+    "keyword": "hosting deutschland dsgvo",
+    "secondary": [
+      "serverstandort deutschland",
+      "dsgvo software immobilien",
+      "auftragsverarbeitung"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Welche personenbezogenen Daten anfallen",
+      "Serverstandort und Drittlandtransfer",
+      "Auftragsverarbeitungsvertrag",
+      "Fragen an Software-Anbieter",
+      "Sicherheit und Verfügbarkeit",
+      "Kurz-Checkliste"
+    ],
+    "links": [
+      "/vorteile",
+      "/faq"
+    ],
+    "image": "Clean server corridor in a data center with soft white lighting and reflections on the floor, realistic photography"
+  },
+  {
+    "slug": "cookie-banner-vermeiden-messung",
+    "title": "Webanalyse ohne Cookie-Banner: Was im Immobilienmarketing möglich ist",
+    "keyword": "webanalyse ohne cookie banner",
+    "secondary": [
+      "cookieless tracking",
+      "cookie banner immobilien",
+      "ttdsg tracking"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Warum Cookie-Banner Conversion kosten",
+      "Rechtlicher Rahmen in Kürze",
+      "Cookielose Messverfahren",
+      "Was man damit messen kann – und was nicht",
+      "UTM und Anfragen als Erfolgsmessung",
+      "Hinweis: individuelle Prüfung"
+    ],
+    "links": [
+      "/vorteile",
+      "/funktionen/lead-generierung"
+    ],
+    "image": "Laptop on a minimalist desk displaying an abstract line chart, plant and window light, no readable text"
+  },
+  {
+    "slug": "double-opt-in-expose",
+    "title": "Double-Opt-in für Exposés: Rechtssicher und trotzdem schnell",
+    "keyword": "double opt in exposé",
+    "secondary": [
+      "double opt in",
+      "exposé versand dsgvo",
+      "einwilligung makler"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Was Double-Opt-in ist",
+      "Warum es beim Exposé sinnvoll ist",
+      "Ablauf in drei Schritten",
+      "Bestätigungsquote verbessern",
+      "Nachweis und Protokollierung",
+      "Häufige Fehler"
+    ],
+    "links": [
+      "/funktionen/pdf-expose",
+      "/faq"
+    ],
+    "image": "Smartphone on a table next to a printed floor plan, screen glowing softly, cozy home setting, evening light"
+  },
+  {
+    "slug": "etagenplan-online-darstellen",
+    "title": "Etagenplan online: Wohnungen je Geschoss übersichtlich darstellen",
+    "keyword": "etagenplan wohnungen",
+    "secondary": [
+      "geschossplan",
+      "wohnungsübersicht neubau",
+      "verfügbarkeit je etage"
+    ],
+    "intent": "informational",
+    "category": "Visualisierung",
+    "outline": [
+      "Fassade, Etagenplan, Liste: drei Einstiege",
+      "Was ein guter Etagenplan zeigt",
+      "Status-Farben verständlich gestalten",
+      "Mobile Darstellung",
+      "Barrierearme Alternativen",
+      "Beispiele aus der Praxis"
+    ],
+    "links": [
+      "/features",
+      "/funktionen/3d-grundrisse"
+    ],
+    "image": "Top-down architectural floor plate of one storey with several apartments in soft pastel tones, clean illustration style, no text"
+  },
+  {
+    "slug": "neubau-restvermarktung",
+    "title": "Restvermarktung im Neubau: Die letzten Wohnungen verkaufen",
+    "keyword": "restvermarktung neubau",
+    "secondary": [
+      "letzte wohnungen verkaufen",
+      "ladenhüter wohnung",
+      "abverkauf bauträger"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Warum die letzten Einheiten liegen bleiben",
+      "Analyse mit Abruf- und Anfragedaten",
+      "Preis, Ausstattung oder Zielgruppe anpassen",
+      "Fertige Wohnung besichtigen lassen",
+      "Kanäle für die Restvermarktung",
+      "Zeitplan"
+    ],
+    "links": [
+      "/use-cases/neubauvertrieb",
+      "/branchen/bautraeger"
+    ],
+    "image": "Finished modern apartment building on a sunny day with one balcony still empty while others have plants, photorealistic"
+  },
+  {
+    "slug": "neubau-vertriebskennzahlen",
+    "title": "Kennzahlen im Neubauvertrieb: Was Geschäftsführung und Bank wirklich sehen wollen",
+    "keyword": "vertriebskennzahlen immobilien",
+    "secondary": [
+      "kpi neubauvertrieb",
+      "vertriebscontrolling bauträger",
+      "dashboard immobilienvertrieb"
+    ],
+    "intent": "informational",
+    "category": "Vertrieb",
+    "outline": [
+      "Trichter: Besuch, Anfrage, Termin, Reservierung, Beurkundung",
+      "Kennzahlen je Wohnung und Kanal",
+      "Abrufe und Verweildauer als Frühindikator",
+      "Wöchentliches Reporting",
+      "Datenqualität sichern",
+      "Vorlage für ein Vertriebsdashboard"
+    ],
+    "links": [
+      "/vorteile",
+      "/branchen/projektentwicklung"
+    ],
+    "image": "Large wall monitor in a meeting room displaying abstract colored bar charts, blurred table and chairs, no readable text"
+  },
+  {
+    "slug": "wohnungsfinder-einbinden-website",
+    "title": "Wohnungsfinder in die Projektwebseite einbinden: iframe, Subdomain oder Link",
+    "keyword": "wohnungsfinder einbinden",
+    "secondary": [
+      "iframe einbinden",
+      "projektwebseite integration",
+      "website bauträger"
+    ],
+    "intent": "informational",
+    "category": "Technik",
+    "outline": [
+      "Drei Einbindungsvarianten im Vergleich",
+      "SEO-Auswirkungen je Variante",
+      "Mobile und Ladezeit",
+      "Tracking über Domaingrenzen",
+      "Datenschutzhinweise anpassen",
+      "Schritt-für-Schritt-Anleitung"
+    ],
+    "links": [
+      "/features",
+      "/faq"
+    ],
+    "image": "Developer's workstation with code editor and a browser preview showing a building, dark room with monitor light, no readable text"
+  },
+  {
+    "slug": "barrierefreiheit-immobilien-website",
+    "title": "Barrierefreiheit auf Immobilien-Webseiten: Was das BFSG für den Vertrieb bedeutet",
+    "keyword": "barrierefreiheit immobilien website",
+    "secondary": [
+      "bfsg immobilien",
+      "barrierefreie website",
+      "barrierefreiheitsstärkungsgesetz"
+    ],
+    "intent": "informational",
+    "category": "Recht",
+    "outline": [
+      "Was das BFSG regelt und wen es betrifft",
+      "Typische Barrieren bei Wohnungsfindern",
+      "Alternativen zur Fassadenansicht: Listen und Filter",
+      "Kontraste, Tastatur, Screenreader",
+      "Formulare barrierearm gestalten",
+      "Hinweis: individuelle Prüfung"
+    ],
+    "links": [
+      "/faq",
+      "/features"
+    ],
+    "image": "Person using a laptop with a large-text interface at a bright kitchen table, hands only, natural light"
+  }
+]

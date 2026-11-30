@@ -1,0 +1,218 @@
+{
+  "slug": "pdf-preisliste-ersetzen",
+  "title": "Preisliste im Neubau: Warum das PDF veraltet und was es ersetzt",
+  "seoTitle": "Preisliste Neubau: PDF ersetzen durch Live-Verfügbarkeit",
+  "description": "Die Preisliste im Neubau als PDF erzeugt Versionschaos und Rückfragen. So ersetzen Sie sie durch eine Live-Verfügbarkeit, die Käufer und Makler entlastet.",
+  "date": "2026-03-12",
+  "category": "Vorverkauf",
+  "keyword": "preisliste neubau",
+  "keywords": [
+    "verfügbarkeitsliste wohnungen",
+    "preisliste pdf",
+    "live verfügbarkeit",
+    "preisliste wohnungen",
+    "exposé neubau",
+    "statuspflege vertrieb"
+  ],
+  "image": "pdf-preisliste-ersetzen.webp",
+  "imageAlt": "Stapel ausgedruckter Preislisten mit durchgestrichenen Seiten neben einem Laptop auf einem Schreibtisch",
+  "intro": "Die Preisliste im Neubau ist für viele Bauträger noch immer ein PDF: eine Tabelle mit Wohnungsnummer, Etage, Fläche, Zimmern und Kaufpreis, die per E-Mail verschickt und auf der Projektseite verlinkt wird. Das funktioniert, solange sich nichts ändert. Im Vorverkauf ändert sich aber fast täglich etwas.\n\nSobald die ersten Reservierungen eingehen, kursieren mehrere Fassungen derselben Liste. Interessenten fragen nach Wohnungen, die längst vergeben sind, Makler arbeiten mit einem Stand von letzter Woche, und das Vertriebsteam verbringt Zeit mit Korrekturen statt mit Beratung.\n\nDieser Artikel zeigt, warum die PDF-Preisliste strukturell an ihre Grenzen stößt, was eine Live-Verfügbarkeit leisten muss und wie Sie den Umstieg in wenigen Tagen organisieren, ohne Ihre bestehenden Abläufe auf den Kopf zu stellen.",
+  "takeaways": [
+    "Eine PDF-Preisliste ist ab dem Versand ein Schnappschuss und veraltet mit jeder Reservierung.",
+    "Eine Live-Verfügbarkeit braucht eine einzige Datenquelle, aus der Webseite, Exposé und Partner gespeist werden.",
+    "Exposés auf Abruf mit aktuellem Preis und Status ersetzen den Massenversand von Listen.",
+    "Makler und Vertriebspartner arbeiten verlässlicher, wenn sie denselben Status sehen wie das Vertriebsteam.",
+    "Der Umstieg gelingt in etwa einer Woche, wenn Datenbasis, Rollen und Kommunikation vorher geklärt sind."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Das Problem mit der Preisliste als PDF",
+      "body": "Eine Preisliste im Neubau soll zwei Fragen beantworten: Welche Wohnungen sind noch frei, und was kosten sie? Als PDF beantwortet sie diese Fragen genau für den Moment, in dem sie erstellt wurde. Ab dem ersten Versand beginnt sie zu altern.\n\nIm Vorverkauf ist das kein Randproblem. In den ersten Wochen nach dem Vertriebsstart wechseln oft mehrere Einheiten pro Woche den Status. Jede Reservierung, jede Stornierung und jede Preisanpassung erzeugt streng genommen eine neue Version der Liste.\n\nDie typischen Folgen kennen die meisten Vertriebsleiter aus eigener Erfahrung:\n\n- Interessenten melden sich für Wohnungen, die bereits reserviert sind, und sind enttäuscht.\n- Weitergeleitete PDFs landen bei Personen, die nie im Verteiler waren, mit alten Preisen.\n- Makler und Vertriebspartner arbeiten mit unterschiedlichen Ständen.\n- Das Team beantwortet dieselben Rückfragen („Ist die 2.04 noch frei?“) immer wieder per Telefon oder E-Mail.\n\nHinzu kommt ein Kontrollverlust: Wer eine PDF-Preisliste verschickt, weiß nicht, wer sie öffnet, wie oft sie weitergereicht wird und welche Wohnungen tatsächlich Interesse wecken."
+    },
+    {
+      "type": "table",
+      "heading": "Preisliste PDF und Live-Verfügbarkeit im Vergleich",
+      "intro": "Die Unterschiede zeigen sich vor allem im Alltag nach dem Vertriebsstart.",
+      "columns": [
+        "Kriterium",
+        "Preisliste als PDF",
+        "Live-Verfügbarkeit"
+      ],
+      "rows": [
+        [
+          "Aktualität",
+          "Stand zum Erstellungszeitpunkt",
+          "Status wird bei jeder Änderung sofort sichtbar"
+        ],
+        [
+          "Versionen",
+          "Mehrere Fassungen im Umlauf",
+          "Eine Quelle für alle Kanäle"
+        ],
+        [
+          "Weiterleitung",
+          "Unkontrolliert, alte Preise bleiben im Umlauf",
+          "Link führt immer zum aktuellen Stand"
+        ],
+        [
+          "Rückfragen",
+          "Viele „Ist noch frei?“-Anfragen",
+          "Interessent sieht den Status selbst"
+        ],
+        [
+          "Auswertung",
+          "Keine Information über Nutzung",
+          "Messbar, welche Wohnungen angesehen und angefragt werden"
+        ],
+        [
+          "Makler und Partner",
+          "Eigene Listenstände, Risiko von Doppelreservierungen",
+          "Gleicher Status für alle Beteiligten"
+        ],
+        [
+          "Pflegeaufwand",
+          "Neu erstellen, neu verschicken",
+          "Status einmal ändern, überall aktualisiert"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was eine Live-Verfügbarkeit leisten muss",
+      "body": "Eine Live-Verfügbarkeit ist mehr als eine Tabelle auf der Webseite. Sie ist eine Verfügbarkeitsliste der Wohnungen, die aus einer zentral gepflegten Datenbasis gespeist wird und an jeder Stelle denselben Stand zeigt.\n\nDamit sie die PDF-Preisliste wirklich ersetzt, sollte sie mindestens Folgendes können:\n\n- **Eindeutige Wohnungsnummer** (WE-Nummer) als Schlüssel, damit Anfragen und Status immer derselben Einheit zugeordnet sind.\n- **Klare Statuswerte** wie frei, reserviert und verkauft, farblich unterscheidbar und ohne Interpretationsspielraum.\n- **Filter** nach Zimmern, Fläche, Etage, Preis und Ausstattungsmerkmalen wie Balkon oder Garten.\n- **Direkte Anfrage** aus der Wohnung heraus, sodass die Wohnungsnummer automatisch mitgesendet wird.\n- **Grundriss und Lage im Gebäude**, damit Interessenten nicht zwischen PDF, Lageplan und Tabelle springen müssen.\n\nBesonders anschaulich wird die Verfügbarkeit, wenn Interessenten die Wohnung direkt auf der Fassade oder in einer 3D-Ansicht anklicken. Wer sieht, dass die Wohnung im dritten Stock mit Südbalkon noch frei ist, braucht keine Tabellenzeile mehr zu suchen."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Preise anzeigen oder nicht?",
+      "body": "Nicht jeder Bauträger möchte Kaufpreise öffentlich zeigen. Eine Live-Verfügbarkeit funktioniert auch ohne sichtbare Preise: Der Status ist öffentlich, der Preis erscheint erst im Exposé, das Interessenten nach Bestätigung ihrer E-Mail-Adresse erhalten. So bleibt die Preisstrategie steuerbar, ohne dass der Status veraltet."
+    },
+    {
+      "type": "text",
+      "heading": "Status einmal pflegen, überall anzeigen",
+      "body": "Der eigentliche Hebel liegt nicht in der Darstellung, sondern in der Datenhaltung. Solange die Preisliste in Excel gepflegt, in ein PDF exportiert und dann zusätzlich auf der Webseite, im Portal und im CRM nachgetragen wird, entstehen zwangsläufig Abweichungen.\n\nDas Prinzip „einmal pflegen, überall anzeigen“ bedeutet: Es gibt genau einen Ort, an dem der Status einer Wohnung geändert wird. Alle anderen Ausgaben, also Projektwebseite, Wohnungsfinder, Exposé, Preisliste als Download und gegebenenfalls Partnerzugänge, lesen aus dieser Quelle.\n\nIn der Praxis heißt das, Zuständigkeiten klar zu regeln. Wer darf eine Wohnung auf „reserviert“ setzen? Wer gibt Preisänderungen frei? Und wird jede Änderung nachvollziehbar protokolliert? Ein Änderungsprotokoll ist hier keine Formalie, sondern hilft bei Rückfragen von Käufern, Partnern und der finanzierenden Bank.\n\nWie Sie Reservierungen sauber führen und wann ein Status zurückgesetzt werden sollte, beschreibt der Beitrag [Reservierung im Neubau: Ablauf, Fristen und Statuspflege](/blog/reservierung-neubauwohnung-ablauf)."
+    },
+    {
+      "type": "compare",
+      "heading": "Vom Listenversand zur Live-Verfügbarkeit",
+      "left": {
+        "title": "Bisher: PDF-Preisliste",
+        "items": [
+          "Excel pflegen, PDF exportieren, per E-Mail verschicken",
+          "Webseite und Portal separat nachtragen",
+          "Makler erhalten eigene Listen",
+          "Rückfragen werden einzeln beantwortet",
+          "Kein Überblick, welche Wohnungen gefragt sind"
+        ]
+      },
+      "right": {
+        "title": "Neu: Live-Verfügbarkeit",
+        "items": [
+          "Status an einer Stelle ändern",
+          "Webseite, Exposé und Partnerzugang lesen dieselbe Quelle",
+          "Makler sehen den aktuellen Stand",
+          "Interessenten prüfen Verfügbarkeit selbst",
+          "Aufrufe und Anfragen je Wohnung sind auswertbar"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Exposé auf Abruf statt Massenversand",
+      "body": "Viele Bauträger verschicken die Preisliste zusammen mit einem Projekt-Exposé an alle Interessenten auf der Liste. Das erzeugt Reichweite, aber wenig Qualität: Wer alles bekommt, liest selten genau, und die Unterlagen veralten im Postfach.\n\nBesser funktioniert das Exposé auf Abruf. Der Interessent wählt eine konkrete Wohnung, fordert das Exposé an und bestätigt seine E-Mail-Adresse per Double-Opt-in. Das Exposé enthält dann den Preis und Status zum Zeitpunkt des Abrufs, den Grundriss und die wesentlichen Projektinformationen.\n\nDas hat drei Vorteile:\n\n- Die Unterlagen sind beim Versand aktuell.\n- Sie wissen, welche Wohnung den Interessenten interessiert, und können gezielt nachfassen.\n- Die Einwilligung ist dokumentiert, was für die spätere Kommunikation datenschutzrechtlich relevant ist.\n\nWie ein solches Exposé aufgebaut sein sollte, lesen Sie im Beitrag [Exposé im Neubau erstellen](/blog/expose-neubau-erstellen). Die Funktionsweise eines automatisch erzeugten Exposés je Wohnung zeigt die Seite [PDF-Exposé](/funktionen/pdf-expose)."
+    },
+    {
+      "type": "text",
+      "heading": "Preisliste für Makler und Vertriebspartner",
+      "body": "Arbeiten mehrere Makler oder ein externer Vertrieb mit, wird die PDF-Preisliste zum Risiko. Jeder Partner hat seinen eigenen Stand, und zwei Partner können unabhängig voneinander dieselbe Wohnung zusagen. Solche Doppelreservierungen kosten Vertrauen bei Käufern und Partnern.\n\nEine gemeinsame Live-Verfügbarkeit löst das Problem nicht automatisch, schafft aber die Voraussetzung. Entscheidend sind die Regeln dahinter:\n\n- Partner sehen denselben Status wie das interne Team, idealerweise mit eigenem Zugang und eigener Rolle.\n- Reservierungen werden nur über einen definierten Weg angelegt, nicht per Zuruf.\n- Anfragen, die über Partnerlinks eingehen, sind erkennbar, etwa über eigene Kampagnenparameter oder QR-Codes.\n\nGerade für Maklerhäuser, die mehrere Projekte parallel betreuen, lohnt sich eine einheitliche Lösung. Hinweise zur Zusammenarbeit zwischen Bauträger und Makler finden Sie im Beitrag [Makler im Neubauvertrieb](/blog/makler-neubauvertrieb-zusammenarbeit) sowie auf der Seite für [Immobilienmakler](/branchen/immobilienmakler)."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Excel bleibt trotzdem wichtig",
+      "body": "Banken, Steuerberater und interne Controller arbeiten weiterhin mit Tabellen. Eine Live-Verfügbarkeit ersetzt die öffentliche PDF-Preisliste, nicht die interne Auswertung. Achten Sie darauf, dass sich die Preisliste jederzeit als CSV oder Excel exportieren lässt, damit Berichte an die Bank aus derselben Quelle stammen wie die Webseite."
+    },
+    {
+      "type": "steps",
+      "heading": "Umstieg von der PDF-Preisliste in einer Woche",
+      "intro": "Der Wechsel ist weniger ein technisches als ein organisatorisches Projekt. Diese Reihenfolge hat sich bewährt.",
+      "items": [
+        {
+          "title": "Datenbasis bereinigen",
+          "text": "Führen Sie alle Wohnungen mit eindeutiger Nummer, Fläche, Zimmern, Etage, Preis und aktuellem Status in einer Tabelle zusammen. Klären Sie Widersprüche zwischen Excel, CRM und letzter PDF-Fassung."
+        },
+        {
+          "title": "Statusregeln festlegen",
+          "text": "Definieren Sie, was „reserviert“ bedeutet, wer den Status setzen darf und wann er zurückgenommen wird. Schreiben Sie das in zwei, drei Sätzen auf und teilen Sie es mit dem Team und den Partnern."
+        },
+        {
+          "title": "Grundrisse und Visualisierung zuordnen",
+          "text": "Ordnen Sie jeder Wohnung ihren Grundriss und ihre Lage im Gebäude zu. Wenn 3D-Modelle oder Renderings vorliegen, werden sie mit den Wohnungen verknüpft."
+        },
+        {
+          "title": "Live-Verfügbarkeit einbinden",
+          "text": "Binden Sie die Verfügbarkeit auf der Projektwebseite ein, etwa per iframe oder unter eigener Domain. Testen Sie Filter, Anfrage und Exposé-Abruf auf Smartphone und Desktop."
+        },
+        {
+          "title": "Partner und Team umstellen",
+          "text": "Geben Sie Maklern und Vertriebspartnern ihre Zugänge und kündigen Sie an, ab welchem Tag keine PDF-Listen mehr verschickt werden."
+        },
+        {
+          "title": "Alte Fassungen einsammeln",
+          "text": "Ersetzen Sie verlinkte PDFs auf Webseite und Portalen durch den Link zur Live-Verfügbarkeit. In Antworten auf Anfragen verweisen Sie künftig auf die Wohnung statt auf eine Datei."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste: Ist Ihre Preisliste bereit für die Ablösung?",
+      "items": [
+        "Jede Wohnung hat eine eindeutige WE-Nummer, die überall gleich verwendet wird.",
+        "Es gibt genau eine Person oder Rolle, die Preise freigibt.",
+        "Statuswerte sind definiert und dem Team bekannt.",
+        "Grundrisse liegen je Wohnung als Datei vor.",
+        "Es ist entschieden, ob Preise öffentlich oder erst im Exposé erscheinen.",
+        "Makler und Partner sind über die Umstellung informiert.",
+        "Ein Export als CSV oder Excel für Bank und Controlling ist möglich.",
+        "Verlinkte PDF-Dateien auf Webseite und Portalen sind erfasst und werden ersetzt."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Welche Rolle die Preisliste im Neubau künftig noch spielt",
+      "body": "Die Preisliste verschwindet nicht, sie ändert ihre Form. Für Notartermine, Bankberichte oder interne Freigaben bleibt eine tabellarische Übersicht sinnvoll. Für Interessenten und Partner ist sie als statisches Dokument dagegen überholt.\n\nWer die Live-Verfügbarkeit mit Merkliste, Suchagent und Preis-Alarm kombiniert, gewinnt außerdem eine Möglichkeit, mit Interessenten in Kontakt zu bleiben, deren Wunschwohnung gerade nicht frei ist. Wird eine Reservierung storniert oder ein Preis angepasst, erhalten sie eine Nachricht, statt die Liste erneut anfordern zu müssen. Mehr dazu im Beitrag [Suchagent im Neubau](/blog/suchagent-neubau-nachruecker).\n\nEinen Überblick, wie sich die einzelnen Schritte vom ersten Interessenten bis zur Reservierung digital abbilden lassen, gibt die Seite [Neubauvertrieb](/use-cases/neubauvertrieb). flatplan.de bildet genau diesen Ablauf ab: Status einmal im Dashboard ändern, dann zeigen Fassade, Wohnungsliste und Exposé denselben Stand."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Muss ich die Preisliste im Neubau öffentlich zeigen?",
+      "a": "Nein. Viele Bauträger zeigen öffentlich nur den Status frei, reserviert oder verkauft und geben den Preis erst im Exposé nach Anfrage heraus. Wichtig ist, dass beide Angaben aus derselben Datenquelle stammen."
+    },
+    {
+      "q": "Wie oft sollte eine Verfügbarkeitsliste aktualisiert werden?",
+      "a": "Bei jeder Statusänderung. Eine Live-Verfügbarkeit hat genau diesen Vorteil: Die Änderung wird einmal eingetragen und ist sofort überall sichtbar, statt in festen Abständen neu exportiert zu werden."
+    },
+    {
+      "q": "Was mache ich mit Interessenten, die ausdrücklich ein PDF wollen?",
+      "a": "Bieten Sie ein Exposé je Wohnung als PDF an, das beim Abruf mit aktuellem Preis und Status erzeugt wird. So erhält der Interessent sein Dokument, ohne dass eine veraltete Gesamtliste im Umlauf ist."
+    },
+    {
+      "q": "Wie verhindere ich Doppelreservierungen mit mehreren Maklern?",
+      "a": "Durch einen gemeinsamen, live gepflegten Status und eine klare Regel, über welchen Weg Reservierungen angelegt werden. Zugänge mit Rollen und ein Änderungsprotokoll machen nachvollziehbar, wer wann was geändert hat."
+    },
+    {
+      "q": "Braucht die Bank weiterhin eine Preisliste?",
+      "a": "In der Regel ja, häufig als Tabelle mit Verkaufsstand. Diese sollte als CSV oder Excel aus derselben Quelle exportiert werden wie die öffentliche Verfügbarkeit, damit keine abweichenden Zahlen entstehen."
+    }
+  ],
+  "related": [
+    "reservierung-neubauwohnung-ablauf",
+    "expose-neubau-erstellen",
+    "suchagent-neubau-nachruecker"
+  ],
+  "cta": {
+    "title": "Preisliste durch Live-Verfügbarkeit ersetzen",
+    "text": "Sehen Sie in der Demo, wie Status, Grundriss und Exposé aus einer Quelle zusammenspielen, auf der Fassade und in der Wohnungsliste."
+  }
+}

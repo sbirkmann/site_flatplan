@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 import { produktNav, wissenNav, zielgruppenNav } from "@/lib/nav";
 
 const groups = [
-  { title: "Produkt", links: [...produktNav.items, { href: "/preise", label: "Preise" }] },
+  { title: "Produkt", links: [...produktNav.items, { href: "/features", label: "Alle Funktionen" }, { href: "/preise", label: "Preise" }] },
   {
     title: "Für wen",
     links: [...zielgruppenNav.items, { href: "/use-cases/neubauvertrieb", label: "Ablauf" }, { href: "/referenzen", label: "Referenzen" }],

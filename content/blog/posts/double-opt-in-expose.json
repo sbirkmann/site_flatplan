@@ -1,0 +1,219 @@
+{
+  "slug": "double-opt-in-expose",
+  "title": "Double-Opt-in beim Exposé: Rechtssicher und trotzdem schnell",
+  "seoTitle": "Double-Opt-in beim Exposé: Ablauf, Nachweis, Fehler",
+  "description": "Double-Opt-in beim Exposé: wie der Ablauf funktioniert, wie Sie die Bestätigungsquote verbessern und Einwilligungen sauber nachweisen. Mit Checkliste.",
+  "date": "2026-05-06",
+  "category": "Recht",
+  "keyword": "double opt in exposé",
+  "keywords": [
+    "double opt in",
+    "exposé versand dsgvo",
+    "einwilligung makler",
+    "bestätigungsmail",
+    "einwilligung nachweisen",
+    "exposé anfordern"
+  ],
+  "image": "double-opt-in-expose.webp",
+  "imageAlt": "Smartphone mit leuchtendem Bildschirm auf einem Tisch neben einem ausgedruckten Grundriss in gemütlicher Abendstimmung",
+  "intro": "Double-Opt-in beim Exposé bedeutet: Ein Interessent gibt seine E-Mail-Adresse ein, erhält eine Bestätigungsmail und bekommt das Exposé erst, nachdem er auf den Link darin geklickt hat. Was zunächst nach einer zusätzlichen Hürde klingt, ist im Neubauvertrieb einer der saubersten Wege, Kontakte rechtssicher und mit verlässlichen Adressen aufzubauen.\n\nDieser Beitrag erklärt, was Double-Opt-in genau ist, warum es sich gerade beim Exposé-Versand lohnt, wie der Ablauf in drei Schritten aussieht und wie Sie verhindern, dass Interessenten auf halbem Weg abspringen. Außerdem geht es um die Frage, was Sie protokollieren sollten, damit Sie eine Einwilligung später nachweisen können, und um die häufigsten Fehler aus der Praxis.\n\nDer Text richtet sich an Bauträger, Projektentwickler und Makler. Er gibt einen sachlichen Überblick und ersetzt keine Rechtsberatung.",
+  "takeaways": [
+    "Double-Opt-in bestätigt, dass die E-Mail-Adresse tatsächlich der Person gehört, die das Exposé angefordert hat.",
+    "Die Einwilligung muss nachweisbar sein (Art. 7 Abs. 1 DSGVO); das Protokoll aus Anmeldung und Bestätigung ist der Kern dieses Nachweises.",
+    "Exposé-Versand und spätere Werbung sind getrennte Zwecke und brauchen getrennte, klare Einwilligungen.",
+    "Eine schnelle, klar formulierte Bestätigungsmail entscheidet über die Bestätigungsquote.",
+    "Bestätigte Exposé-Abrufe sind für den Vertrieb ein verlässliches Signal für echtes Interesse."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was Double-Opt-in ist",
+      "body": "Beim **Single-Opt-in** trägt jemand seine E-Mail-Adresse in ein Formular ein und erhält sofort Inhalte oder wird in einen Verteiler aufgenommen. Ob die Adresse wirklich ihm gehört, prüft niemand. Beim **Double-Opt-in** folgt ein zweiter Schritt: Eine automatische E-Mail an die angegebene Adresse enthält einen Bestätigungslink. Erst der Klick darauf löst die eigentliche Leistung aus.\n\nDas Verfahren hat sich in Deutschland vor allem bei Newslettern etabliert. Die Rechtsprechung hat wiederholt betont, dass Werbetreibende die Einwilligung des Empfängers nachweisen müssen, und das Double-Opt-in-Verfahren gilt in der Praxis als gängiges Mittel dafür. Die DSGVO verlangt in Art. 7 Abs. 1, dass der Verantwortliche nachweisen kann, dass eine Einwilligung vorliegt.\n\nFür den Exposé-Versand ist die Lage etwas anders als beim Newsletter, denn das Exposé wird auf ausdrücklichen Wunsch des Interessenten geschickt. Trotzdem bringt Double-Opt-in hier einen klaren Mehrwert, wie der nächste Abschnitt zeigt."
+    },
+    {
+      "type": "text",
+      "heading": "Warum Double-Opt-in beim Exposé sinnvoll ist",
+      "body": "Ein Exposé zu einer Neubauwohnung enthält Preis, Grundriss, Lage und Ausstattung. Wer es anfordert, zeigt konkretes Interesse an einer bestimmten Einheit. Genau diese Kontakte möchte der Vertrieb später erreichen, etwa mit einem Terminangebot oder wenn sich der Status der Wohnung ändert.\n\nOhne Bestätigung landen im Formular aber auch Tippfehler, Wegwerfadressen und gelegentlich fremde Adressen. Wer an solche Adressen weitere Nachrichten schickt, riskiert Beschwerden und im ungünstigen Fall Abmahnungen. Mit Double-Opt-in wissen Sie, dass die Adresse erreichbar ist und dass die Person, der sie gehört, das Exposé haben wollte.\n\nDazu kommt ein Vertriebsvorteil. Eine bestätigte Anforderung ist ein deutlich stärkeres Signal als ein bloßer Seitenaufruf. Wer sich die Mühe macht, den Link zu klicken, beschäftigt sich ernsthaft mit der Wohnung. Diese Kontakte lassen sich gezielt priorisieren."
+    },
+    {
+      "type": "compare",
+      "heading": "Single-Opt-in und Double-Opt-in im Vergleich",
+      "left": {
+        "title": "Exposé sofort per Formular",
+        "items": [
+          "Falsche oder fremde Adressen landen im Verteiler",
+          "Kein belastbarer Nachweis, wer das Exposé angefordert hat",
+          "PDF wird weitergeleitet, Preisstand unklar",
+          "Vertrieb kann echte und zufällige Anfragen kaum unterscheiden",
+          "Spätere Werbemails rechtlich riskant"
+        ]
+      },
+      "right": {
+        "title": "Exposé nach Double-Opt-in",
+        "items": [
+          "Nur bestätigte, erreichbare Adressen",
+          "Zeitpunkt von Anmeldung und Bestätigung protokolliert",
+          "Exposé mit aktuellem Preis und Status zum Abrufzeitpunkt",
+          "Bestätigte Abrufe als klares Kaufsignal",
+          "Saubere Grundlage für weitere Kontaktaufnahme mit Einwilligung"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "heading": "Der Double-Opt-in-Ablauf in drei Schritten",
+      "intro": "Ein gut gebauter Ablauf dauert für den Interessenten weniger als eine Minute.",
+      "items": [
+        {
+          "title": "Anforderung im Formular",
+          "text": "Der Interessent wählt eine Wohnung und gibt seine E-Mail-Adresse ein, optional Name und Telefonnummer. Ein kurzer Hinweis erklärt, dass gleich eine Bestätigungsmail kommt. Getrennte, nicht vorausgewählte Kästchen regeln, ob er zusätzlich über weitere Angebote informiert werden möchte."
+        },
+        {
+          "title": "Bestätigungsmail",
+          "text": "Innerhalb von Sekunden geht eine E-Mail mit klarem Betreff und einem gut sichtbaren Bestätigungsknopf an die Adresse. Die Mail nennt die Wohnung, für die das Exposé angefordert wurde, und enthält keine Werbung."
+        },
+        {
+          "title": "Exposé nach Klick",
+          "text": "Nach dem Klick erhält der Interessent das Exposé direkt im Browser und per E-Mail. Das System speichert die Bestätigung mit Zeitstempel und übergibt die Anfrage samt Wohnungsnummer an den Vertrieb."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Die Bestätigungsmail ist keine Werbemail",
+      "body": "In die Bestätigungsmail gehören nur der Bestätigungslink und die nötigen Informationen. Werbliche Inhalte, Newsletter-Teaser oder Angebote anderer Projekte haben dort nichts zu suchen, weil zu diesem Zeitpunkt noch keine bestätigte Einwilligung vorliegt."
+    },
+    {
+      "type": "text",
+      "heading": "Bestätigungsquote verbessern",
+      "body": "Die größte Sorge beim Double-Opt-in ist, dass Interessenten die Bestätigungsmail nicht öffnen. Viele Gründe dafür lassen sich mit einfachen Mitteln beheben. Der wichtigste Faktor ist Geschwindigkeit: Kommt die Mail nach Sekunden, ist der Interessent noch im Thema. Kommt sie nach Minuten, hat er das Fenster längst geschlossen.\n\nEbenso wichtig ist, dass die Mail sofort als das erkennbar ist, worauf der Interessent wartet. Ein Betreff wie „Bitte bestätigen: Ihr Exposé für Wohnung 2.04“ ist klarer als „Ihre Anmeldung“. Der Absendername sollte den Projektnamen enthalten, nicht eine anonyme Systemadresse.\n\nAuf der Seite nach dem Absenden sollte stehen, was jetzt passiert: Mail prüfen, gegebenenfalls im Spam-Ordner nachsehen, Link klicken. Ein Knopf zum erneuten Versenden hilft, wenn die Mail nicht ankommt. Technisch tragen ein sauber eingerichteter Versand mit SPF, DKIM und DMARC dazu bei, dass die Mail nicht im Spam landet.\n\nUnterschätzt wird oft die Gestaltung auf dem Smartphone. Viele Exposé-Anforderungen kommen von Interessenten, die gerade unterwegs sind, etwa nach dem Scannen eines QR-Codes am Bauzaun. Die Bestätigungsmail muss deshalb auf kleinen Bildschirmen sauber dargestellt werden, und der Knopf muss groß genug sein, um ihn mit dem Daumen zu treffen. Testen Sie den Ablauf mit den gängigen Mail-Apps, bevor das Projekt online geht."
+    },
+    {
+      "type": "list",
+      "heading": "Stellschrauben für eine hohe Bestätigungsquote",
+      "intro": "Diese Punkte haben den größten Einfluss darauf, ob der Bestätigungslink geklickt wird.",
+      "ordered": false,
+      "items": [
+        "Versand innerhalb weniger Sekunden nach dem Absenden",
+        "Betreff mit Projektname und Wohnungsnummer",
+        "Absendername mit Projekt oder Bauträger, keine „noreply“-Anmutung",
+        "Ein einziger, großer Bestätigungsknopf, auf dem Smartphone gut tippbar",
+        "Hinweisseite nach dem Absenden mit klarer Anleitung und Spam-Hinweis",
+        "Möglichkeit, die Mail erneut anzufordern",
+        "Formular mit möglichst wenigen Pflichtfeldern",
+        "Sauber konfigurierter E-Mail-Versand (SPF, DKIM, DMARC)"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Exposé-Versand nach DSGVO: Nachweis und Protokollierung",
+      "body": "Für den Nachweis einer Einwilligung reicht es nicht, nur die E-Mail-Adresse zu speichern. Sie sollten belegen können, wann die Anforderung einging, wann sie bestätigt wurde, welcher Wortlaut der Einwilligung zu diesem Zeitpunkt galt und wofür genau eingewilligt wurde.\n\nBewährt hat sich ein Protokoll mit Zeitstempel der Anmeldung, Zeitstempel der Bestätigung, angeforderter Wohnung, Version des Einwilligungstextes und gewählten Optionen, etwa ob zusätzlich ein Suchagent oder Newsletter gewünscht war. Ob und in welcher Form technische Daten wie die IP-Adresse gespeichert werden, ist eine Abwägung zwischen Nachweiszweck und Datensparsamkeit, die Sie mit Ihrem Datenschutzbeauftragten treffen sollten.\n\nWichtig ist auch das Gegenstück: Ein Widerruf muss so einfach sein wie die Einwilligung (Art. 7 Abs. 3 DSGVO). Jede weitere Mail an den Interessenten sollte einen Abmeldelink enthalten, und der Widerruf sollte ebenfalls protokolliert werden."
+    },
+    {
+      "type": "table",
+      "heading": "Was ein Einwilligungsprotokoll enthalten sollte",
+      "intro": "Die Tabelle zeigt typische Felder und ihren Zweck.",
+      "columns": [
+        "Feld",
+        "Zweck"
+      ],
+      "rows": [
+        [
+          "E-Mail-Adresse",
+          "Zuordnung zur Person"
+        ],
+        [
+          "Zeitpunkt der Anforderung",
+          "Beginn des Vorgangs belegen"
+        ],
+        [
+          "Zeitpunkt der Bestätigung",
+          "Kern des Double-Opt-in-Nachweises"
+        ],
+        [
+          "Angeforderte Wohnung",
+          "Zweck und Kontext der Anfrage"
+        ],
+        [
+          "Version des Einwilligungstextes",
+          "Belegen, welcher Wortlaut galt"
+        ],
+        [
+          "Gewählte Zusatzoptionen",
+          "Getrennte Einwilligungen nachvollziehen"
+        ],
+        [
+          "Widerruf mit Zeitpunkt",
+          "Ende der Einwilligung dokumentieren"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Einwilligung für Makler und Bauträger: Zwecke sauber trennen",
+      "body": "Ein häufiger Denkfehler ist, mit der Exposé-Anforderung gleich alles abzudecken. Rechtlich sind aber verschiedene Zwecke zu unterscheiden. Das Exposé zur angefragten Wohnung zu schicken und den Interessenten zu dieser Anfrage zu kontaktieren, folgt aus seiner Anfrage selbst. Ihn später über andere Projekte zu informieren, ist Werbung und braucht eine eigene Einwilligung.\n\nIm Formular heißt das: ein Pflichtfeld für die E-Mail-Adresse, ein klarer Hinweis auf den Zweck und optional ein separates, nicht vorausgewähltes Kästchen für weitere Informationen. Wer beides in einem Kästchen bündelt oder das Exposé nur gegen Newsletter-Anmeldung herausgibt, schafft Angriffsfläche, weil das Kopplungsverbot nach Art. 7 Abs. 4 DSGVO zu beachten ist.\n\nFür Makler gilt zusätzlich: Wer Exposés mit Provisionshinweis verschickt, sollte die Anforderung auch für den Nachweis des Maklervertrags sauber dokumentieren. Das Double-Opt-in-Protokoll leistet dafür nebenbei gute Dienste."
+    },
+    {
+      "type": "checklist",
+      "heading": "Häufige Fehler beim Double-Opt-in vermeiden",
+      "items": [
+        "Bestätigungsmail kommt verzögert oder landet im Spam",
+        "Werbung oder Newsletter-Inhalte in der Bestätigungsmail",
+        "Vorausgewählte Kästchen für Werbung",
+        "Exposé nur gegen Newsletter-Anmeldung (Kopplung)",
+        "Kein Protokoll mit Zeitstempeln und Textversion",
+        "Unbestätigte Adressen werden trotzdem angeschrieben",
+        "Kein einfacher Widerruf in Folgemails",
+        "Exposé als veraltetes PDF statt mit aktuellem Preis und Status"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Double-Opt-in für Warteliste, Suchagent und Preis-Alarm",
+      "body": "Das gleiche Prinzip gilt für alle Funktionen, bei denen Interessenten später automatisch E-Mails erhalten. Wer sich auf die Warteliste eines Projekts setzt, einen Suchagenten für bestimmte Wohnungstypen anlegt oder einen Preis-Alarm für eine Einheit aktiviert, erwartet Benachrichtigungen über Wochen oder Monate. Hier ist die Bestätigung der Adresse noch wichtiger als beim einmaligen Exposé, weil wiederholt Nachrichten verschickt werden.\n\nPraktisch ist es, alle diese Wege über denselben Bestätigungsablauf zu führen. Der Interessent bestätigt einmal, und das Protokoll hält fest, wofür. Fordert er später ein weiteres Exposé an, muss er nicht jedes Mal neu bestätigen, solange die Adresse bereits verifiziert ist und der neue Zweck vom ursprünglichen Einverständnis gedeckt ist. Ob das so ist, hängt vom Wortlaut ab, den Sie bei der ersten Anmeldung verwendet haben.\n\nFormulieren Sie Einwilligungstexte deshalb von Anfang an präzise und verständlich. Ein Satz wie „Ich möchte per E-Mail informiert werden, wenn eine Wohnung mit meinen Suchkriterien in diesem Projekt frei wird“ ist klarer als eine allgemeine Formulierung über „Informationen zu Immobilienangeboten“. Klare Texte erhöhen auch die Bereitschaft, überhaupt zuzustimmen."
+    },
+    {
+      "type": "text",
+      "heading": "Bestätigte Exposé-Abrufe im Vertrieb nutzen",
+      "body": "Ein sauber aufgesetzter Double-Opt-in ist nicht nur Pflichterfüllung, sondern liefert gute Vertriebsdaten. Wenn jede bestätigte Anforderung die Wohnungsnummer trägt, sieht der Vertrieb auf einen Blick, wer sich für welche Einheit interessiert, und kann zuerst die Interessenten anrufen, die mehrere Exposés einer Wohnung oder eines Typs angefordert haben.\n\nflatplan.de versendet das Exposé je Wohnung nach Double-Opt-in, mit aktuellem Preis und Status, und übergibt die Anfrage mit Wohnungsnummer an das Dashboard oder auf Wunsch an ein CRM. Details finden Sie beim [Exposé-Generator](/funktionen/pdf-expose) und bei der [Lead-Generierung](/funktionen/lead-generierung). Was in ein gutes Neubau-Exposé gehört, beschreibt der Beitrag [Exposé für Neubauwohnungen erstellen](/blog/expose-neubau-erstellen)."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Keine Rechtsberatung",
+      "body": "Dieser Beitrag gibt einen allgemeinen Überblick zum Double-Opt-in beim Exposé. Für die konkrete Gestaltung von Formularen, Einwilligungstexten und Protokollen ziehen Sie bitte Ihren Datenschutzbeauftragten oder eine Kanzlei hinzu. Den Text der DSGVO finden Sie unter [dsgvo-gesetz.de](https://dsgvo-gesetz.de)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ist Double-Opt-in beim Exposé Pflicht?",
+      "a": "Eine ausdrückliche gesetzliche Pflicht für den Exposé-Versand gibt es nicht. Double-Opt-in ist aber ein bewährtes Mittel, um Adressen zu prüfen und Einwilligungen für weitere Kontaktaufnahmen nachweisen zu können."
+    },
+    {
+      "q": "Verliere ich durch Double-Opt-in Interessenten?",
+      "a": "Einige Interessenten bestätigen nicht. Wer aber nicht bestätigt, hätte oft eine falsche Adresse angegeben oder nur flüchtiges Interesse gehabt. Schneller Versand und ein klarer Betreff halten die Abbrüche gering."
+    },
+    {
+      "q": "Darf ich nach dem Exposé weitere Angebote schicken?",
+      "a": "Nur wenn der Interessent dafür separat eingewilligt hat. Die Exposé-Anforderung allein deckt Werbung für andere Projekte nicht ab."
+    },
+    {
+      "q": "Wie lange bleibt der Bestätigungslink gültig?",
+      "a": "Üblich sind einige Tage. Danach sollte die unbestätigte Anforderung gelöscht werden, damit keine Daten ohne Zweck gespeichert bleiben."
+    },
+    {
+      "q": "Was gehört in die Bestätigungsmail?",
+      "a": "Betreff mit Projekt und Wohnung, ein kurzer Satz zum Zweck, ein gut sichtbarer Bestätigungsknopf und ein Hinweis, was zu tun ist, falls man nichts angefordert hat. Keine Werbung."
+    }
+  ],
+  "related": [
+    "expose-neubau-erstellen",
+    "dsgvo-immobilienmarketing",
+    "warteliste-launch-strategie"
+  ],
+  "cta": {
+    "title": "Exposé nach Double-Opt-in, automatisch aktuell",
+    "text": "Mit flatplan.de fordern Interessenten das Exposé direkt an der Wohnung an. Nach der Bestätigung erhalten sie aktuellen Preis und Status, Ihr Vertrieb die Anfrage mit Wohnungsnummer."
+  }
+}

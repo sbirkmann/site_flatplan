@@ -1,0 +1,240 @@
+{
+  "slug": "ki-immobilienvertrieb-mcp",
+  "title": "KI im Immobilienvertrieb: Was MCP und Assistenten im Neubau leisten",
+  "seoTitle": "KI im Immobilienvertrieb: MCP und Assistenten im Neubau",
+  "description": "KI im Immobilienvertrieb nüchtern betrachtet: sinnvolle Einsätze im Neubau, was MCP ist, warum strukturierte Projektdaten zählen, Grenzen und Datenschutz.",
+  "date": "2026-06-03",
+  "category": "Technik",
+  "keyword": "ki immobilienvertrieb",
+  "keywords": [
+    "ki makler",
+    "mcp immobilien",
+    "ki bauträger",
+    "chatgpt immobilien",
+    "model context protocol",
+    "ki assistent vertrieb"
+  ],
+  "image": "ki-immobilienvertrieb-mcp.webp",
+  "imageAlt": "Modernes, schlichtes Büro in der Abenddämmerung mit leuchtendem Monitor und Blick auf neue Wohntürme in der Stadt",
+  "intro": "KI im Immobilienvertrieb ist inzwischen mehr als ein Textgenerator für Exposés. Sprachmodelle können Anfragen zusammenfassen, Antworten vorbereiten, Daten aus mehreren Systemen abfragen und Routinearbeiten anstoßen. Für Bauträger und Makler im Neubau stellt sich deshalb nicht mehr die Frage, ob KI etwas kann, sondern wo sie verlässlich hilft und wo sie Risiken schafft.\n\nDieser Artikel ordnet die Möglichkeiten nüchtern ein. Er erklärt, was das Model Context Protocol (MCP) ist und warum es für die Anbindung an Vertriebssysteme wichtig wird, warum strukturierte Projektdaten die eigentliche Voraussetzung sind, welche Grenzen bei Haftung und Datenschutz gelten und wie ein vernünftiger Einstieg aussieht.",
+  "takeaways": [
+    "KI hilft im Neubauvertrieb vor allem bei Texten, Zusammenfassungen und dem Vorbereiten von Antworten. Entscheidungen und verbindliche Zusagen bleiben beim Menschen.",
+    "MCP ist ein offener Standard, über den KI-Assistenten mit externen Systemen sprechen können, etwa um Daten abzufragen oder Aktionen auszulösen.",
+    "Ohne strukturierte, aktuelle Projektdaten liefert jede KI unzuverlässige Antworten. Live-Status, Preise und Wohnungsdaten in einer sauberen Quelle sind die Voraussetzung.",
+    "Bei Kundenkommunikation gelten Haftungs- und Datenschutzfragen. Personenbezogene Daten gehören nur in Dienste mit geklärter Rechtsgrundlage und AV-Vertrag.",
+    "Ein guter Einstieg sind interne Aufgaben mit menschlicher Kontrolle, nicht ein vollautomatischer Chatbot für Käufer."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wo KI im Neubauvertrieb heute sinnvoll ist",
+      "body": "Die stärksten Einsatzfelder sind die, in denen Sprache verarbeitet wird und ein Mensch das Ergebnis prüft. Im Neubauvertrieb gibt es davon viele.\n\n**Texte:** Wohnungsbeschreibungen, Lagebeschreibungen, Newsletter an die Warteliste, Social-Media-Beiträge zum Baufortschritt. Ein Sprachmodell erstellt einen Entwurf, die Vertriebsleitung korrigiert Fakten und Ton. Das spart Zeit, vor allem bei vielen ähnlichen Einheiten.\n\n**Zusammenfassungen:** Nach einem Wochenende mit vielen Anfragen kann ein Assistent sie nach Wohnungstyp, Dringlichkeit und Rückfragebedarf ordnen. Das ersetzt nicht das Lesen, beschleunigt aber die Priorisierung.\n\n**Antwortentwürfe:** Wiederkehrende Fragen zu Ausstattung, Fertigstellungstermin, Stellplätzen oder Ratenplan lassen sich mit Entwürfen beantworten, die auf freigegebenen Projektinformationen beruhen.\n\n**Dokumente durchsuchen:** Baubeschreibung, Teilungserklärung und Ausstattungsliste sind lange Dokumente. Ein Assistent findet die relevante Stelle schneller, etwa zur Frage, welcher Bodenbelag im Bad vorgesehen ist. Die Antwort sollte immer mit der Fundstelle geprüft werden.\n\n**Auswertungen:** Fragen wie „Welche Drei-Zimmer-Wohnungen sind noch frei und wie viele Anfragen gab es dazu?“ lassen sich in natürlicher Sprache stellen, wenn der Assistent Zugriff auf die Daten hat. Genau hier kommt MCP ins Spiel."
+    },
+    {
+      "type": "cards",
+      "heading": "KI für Bauträger und Makler: Einsatzfelder im Überblick",
+      "items": [
+        {
+          "title": "Exposé- und Wohnungstexte",
+          "text": "Entwürfe für viele Einheiten auf Basis von Grundrissdaten, mit menschlicher Endkontrolle."
+        },
+        {
+          "title": "Anfragen sortieren",
+          "text": "Zusammenfassen, nach Wohnungstyp und Dringlichkeit gruppieren, Rückfragen markieren."
+        },
+        {
+          "title": "Antwortentwürfe",
+          "text": "Vorschläge für Standardfragen, gestützt auf freigegebene Projektinformationen."
+        },
+        {
+          "title": "Dokumentensuche",
+          "text": "Schnelles Finden von Stellen in Baubeschreibung oder Ausstattungsliste, mit Quellenangabe."
+        },
+        {
+          "title": "Datenabfragen",
+          "text": "Verfügbarkeit, Preise und Anfragezahlen in natürlicher Sprache abfragen, sofern eine Anbindung besteht."
+        },
+        {
+          "title": "Berichte vorbereiten",
+          "text": "Wochenberichte für Geschäftsführung oder Bank aus vorhandenen Kennzahlen als Entwurf."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was MCP (Model Context Protocol) ist",
+      "body": "Das Model Context Protocol ist ein offener Standard, den Anthropic Ende 2024 veröffentlicht hat und der seither von mehreren KI-Anbietern und Werkzeugen unterstützt wird. Er beschreibt, wie ein KI-Assistent mit externen Systemen kommuniziert. Man kann es sich als einheitlichen Stecker vorstellen: Statt für jedes System eine eigene Anbindung zu bauen, stellt ein System einen MCP-Server bereit, und jeder kompatible Assistent kann ihn nutzen.\n\nEin MCP-Server bietet dem Assistenten sogenannte Werkzeuge an, zum Beispiel „Liste freie Wohnungen“, „Zeige Anfragen der letzten sieben Tage“ oder „Setze Status einer Einheit“. Der Assistent entscheidet anhand der Frage des Nutzers, welches Werkzeug er aufruft, und erhält strukturierte Daten zurück. Daraus formuliert er seine Antwort.\n\nFür den Immobilienvertrieb bedeutet das: Ein Vertriebsleiter könnte in einem KI-Assistenten fragen, welche Einheiten im Haus B noch frei sind und welche davon in der letzten Woche angefragt wurden. Der Assistent holt die Daten aus dem angebundenen System, statt sie zu raten. Ob schreibende Aktionen wie Statusänderungen erlaubt sind, legt der Betreiber des MCP-Servers fest, idealerweise mit denselben Rechten, die der Nutzer auch im System selbst hat."
+    },
+    {
+      "type": "compare",
+      "heading": "ChatGPT und Co. im Immobilienbereich: mit und ohne Datenanbindung",
+      "left": {
+        "title": "Assistent ohne Anbindung",
+        "items": [
+          "Kennt nur, was in den Chat kopiert wird",
+          "Preise und Status sind schnell veraltet",
+          "Gefahr erfundener Angaben („Halluzinationen“)",
+          "Daten werden manuell hin und her kopiert",
+          "Keine Nachvollziehbarkeit, woher eine Angabe stammt"
+        ]
+      },
+      "right": {
+        "title": "Assistent mit MCP oder API-Anbindung",
+        "items": [
+          "Fragt Live-Daten aus der Quelle ab",
+          "Status und Preise entsprechen dem aktuellen Stand",
+          "Antworten stützen sich auf abgerufene Daten",
+          "Rechte des Nutzers gelten auch für den Assistenten",
+          "Aktionen lassen sich protokollieren"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Strukturierte Projektdaten als Voraussetzung",
+      "body": "Die Qualität jeder KI-Antwort hängt an der Qualität der Daten, auf die sie zugreift. Im Neubau liegen diese Daten oft verstreut: Preise in einer Excel-Datei, Status im Kopf des Vertriebsleiters, Grundrisse als PDF, Ausstattung in der Baubeschreibung, Anfragen im Postfach. Ein Assistent kann daraus keine verlässlichen Antworten bauen.\n\nVoraussetzung ist deshalb eine zentrale, strukturierte Quelle für jede Einheit: Wohnungsnummer, Haus, Etage, Zimmer, Fläche, Preis, Status, Ausrichtung, Grundriss und zugehörige Anfragen. Wer diese Daten ohnehin für einen Wohnungsfinder pflegt, hat die wichtigste Vorarbeit bereits erledigt.\n\nDarüber hinaus braucht es eine technische Schnittstelle. Das kann ein MCP-Server sein, eine REST-API (eine standardisierte Web-Schnittstelle, über die Programme Daten abfragen) oder ein Export in einem Standardformat wie OpenImmo. flatplan.de bietet eine lesende REST-API, Webhooks bei neuen Ereignissen, einen OpenImmo-Export und Preislisten als CSV oder Excel. Über solche Wege lassen sich Projektdaten auch an KI-Werkzeuge anbinden. Mehr zu den Schnittstellen unter [Integrationen](/funktionen/integrationen) und im Artikel zur [OpenImmo-Schnittstelle](/blog/openimmo-schnittstelle-erklaert)."
+    },
+    {
+      "type": "table",
+      "heading": "Welche Projektdaten eine KI im Immobilienvertrieb braucht",
+      "intro": "Diese Übersicht zeigt, welche Daten für welche Aufgabe nötig sind und wie aktuell sie sein müssen.",
+      "columns": [
+        "Aufgabe",
+        "Benötigte Daten",
+        "Aktualität"
+      ],
+      "rows": [
+        [
+          "Wohnungstexte schreiben",
+          "Zimmer, Fläche, Etage, Ausrichtung, Ausstattung",
+          "Einmalig, bei Planänderung"
+        ],
+        [
+          "Verfügbarkeit beantworten",
+          "Status je Einheit",
+          "Live"
+        ],
+        [
+          "Preisauskunft",
+          "Aktuelle Preisliste",
+          "Live"
+        ],
+        [
+          "Anfragen zusammenfassen",
+          "Anfragen mit Wohnungsnummer und Quelle",
+          "Täglich"
+        ],
+        [
+          "Ausstattungsfragen",
+          "Baubeschreibung, Ausstattungsliste",
+          "Bei Änderung"
+        ],
+        [
+          "Wochenbericht",
+          "Status, Anfragen, Besichtigungen, Reservierungen",
+          "Wöchentlich"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Anfragen beantworten mit Live-Status",
+      "body": "Der verlockendste Einsatz ist ein Assistent, der Interessentenfragen direkt beantwortet: „Ist die Wohnung mit Dachterrasse noch frei?“ Technisch ist das mit angebundenen Live-Daten machbar. Praktisch empfiehlt sich ein Zwischenschritt.\n\nIm ersten Schritt erstellt der Assistent einen Antwortentwurf für den Vertrieb. Er prüft den aktuellen Status, schlägt bei vergebenen Einheiten Alternativen mit ähnlichem Schnitt vor und formuliert eine Antwort. Der Berater liest sie, ergänzt einen persönlichen Satz und schickt sie ab. Das spart Zeit, ohne dass ungeprüfte Aussagen an Kunden gehen.\n\nErst wenn sich zeigt, dass die Entwürfe zuverlässig sind, lohnt der Gedanke an automatische Antworten für klar abgegrenzte Fragen wie Verfügbarkeit oder Öffnungszeiten des Verkaufsbüros. Fragen zu Preisverhandlung, Vertragsinhalten, Finanzierung oder Mängeln gehören weiter in menschliche Hände."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Verbindliche Aussagen nicht automatisieren",
+      "body": "Aussagen zu Preisen, Fertigstellungsterminen, Ausstattung oder Vertragsbedingungen können im Streitfall relevant werden. Lassen Sie solche Antworten nicht ungeprüft von einer KI an Interessenten versenden. Dies ist keine Rechtsberatung, klären Sie Haftungsfragen mit Ihrer Rechtsberatung."
+    },
+    {
+      "type": "text",
+      "heading": "Grenzen, Haftung und Datenschutz bei KI im Immobilienvertrieb",
+      "body": "Sprachmodelle können plausibel klingende, aber falsche Antworten erzeugen. Je besser die Datenanbindung, desto seltener passiert das, ausgeschlossen ist es nicht. Daraus folgt eine einfache Regel: Je höher das Risiko einer falschen Aussage, desto wichtiger die menschliche Prüfung.\n\nBeim Datenschutz gelten dieselben Grundsätze wie bei jedem anderen Dienst. Werden personenbezogene Daten von Interessenten an einen KI-Dienst übermittelt, braucht es eine Rechtsgrundlage, einen Vertrag zur Auftragsverarbeitung und Klarheit über den Verarbeitungsort. Viele KI-Anbieter haben Sitz oder Server außerhalb der EU, was Fragen des Drittlandtransfers aufwirft. Prüfen Sie außerdem, ob eingegebene Daten zum Training der Modelle verwendet werden, und nutzen Sie geschäftliche Tarife, die das ausschließen. Mehr dazu im Artikel [DSGVO im Immobilienmarketing](/blog/dsgvo-immobilienmarketing).\n\nFür Chatbots, die direkt mit Kunden sprechen, kommen Transparenzpflichten hinzu. Die europäische KI-Verordnung (AI Act) verlangt, dass Menschen erkennen können, wenn sie mit einem KI-System interagieren. Die einzelnen Pflichten treten gestaffelt in Kraft, lassen Sie den aktuellen Stand für Ihren Einsatz prüfen.\n\nSchließlich die Rechtefrage bei schreibendem Zugriff: Ein Assistent, der Status ändern kann, sollte nie mehr dürfen als der Nutzer, in dessen Namen er handelt. Ein Änderungsprotokoll macht nachvollziehbar, welche Änderung woher kam."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "MCP ist kein Muss",
+      "body": "Viele sinnvolle Anwendungen brauchen gar keine direkte Anbindung. Ein Export der aktuellen Preisliste als CSV oder Excel, den Sie einem Assistenten für eine Auswertung geben, reicht oft für den Anfang. Wichtig ist nur, dass der Export aktuell ist und keine personenbezogenen Daten ohne Rechtsgrundlage enthält."
+    },
+    {
+      "type": "steps",
+      "heading": "Erste Schritte mit KI im Neubauvertrieb",
+      "intro": "Ein pragmatischer Einstieg in fünf Schritten, ohne große Projektorganisation.",
+      "items": [
+        {
+          "title": "Datenbasis klären",
+          "text": "Prüfen Sie, ob Status, Preise und Wohnungsdaten an einer zentralen, aktuellen Stelle liegen. Wenn nicht, ist das der erste und wichtigste Schritt."
+        },
+        {
+          "title": "Rahmen festlegen",
+          "text": "Welche KI-Dienste dürfen genutzt werden, mit welchem Tarif, welchen Daten und welchem AV-Vertrag? Halten Sie das in einer kurzen internen Richtlinie fest."
+        },
+        {
+          "title": "Mit internen Texten beginnen",
+          "text": "Wohnungsbeschreibungen, Newsletter-Entwürfe, Zusammenfassungen von Baubesprechungen. Hier ist das Risiko gering und der Nutzen sofort sichtbar."
+        },
+        {
+          "title": "Datenanbindung testen",
+          "text": "Binden Sie über API oder MCP zunächst lesend an, etwa für Verfügbarkeitsabfragen und Wochenberichte. Schreibende Aktionen erst später."
+        },
+        {
+          "title": "Ergebnisse bewerten",
+          "text": "Nach einigen Wochen prüfen: Wo spart der Assistent wirklich Zeit, wo entstehen Korrekturen? Danach entscheiden, was ausgebaut wird."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste vor dem Einsatz von KI im Vertrieb",
+      "items": [
+        "Zentrale, aktuelle Datenquelle für Status, Preise und Wohnungsdaten vorhanden",
+        "Interne Richtlinie zu erlaubten KI-Diensten und Daten festgelegt",
+        "Geschäftlicher Tarif ohne Verwendung der Eingaben zum Training gewählt",
+        "AV-Vertrag und Verarbeitungsort des KI-Dienstes geprüft",
+        "Keine personenbezogenen Daten in private oder kostenlose KI-Konten",
+        "Kundenkommunikation nur nach menschlicher Prüfung",
+        "Transparenzhinweis, falls Kunden mit einem KI-System interagieren",
+        "Zugriffsrechte des Assistenten entsprechen den Rechten des Nutzers",
+        "Änderungen über den Assistenten werden protokolliert"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "KI für Makler und Bauträger: realistische Erwartungen",
+      "body": "KI wird den Vertrieb im Neubau nicht ersetzen. Käufer wollen Beratung, Vertrauen und einen Ansprechpartner, der für Zusagen einsteht. Was KI leisten kann, ist weniger Zeit für Suchen, Kopieren und Formulieren und mehr Zeit für Gespräche. Der größte Effekt entsteht dort, wo saubere Daten und klare Prozesse ohnehin vorhanden sind. Wer dort noch Lücken hat, gewinnt mit einem besseren Datenfundament mehr als mit dem neuesten Modell. Einen Überblick über die Datenbasis, die flatplan.de je Projekt pflegt, finden Sie unter [Features](/features)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kann ChatGPT Exposés für Neubauwohnungen schreiben?",
+      "a": "Ein Sprachmodell kann gute Entwürfe für Wohnungs- und Lagebeschreibungen liefern, wenn es mit korrekten Daten gefüttert wird. Fakten wie Flächen, Preise und Ausstattung müssen vor der Veröffentlichung geprüft werden."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen MCP und einer API?",
+      "a": "Eine API ist eine technische Schnittstelle, über die Programme Daten austauschen. MCP ist ein Standard speziell für KI-Assistenten, der beschreibt, wie ein Assistent verfügbare Werkzeuge und Daten eines Systems erkennt und nutzt. Ein MCP-Server greift intern oft selbst auf eine API zu."
+    },
+    {
+      "q": "Darf ich Anfragen von Interessenten in einen KI-Dienst kopieren?",
+      "a": "Nur, wenn dafür eine Rechtsgrundlage besteht und der Dienst datenschutzkonform eingebunden ist, insbesondere mit AV-Vertrag und geklärtem Verarbeitungsort. Private oder kostenlose Konten sind dafür in der Regel ungeeignet. Dies ist keine Rechtsberatung."
+    },
+    {
+      "q": "Lohnt sich ein KI-Chatbot auf der Projektseite?",
+      "a": "Für einfache, klar abgegrenzte Fragen kann er helfen, wenn er auf aktuelle Daten zugreift und Grenzen kennt. Für Beratung, Preis- und Vertragsfragen ist ein Mensch die bessere Wahl. Viele Interessenten finden die Antwort schneller in einem gut aufgebauten Wohnungsfinder mit Filtern und Live-Status."
+    },
+    {
+      "q": "Welche Daten sollten zuerst strukturiert werden?",
+      "a": "Status, Preis und Eckdaten jeder Einheit. Diese Daten werden am häufigsten nachgefragt und ändern sich am häufigsten. Wenn sie zentral und aktuell vorliegen, profitieren Website, Vertrieb und jede spätere KI-Anbindung."
+    }
+  ],
+  "related": [
+    "crm-integration-neubauvertrieb",
+    "openimmo-schnittstelle-erklaert",
+    "dsgvo-immobilienmarketing"
+  ],
+  "cta": {
+    "title": "Saubere Projektdaten als Fundament",
+    "text": "flatplan.de hält Status, Preise und Anfragen je Wohnung zentral aktuell und stellt sie über REST-API, Webhook und OpenImmo-Export bereit. Sprechen Sie mit uns über die Anbindung."
+  }
+}

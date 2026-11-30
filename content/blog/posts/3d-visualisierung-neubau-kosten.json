@@ -1,0 +1,230 @@
+{
+  "slug": "3d-visualisierung-neubau-kosten",
+  "title": "3D-Visualisierung im Neubau: Wofür sie sich lohnt und was sie umfasst",
+  "seoTitle": "3D-Visualisierung Neubau: Umfang, Einsatz, Kosten",
+  "description": "3D-Visualisierung im Neubau: Außen-, Innen- und Luftbild-Renderings, 3D-Modell für den Wohnungsfinder, Einsatzorte und was die Kosten treibt.",
+  "date": "2026-10-14",
+  "category": "Visualisierung",
+  "keyword": "3d visualisierung neubau",
+  "keywords": [
+    "architekturvisualisierung",
+    "rendering immobilien",
+    "visualisierung bauträger",
+    "3d modell wohnungsfinder",
+    "renderings kosten",
+    "cgi immobilien"
+  ],
+  "image": "3d-visualisierung-neubau-kosten.webp",
+  "imageAlt": "Fotorealistisches Außenrendering eines modernen viergeschossigen Wohnhauses mit Gartenanlage in der Abenddämmerung",
+  "intro": "Die 3D-Visualisierung im Neubau ist für Bauträger oft das erste sichtbare Marketinginstrument eines Projekts. Lange bevor der erste Bagger rollt, zeigen Renderings, wie das Gebäude aussehen wird, wie die Wohnungen wirken und wie sich das Projekt in die Umgebung einfügt. Für Käufer, Banken und Gemeinden machen sie aus Plänen ein Bild.\n\nGleichzeitig ist der Begriff weit gefasst. Ein einzelnes Außenrendering für den Bauzaun ist etwas anderes als ein vollständiges 3D-Modell, in dem Käufer jede Wohnung anklicken können. Wer Visualisierungen beauftragt, sollte deshalb wissen, welche Leistungen es gibt, wofür sie eingesetzt werden und was den Aufwand bestimmt.\n\nDieser Beitrag gibt einen Überblick über Außen-, Innen- und Luftbild-Renderings, den Weg vom Rendering zum 3D-Modell für den Wohnungsfinder, die nötige Datengrundlage, die wichtigsten Einsatzorte und die Faktoren, die die Kosten treiben. Zum Schluss geht es um eine Frage, die oft zu kurz kommt: wie Visualisierungen ehrlich bleiben.",
+  "takeaways": [
+    "Architekturvisualisierung umfasst Außen-, Innen- und Luftbild-Renderings, Animationen und interaktive 3D-Modelle.",
+    "Ein 3D-Modell, das für Renderings gebaut wird, kann auch Grundlage für Wohnungsfinder, Rundgang und Sonnenstand-Simulation sein.",
+    "Die Datengrundlage entscheidet über Qualität und Zahl der Abstimmungsrunden.",
+    "Kosten hängen vor allem von Anzahl der Motive, Detailtiefe, Umgebung und Korrekturschleifen ab.",
+    "Renderings müssen den geplanten Zustand zeigen, nicht einen idealisierten, sonst entstehen falsche Erwartungen."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was 3D-Visualisierung im Neubau umfasst",
+      "body": "Unter 3D-Visualisierung, oft auch Architekturvisualisierung oder CGI (computergenerierte Bilder) genannt, versteht man die Darstellung eines geplanten Gebäudes auf Basis eines digitalen 3D-Modells. Aus diesem Modell entstehen Standbilder, sogenannte Renderings, aber auch Animationen, Rundgänge oder interaktive Anwendungen.\n\nFür Bauträger lassen sich die Leistungen grob in drei Gruppen ordnen:\n\n- **Standbilder:** Außenansichten, Innenansichten und Luftbilder, die in Exposé, Webseite, Portalen und Printmedien eingesetzt werden.\n- **Bewegtbild:** Kamerafahrten um das Gebäude oder durch Wohnungen, etwa für Social Media oder Präsentationen.\n- **Interaktive Formate:** 3D-Modelle, in denen Käufer Wohnungen auswählen, 3D-Grundrisse, 360°-Rundgänge und Sonnenstand-Simulationen.\n\nWelche Leistungen sinnvoll sind, hängt von Projektgröße, Zielgruppe und Vertriebsstrategie ab. Ein Projekt mit zwölf Eigentumswohnungen braucht andere Visualisierungen als ein Quartier mit mehreren Bauabschnitten.\n\nFür die Entscheidung hilft eine einfache Frage: Welche Fragen müssen Käufer beantworten können, bevor sie anfragen? Wie sieht das Haus aus? Wie wirkt die Wohnung? Wo liegt sie im Gebäude? Wie viel Licht hat sie? Jede dieser Fragen lässt sich einem Visualisierungsformat zuordnen. Wer so vorgeht, beauftragt nicht nach Gewohnheit, sondern nach Bedarf, und vermeidet sowohl Lücken als auch Motive, die am Ende niemand nutzt.\n\nAuch Banken und Gemeinden profitieren von Visualisierungen. Ein Luftbild-Rendering erleichtert Gespräche über Einfügung in die Umgebung, ein Außenrendering vermittelt der finanzierenden Bank die Marktfähigkeit des Projekts."
+    },
+    {
+      "type": "table",
+      "heading": "Rendering-Arten für Immobilien im Überblick",
+      "intro": "Jede Rendering-Art beantwortet eine andere Frage des Käufers.",
+      "columns": [
+        "Art",
+        "Was sie zeigt",
+        "Typische Einsatzorte"
+      ],
+      "rows": [
+        [
+          "Außenrendering",
+          "Fassade, Architektur, Eingang, Gartenanlage",
+          "Bauzaun, Webseite, Portale, Exposé"
+        ],
+        [
+          "Innenrendering",
+          "Raumwirkung, Materialien, Licht, Möblierung",
+          "Exposé, Webseite, Social Media"
+        ],
+        [
+          "Luftbild-Rendering",
+          "Lage im Quartier, Umgebung, Infrastruktur",
+          "Projektpräsentation, Bank, Webseite"
+        ],
+        [
+          "3D-Grundriss",
+          "Aufteilung und Möblierbarkeit einer Wohnung",
+          "Exposé, Wohnungsfinder"
+        ],
+        [
+          "360°-Rundgang",
+          "Raumgefühl aus Betrachterperspektive",
+          "Webseite, virtuelle Besichtigung, Verkaufsbüro"
+        ],
+        [
+          "Interaktives 3D-Modell",
+          "Gebäude mit allen Wohnungen, Status und Auswahl",
+          "Wohnungsfinder, Touchscreen im Verkaufsbüro"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Außen-, Innen- und Luftbild-Renderings",
+      "body": "**Außenrenderings** sind das Gesicht eines Projekts. Sie prägen den ersten Eindruck auf dem Bauzaun, im Portal und auf der Webseite. Entscheidend sind die Perspektive, aus der ein Passant oder künftiger Bewohner das Gebäude tatsächlich sieht, sowie Tageszeit, Licht und eine realistische Begrünung.\n\n**Innenrenderings** vermitteln die Raumwirkung und die Ausstattung. Sie sollten den Standard der Baubeschreibung zeigen, also Bodenbeläge, Fenster, Türen, Sanitärobjekte. Möblierung macht Räume lesbar, darf aber nicht suggerieren, dass eine Einbauküche oder Sonderausstattung im Preis enthalten ist.\n\n**Luftbild-Renderings** zeigen das Projekt in seiner Umgebung, oft kombiniert mit einem echten Luftbild oder Drohnenfoto. Sie sind besonders bei größeren Quartieren und für die Kommunikation mit Banken und Gemeinden hilfreich.\n\nWie Grundrisse als eigene Visualisierungsform entstehen, beschreibt der Beitrag [3D-Grundriss erstellen lassen](/blog/3d-grundriss-erstellen)."
+    },
+    {
+      "type": "text",
+      "heading": "Vom Rendering zum 3D-Modell für den Wohnungsfinder",
+      "body": "Viele Bauträger beauftragen Renderings als einzelne Bilder. Dabei entsteht im Hintergrund fast immer ein 3D-Modell des Gebäudes. Dieses Modell ist ein Wert, der oft ungenutzt bleibt.\n\nWird das Modell von Anfang an so aufgebaut, dass Wohnungen als einzelne Einheiten erkennbar sind, lässt es sich für weitere Zwecke verwenden:\n\n- als interaktive Fassade, auf der Käufer Wohnungen anklicken und ihren Status sehen\n- als Grundlage für 3D-Grundrisse und 360°-Rundgänge\n- für eine Sonnenstand-Simulation, die den Schattenwurf an der Fassade zeigt\n- für Etagenpläne, die die Lage der Wohnung im Geschoss zeigen\n\nDas setzt voraus, dass Modellierung und spätere Nutzung gemeinsam geplant werden. Wohnungsnummern, Geschosse und Balkone müssen im Modell eindeutig zuzuordnen sein. Die 3D-Modelle und Renderings für flatplan.de entstehen bei der Immowoo Group und werden direkt im Wohnungsfinder genutzt, mit Live-Status, Grundriss und Rundgang je Wohnung. Mehr dazu unter [3D-Grundrisse](/funktionen/3d-grundrisse). Was die Simulation von Licht und Schatten leistet, beschreibt der Beitrag [Sonnenstand-Simulation](/blog/sonnenstand-simulation-wohnung)."
+    },
+    {
+      "type": "compare",
+      "heading": "Visualisierung beim Bauträger: einzelne Bilder oder durchgängiges Modell",
+      "left": {
+        "title": "Einzelne Renderings",
+        "items": [
+          "Motive werden einzeln beauftragt",
+          "Modell bleibt beim Visualisierer ungenutzt",
+          "Wohnungsauswahl erfolgt über Tabellen und PDFs",
+          "Neue Formate erfordern neue Aufträge",
+          "Planänderungen müssen in jedem Bild nachgezogen werden"
+        ]
+      },
+      "right": {
+        "title": "Durchgängiges 3D-Modell",
+        "items": [
+          "Modell wird für mehrere Formate geplant",
+          "Renderings, Grundrisse, Rundgang aus einer Basis",
+          "Wohnungen sind auf der Fassade anklickbar",
+          "Sonnenstand und Etagenplan nutzen dasselbe Modell",
+          "Änderungen am Modell wirken auf alle Ausgaben"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Datengrundlage und Abstimmungsrunden",
+      "body": "Die Qualität einer Visualisierung hängt stark davon ab, wie vollständig die Datengrundlage ist. Fehlende Angaben führen zu Annahmen des Visualisierers, und Annahmen führen zu Korrekturen.\n\nTypischerweise benötigt werden:\n\n- Grundrisse, Schnitte und Ansichten, am besten als CAD-Daten\n- Lageplan mit Höhen, Außenanlagen und Zufahrten\n- Fassadenmaterialien und Farben, möglichst mit Herstellerangaben oder Mustern\n- Fensterteilung, Geländer, Balkonbeläge, Dachdetails\n- Ausstattung für Innenansichten aus der Baubeschreibung\n- Umgebung: Fotos des Grundstücks, Nachbarbebauung, Blickachsen\n\nPlanen Sie die Abstimmung ein. Üblich sind eine Abstimmung zu Perspektiven und Modell, eine zu Materialien und Licht und eine finale Freigabe. Legen Sie fest, wer auf Ihrer Seite freigibt. Wenn Architekt, Vertrieb und Geschäftsführung unabhängig voneinander Feedback geben, verdoppeln sich die Runden schnell.\n\nSammeln Sie Feedback intern, bevor es an den Visualisierer geht, und formulieren Sie Korrekturen konkret: nicht „die Fassade wirkt zu dunkel“, sondern „Putzfarbe heller, entsprechend Farbmuster aus der Bemusterung“. Präzises Feedback spart Runden und damit Zeit und Budget."
+    },
+    {
+      "type": "steps",
+      "heading": "Ablauf einer 3D-Visualisierung für ein Neubauprojekt",
+      "intro": "Ein typischer Auftrag lässt sich in diese Schritte gliedern.",
+      "items": [
+        {
+          "title": "Bedarf klären",
+          "text": "Welche Motive, welche Formate und welche Einsatzorte? Wird das Modell auch für Wohnungsfinder und Rundgänge genutzt?"
+        },
+        {
+          "title": "Daten übergeben",
+          "text": "Pläne, Materialien, Lageplan und Umgebungsfotos werden gesammelt übergeben, offene Punkte als Liste festgehalten."
+        },
+        {
+          "title": "Modell aufbauen",
+          "text": "Das Gebäude wird modelliert, Kamerapositionen werden vorgeschlagen und abgestimmt."
+        },
+        {
+          "title": "Materialien und Licht",
+          "text": "Fassade, Innenausstattung, Begrünung und Lichtstimmung werden festgelegt und in Vorschauen gezeigt."
+        },
+        {
+          "title": "Korrektur und Freigabe",
+          "text": "Änderungen werden gesammelt eingearbeitet. Eine benannte Person gibt final frei."
+        },
+        {
+          "title": "Ausgabe und Nutzung",
+          "text": "Renderings werden in den benötigten Auflösungen geliefert, das Modell gegebenenfalls für interaktive Anwendungen aufbereitet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Einsatzorte: Bauzaun, Webseite, Exposé, Portale",
+      "body": "Eine Visualisierung wird selten nur an einem Ort genutzt. Planen Sie die Motive deshalb von Anfang an für die Einsatzorte, an denen sie wirken sollen.\n\n**Bauzaun:** Großformatige Außenrenderings, aus der Perspektive von Passanten. Ein QR-Code führt direkt zur Projektseite oder zur Wohnungsauswahl. Wie das funktioniert, beschreibt der Beitrag [Digitaler Bauzaun](/blog/digitaler-bauzaun-qr-marketing).\n\n**Webseite und Wohnungsfinder:** Außenansicht als Einstieg, interaktive Fassade zur Wohnungsauswahl, Innenansichten und Grundrisse je Wohnung.\n\n**Exposé:** Außen- und Innenrenderings, 3D-Grundriss und 2D-Grundriss mit Maßen. Das Exposé je Wohnung sollte die Bilder zeigen, die zur Wohnung passen.\n\n**Portale:** Mehrere hochwertige Bilder je Inserat, idealerweise Außenansicht, Innenansicht und Grundriss.\n\n**Social Media:** Hochformat-Varianten und kurze Animationen.\n\nWer diese Formate früh berücksichtigt, vermeidet spätere Nachbeauftragungen, etwa wenn ein Querformat für Social Media nicht funktioniert. Einen Überblick über die gesamte Vermarktung gibt der [Leitfaden zur Neubauvermarktung](/blog/neubau-vermarkten-leitfaden)."
+    },
+    {
+      "type": "list",
+      "heading": "Was die Kosten einer 3D-Visualisierung treibt",
+      "intro": "Konkrete Preise hängen vom Anbieter und Projekt ab. Folgende Faktoren bestimmen den Aufwand und damit die Renderings-Kosten:",
+      "items": [
+        "Anzahl der Motive und Perspektiven, außen wie innen",
+        "Komplexität der Architektur, etwa Staffelgeschosse, Fassadengliederung, Sonderdetails",
+        "Detailtiefe von Materialien, Möblierung und Begrünung",
+        "Umgebung: freigestelltes Gebäude oder realistisch eingebettete Nachbarschaft und Luftbild",
+        "Animationen und Rundgänge zusätzlich zu Standbildern",
+        "Interaktive Nutzung des Modells, etwa für Wohnungsfinder und Sonnenstand",
+        "Anzahl der Korrekturrunden und Qualität der Datengrundlage",
+        "Planänderungen nach Beginn der Modellierung",
+        "Lieferfristen, besonders bei kurzfristigen Vertriebsstarts"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mehrfachnutzung von Anfang an einplanen",
+      "body": "Wer das 3D-Modell nicht nur für Standbilder, sondern auch für Grundrisse, Rundgänge und den Wohnungsfinder beauftragt, nutzt einmal erbrachte Modellierungsarbeit mehrfach. Sprechen Sie das bereits im ersten Briefing an."
+    },
+    {
+      "type": "text",
+      "heading": "Visualisierung ehrlich halten",
+      "body": "Renderings verkaufen. Gerade deshalb tragen sie Verantwortung. Eine Visualisierung, die das Gebäude in perfekter Abendsonne zeigt, mit ausgewachsenen Bäumen und ohne Nachbarbebauung, erzeugt Erwartungen, die der fertige Bau nicht erfüllen kann.\n\nEhrliche Visualisierung heißt nicht, auf Stimmung zu verzichten. Es heißt, den geplanten Zustand zu zeigen:\n\n- Materialien und Farben gemäß Baubeschreibung\n- Begrünung in einem realistischen Zustand, nicht in zwanzig Jahren\n- Nachbarbebauung, wenn sie das Bild prägt\n- Kennzeichnung von Sonderausstattung und Möblierung als beispielhaft\n\nEin kurzer Hinweis wie „Visualisierung, Abweichungen möglich. Maßgeblich sind Baubeschreibung und Vertragspläne.“ gehört zu jedem Rendering. Das schützt den Bauträger und stärkt das Vertrauen der Käufer, die später das fertige Gebäude mit dem Bild vergleichen."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Rendering ist kein Vertragsbestandteil",
+      "body": "Visualisierungen sind in der Regel keine Vertragsgrundlage, können aber Erwartungen prägen. Achten Sie darauf, dass Renderings nicht im Widerspruch zur Baubeschreibung stehen. Bei Unsicherheiten zur rechtlichen Einordnung ziehen Sie rechtlichen Rat hinzu."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste: 3D-Visualisierung für den Neubau beauftragen",
+      "items": [
+        "Einsatzorte und Formate sind festgelegt, inklusive Hochformat für Social Media.",
+        "Es ist geklärt, ob das 3D-Modell für Wohnungsfinder, Grundrisse und Rundgang genutzt wird.",
+        "Pläne liegen im verbindlichen Stand als CAD-Daten vor.",
+        "Materialien und Farben der Fassade sind entschieden.",
+        "Ausstattung für Innenansichten entspricht der Baubeschreibung.",
+        "Eine Person auf Bauträgerseite gibt verbindlich frei.",
+        "Anzahl der Korrekturrunden und Umgang mit Planänderungen sind vereinbart.",
+        "Hinweistext zu Abweichungen ist für alle Motive vorgesehen."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was kostet eine 3D-Visualisierung im Neubau?",
+      "a": "Das hängt von Anzahl der Motive, Komplexität des Gebäudes, Detailtiefe, Umgebung und Zahl der Korrekturrunden ab. Holen Sie Angebote auf Basis eines konkreten Briefings mit Motivliste ein."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Rendering und 3D-Modell?",
+      "a": "Das 3D-Modell ist die digitale Nachbildung des Gebäudes. Ein Rendering ist ein daraus berechnetes Bild aus einer bestimmten Perspektive. Aus einem Modell lassen sich viele Renderings und interaktive Formate erzeugen."
+    },
+    {
+      "q": "Wann sollte ich Visualisierungen beauftragen?",
+      "a": "Sobald der Planstand für Fassade und Grundrisse ausreichend stabil ist, meist nach oder parallel zur Genehmigungsplanung. Für den Vorverkauf sollten sie vor dem Vertriebsstart vorliegen."
+    },
+    {
+      "q": "Brauche ich Innenrenderings, wenn es 3D-Grundrisse gibt?",
+      "a": "Beide erfüllen unterschiedliche Zwecke. Grundrisse zeigen Aufteilung und Möblierbarkeit, Innenrenderings Raumwirkung und Materialien. Für hochpreisige Wohnungen lohnt sich meist beides."
+    },
+    {
+      "q": "Kann ich Renderings auf Immobilienportalen verwenden?",
+      "a": "Ja. Kennzeichnen Sie sie als Visualisierung und achten Sie auf die Nutzungsrechte, die mit dem Visualisierer vereinbart sind."
+    }
+  ],
+  "related": [
+    "3d-grundriss-erstellen",
+    "sonnenstand-simulation-wohnung",
+    "digitaler-bauzaun-qr-marketing"
+  ],
+  "cta": {
+    "title": "Visualisierung, die verkauft",
+    "text": "Sehen Sie in der Demo, wie ein 3D-Modell zur anklickbaren Fassade wird, mit Live-Status, Grundriss, Rundgang und Sonnenstand je Wohnung."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "interaktiver-wohnungsfinder-was-ist-das",
+  "title": "Interaktiver Wohnungsfinder: Was er ist, was er kann, wie Sie wählen",
+  "seoTitle": "Interaktiver Wohnungsfinder: Funktionen und Auswahl",
+  "description": "Was ist ein interaktiver Wohnungsfinder? Definition, Einstieg über Fassade oder Lageplan, Pflichtfunktionen, individuell oder SaaS und Fragen an Anbieter.",
+  "date": "2026-07-01",
+  "category": "Vorverkauf",
+  "keyword": "interaktiver wohnungsfinder",
+  "keywords": ["wohnungsfinder neubau", "apartment selector", "wohnungsselektor", "flatfinder", "was ist ein wohnungsfinder", "3d wohnungsfinder"],
+  "image": "interaktiver-wohnungsfinder-was-ist-das.webp",
+  "imageAlt": "Fotorealistische Fassade eines modernen Wohngebäudes zur blauen Stunde mit warm beleuchteten Fenstern in regelmäßigem Raster",
+  "intro": "Ein interaktiver Wohnungsfinder ist eine Web-Anwendung, in der Interessenten die Wohnungen eines Neubauprojekts direkt am Gebäude auswählen: Sie sehen die Fassade oder ein 3D-Modell, klicken auf eine Einheit und erhalten Grundriss, Fläche, Preis und den aktuellen Status frei, reserviert oder verkauft. Statt einer Tabelle oder einer PDF-Preisliste steht das Gebäude selbst im Mittelpunkt.\n\nIn der Branche heißen solche Anwendungen auch Wohnungsselektor, Apartment Selector oder Flatfinder. Gemeint ist im Kern dasselbe. Dieser Artikel erklärt, wie sich ein Wohnungsfinder vom Portal-Inserat unterscheidet, welche Einstiegsvarianten es gibt, welche Funktionen unverzichtbar sind, wann eine individuelle Lösung und wann ein Software-Dienst passt und welche Fragen Sie Anbietern stellen sollten.",
+  "takeaways": [
+    "Ein interaktiver Wohnungsfinder zeigt alle Einheiten eines Projekts am Gebäude, mit Live-Status, Grundriss und Preis, und führt direkt zur Anfrage für eine konkrete Wohnung.",
+    "Der Einstieg kann über die Fassade, ein 3D-Modell, einen Lageplan oder eine filterbare Liste erfolgen. Gute Lösungen kombinieren mehrere Wege.",
+    "Pflicht sind Live-Status, Grundriss, Filter und eine Anfrage mit Wohnungsnummer. Alles andere ist Ausbau.",
+    "Individuell gebaute Finder bieten volle Gestaltungsfreiheit, Software-Dienste je Projekt sind schneller startklar und werden laufend gepflegt.",
+    "Entscheidend für den Alltag ist, wie einfach der Vertrieb den Status pflegen kann."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was ist ein Wohnungsfinder? Definition und Abgrenzung",
+      "body": "Ein Wohnungsfinder bildet den Bestand eines Neubauprojekts visuell und vollständig ab. Jede Einheit ist ein anklickbarer Bereich am Gebäude, hinterlegt mit ihren Daten. Der Status wird zentral gepflegt und ist überall gleichzeitig aktuell: auf der Projektseite, im Verkaufsbüro und bei Vertriebspartnern.\n\nDas unterscheidet ihn von drei verwandten Werkzeugen:\n\n- **Portal-Inserat:** Auf Immobilienportalen erscheint ein Projekt als Sammlung einzelner Anzeigen oder als Projektseite des Portals. Die Darstellung ist standardisiert, der Zusammenhang am Gebäude fehlt, und die Anfrage läuft über das Portal.\n- **PDF-Preisliste:** Sie zeigt alle Einheiten in einer Tabelle, ist aber in dem Moment veraltet, in dem die erste Reservierung eingeht. Weitergeleitete Versionen kursieren noch Wochen später.\n- **Virtueller Rundgang:** Er zeigt eine Wohnung oder Musterwohnung von innen. Er ist ein Baustein im Wohnungsfinder, aber kein Ersatz für die Übersicht über alle Einheiten.\n\nDer Wohnungsfinder ist damit die zentrale Stelle, an der ein Interessent alle Fragen der ersten Phase beantworten kann: Was gibt es, was ist noch frei, was kostet es, wie sieht es aus?"
+    },
+    {
+      "type": "compare",
+      "heading": "Wohnungsfinder im Neubau gegenüber Portal und PDF",
+      "left": {
+        "title": "Portal-Inserat und PDF-Preisliste",
+        "items": [
+          "Einheiten als Liste ohne räumlichen Zusammenhang",
+          "Status veraltet oder gar nicht sichtbar",
+          "Anfrage oft ohne Bezug zur konkreten Wohnung",
+          "Gestaltung durch Portal oder Druckvorlage festgelegt",
+          "Jede Preisänderung erzeugt eine neue PDF-Version"
+        ]
+      },
+      "right": {
+        "title": "Interaktiver Wohnungsfinder",
+        "items": [
+          "Einheiten direkt am Gebäude auswählbar",
+          "Live-Status frei, reserviert, verkauft",
+          "Anfrage mit Wohnungsnummer und Eckdaten",
+          "Eingebettet in die eigene Projektseite",
+          "Änderungen sofort für alle sichtbar"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "heading": "Einstieg über Fassade, 3D-Modell, Lageplan oder Liste",
+      "intro": "Wie ein Interessent in den Wohnungsfinder einsteigt, prägt den ersten Eindruck. Jede Variante hat Stärken für bestimmte Projekttypen.",
+      "columns": ["Einstieg", "Wie er funktioniert", "Passt besonders zu"],
+      "rows": [
+        ["Fassade", "Rendering oder Foto der Fassade, Wohnungen als klickbare Flächen", "Einzelgebäude, Mehrfamilienhäuser, Projekte mit markanter Architektur"],
+        ["3D-Modell", "Drehbares Gebäudemodell, Einheiten von allen Seiten wählbar", "Gebäude mit mehreren Ansichtsseiten, Eckhäuser, Wohnungen ohne Straßenseite"],
+        ["Lageplan", "Draufsicht auf das Grundstück, zuerst Haus, dann Wohnung", "Quartiere, Reihenhaussiedlungen, Projekte mit mehreren Bauabschnitten"],
+        ["Etagenplan", "Grundriss einer ganzen Etage mit allen Einheiten", "Vergleich von Lagen innerhalb einer Etage, Gewerbeflächen"],
+        ["Filterbare Liste", "Tabelle mit Filtern nach Zimmer, Fläche, Preis, Etage", "Interessenten mit klaren Kriterien, große Projekte, Kapitalanleger"]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warum der Einstieg über die Fassade wirkt",
+      "body": "Käufer denken im Neubau räumlich. Sie wollen wissen, wo die Wohnung im Haus liegt, wie hoch, zu welcher Seite, neben welchen Nachbarn. Eine Fassade mit farbig markierten Einheiten beantwortet diese Fragen in einem Blick, und sie zeigt nebenbei, wie gut das Projekt bereits verkauft ist. Viele grüne Felder signalisieren Auswahl, viele rote Nachfrage.\n\nFür Projekte mit mehreren Häusern ist eine Kombination sinnvoll: Lageplan oder Luftbild als Einstieg, dann die Fassade des gewählten Hauses, dann die Wohnung. Für Interessenten mit klaren Kriterien bleibt die gefilterte Liste der schnellste Weg. Ein guter Wohnungsfinder bietet beides und lässt zwischen den Ansichten wechseln, ohne dass die Auswahl verloren geht."
+    },
+    {
+      "type": "checklist",
+      "heading": "Pflichtfunktionen eines interaktiven Wohnungsfinders",
+      "items": [
+        "Live-Status je Einheit: frei, reserviert, verkauft, zentral gepflegt",
+        "Grundriss je Wohnung, gut lesbar auf dem Smartphone",
+        "Eckdaten: Wohnungsnummer, Etage, Zimmer, Wohnfläche, Freiflächen, Ausrichtung",
+        "Preis oder bewusst gesetzter Hinweis „Preis auf Anfrage“",
+        "Filter nach Zimmerzahl, Fläche, Preis, Etage und Status",
+        "Anfrage direkt aus der Wohnung, mit automatischer Übernahme der Wohnungsnummer",
+        "Mobile Darstellung, die nicht nur verkleinert, sondern für Touch gebaut ist",
+        "Einfache Statuspflege für den Vertrieb, ohne technische Kenntnisse"
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Erweiterte Funktionen im 3D-Wohnungsfinder",
+      "items": [
+        { "title": "3D-Grundriss und 360°-Rundgang", "text": "Räume plastisch statt als Strichzeichnung. Hilft vor allem, wenn noch nichts gebaut ist." },
+        { "title": "Sonnenstand-Simulation", "text": "Zeigt, wann welche Räume Sonne bekommen. Eine der häufigsten Fragen bei Besichtigungen." },
+        { "title": "Merkliste", "text": "Interessenten sammeln Favoriten und vergleichen sie. Für den Vertrieb ein Hinweis auf Alternativen." },
+        { "title": "Exposé nach Double-Opt-in", "text": "Wohnungsspezifisches Exposé, nach Bestätigung der E-Mail-Adresse." },
+        { "title": "Suchagent und Preis-Alarm", "text": "Benachrichtigung, wenn eine passende Einheit frei wird oder sich ein Preis ändert." },
+        { "title": "Besichtigungstermine", "text": "Termin direkt buchen, mit Kalenderdatei für den Interessenten." },
+        { "title": "QR-Codes je Wohnung", "text": "Vom Bauzaun oder Verkaufsbüro direkt zur jeweiligen Einheit." },
+        { "title": "Warteliste mit Countdown", "text": "Interesse vor dem Vertriebsstart sammeln und den Launch ankündigen." }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Individuell gebaut oder SaaS je Projekt",
+      "body": "Für die technische Umsetzung gibt es zwei grundlegende Wege.\n\n**Individuelle Entwicklung:** Eine Agentur oder ein 3D-Studio baut den Wohnungsfinder für das konkrete Projekt. Vorteil ist die gestalterische Freiheit: Animationen, eigene Bedienkonzepte, Sonderdarstellungen. Abgerechnet wird häufig als Festpreis. Zu klären sind Pflege und Hosting nach dem Start: Wer ändert Status und Preise, wer behebt Fehler, wer aktualisiert Software und Sicherheit, und was passiert nach Projektende?\n\n**Software-Dienst (SaaS) je Projekt:** Eine Plattform stellt den Wohnungsfinder als Dienst bereit, der für jedes Projekt mit eigenen Bildern, Modellen und Daten befüllt wird. Vorteil sind kurze Vorlaufzeit, laufende Weiterentwicklung, Hosting, Sicherheit und Support aus einer Hand und meist ein Dashboard, in dem der Vertrieb Status selbst pflegt. Die Gestaltung bewegt sich in den Möglichkeiten der Plattform. Abgerechnet wird je Projekt oder Laufzeit.\n\nWelcher Weg passt, hängt weniger vom Budget als von den Prioritäten ab: Ist das Ziel eine einzigartige Inszenierung eines Leuchtturmprojekts, oder ein verlässliches Vertriebswerkzeug, das bei jedem Projekt gleich funktioniert? Einen detaillierten Vergleich finden Sie im Artikel [Wohnungsfinder-Anbieter im Vergleich](/blog/wohnungsfinder-anbieter-vergleich)."
+    },
+    {
+      "type": "table",
+      "heading": "Wohnungsfinder-Varianten im Vergleich",
+      "columns": ["Kriterium", "Individuell gebaut", "SaaS je Projekt"],
+      "rows": [
+        ["Gestaltung", "Frei", "Im Rahmen der Plattform, mit eigenem Bildmaterial"],
+        ["Vorlaufzeit", "Abhängig vom Umfang, oft mehrere Wochen", "In der Regel kürzer, da Funktionen vorhanden sind"],
+        ["Statuspflege", "Je nach Umsetzung, teils über die Agentur", "Meist im eigenen Dashboard"],
+        ["Hosting und Sicherheit", "Muss separat geregelt werden", "Im Dienst enthalten"],
+        ["Weiterentwicklung", "Nur auf Auftrag", "Laufend durch den Anbieter"],
+        ["Schnittstellen", "Projektindividuell", "Standardisiert, etwa CRM, Export, API"],
+        ["Kostenmodell", "Häufig Festpreis", "Häufig je Projekt oder Laufzeit"]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Einbindung in die Projektwebseite",
+      "body": "Ein Wohnungsfinder sollte nicht als isolierte Seite irgendwo im Netz stehen, sondern Teil der Projektwebseite sein. Dafür gibt es zwei verbreitete Wege. Bei der Einbettung per iframe wird der Finder als Fenster in eine bestehende Seite eingesetzt, etwa in eine Website, die mit WordPress oder einem Baukasten gebaut ist. Bei der Variante mit eigener Domain läuft der Finder unter einer Adresse wie wohnungen.projektname.de und wird von der Projektseite aus verlinkt.\n\nAchten Sie bei der Einbettung darauf, dass der Finder auch auf dem Smartphone die volle Breite nutzen kann und nicht in einem kleinen Rahmen verschwindet. Viele Interessenten kommen über einen QR-Code am Bauzaun und damit mobil. Die Einbindung im Detail beschreibt der Artikel [Wohnungsfinder in die Website einbinden](/blog/wohnungsfinder-einbinden-website), den Aufbau der gesamten Seite der Beitrag zur [Projektwebseite im Neubau](/blog/projektwebseite-neubau)."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Ein Status für alle Kanäle",
+      "body": "Der größte Nutzen eines Wohnungsfinders entsteht, wenn derselbe Status überall gilt: auf der Website, am Touchscreen im Verkaufsbüro und bei allen Vertriebspartnern. Dann reserviert niemand mehr eine Wohnung, die ein Kollege am Vortag vergeben hat."
+    },
+    {
+      "type": "steps",
+      "heading": "So entsteht ein Wohnungsfinder für den Neubau",
+      "intro": "Der typische Ablauf von der Idee bis zum Live-Gang.",
+      "items": [
+        { "title": "Unterlagen sammeln", "text": "Pläne, Flächenberechnung, Preisliste, vorhandene Renderings oder 3D-Daten, Baubeschreibung." },
+        { "title": "Bildmaterial festlegen", "text": "Fassadenrendering, 3D-Modell oder Foto. Fehlt Material, wird es erstellt, bei flatplan.de etwa über die Immowoo Group." },
+        { "title": "Einheiten verknüpfen", "text": "Jede Wohnung wird als Fläche auf dem Bild markiert und mit ihren Daten und dem Grundriss verbunden." },
+        { "title": "Funktionen wählen", "text": "Filter, Exposé, Rundgang, Sonnenstand, Suchagent, Terminbuchung, je nach Projekt." },
+        { "title": "Einbinden und testen", "text": "Einbettung in die Projektseite, Test auf verschiedenen Geräten, Test der Anfragewege." },
+        { "title": "Vertrieb einweisen", "text": "Wer pflegt Status und Preise, wer erhält welche Anfragen, wie werden Partner eingebunden?" }
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Auswahlkriterien und Fragen an Anbieter",
+      "intro": "Diese Fragen helfen, Angebote vergleichbar zu machen.",
+      "ordered": false,
+      "items": [
+        "Wie pflegt der Vertrieb Status und Preise im Alltag, und wie schnell ist eine Änderung live?",
+        "Gibt es Rollen und Rechte für Vertriebspartner, Makler und Agenturen?",
+        "Wie sieht der Finder auf dem Smartphone aus? Gibt es eine Live-Demo?",
+        "Welche Anfragedaten werden übermittelt, und wohin: E-Mail, Dashboard, CRM?",
+        "Welche CRM-Systeme und Exporte werden unterstützt, etwa onOffice, Propstack, Flowfact oder OpenImmo?",
+        "Wo wird gehostet, und ist für die Messung ein Cookie-Banner nötig?",
+        "Wer erstellt 3D-Modelle und Renderings, und was kostet das zusätzlich?",
+        "Was passiert nach dem Abverkauf: Laufzeit, Archivierung, Datenexport?",
+        "Wie läuft der Support bei Fragen oder Fehlern?"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Für wen sich ein interaktiver Wohnungsfinder lohnt",
+      "body": "Ein Wohnungsfinder lohnt sich vor allem dort, wo mehrere Einheiten parallel vermarktet werden und sich Status und Preise während der Vermarktung ändern. Das trifft auf die meisten Mehrfamilienhäuser und Quartiere zu. Bei sehr kleinen Projekten mit zwei oder drei Einheiten genügt oft eine gute Projektseite mit Grundrissen.\n\nFür Bauträger ist er ein Werkzeug, um den Vorverkauf zu beschleunigen und gegenüber Geschäftsführung und Bank jederzeit einen klaren Stand zu zeigen. Für Makler ist er eine Möglichkeit, Neubauprojekte professionell zu präsentieren und mit mehreren Partnern ohne Doppelreservierungen zu arbeiten. flatplan.de ist ein solcher Wohnungsfinder als Dienst je Projekt. Alle Funktionen finden Sie unter [Features](/features), die Ausrichtung für Bauträger unter [Bauträger](/branchen/bautraeger)."
+    }
+  ],
+  "faq": [
+    { "q": "Was ist der Unterschied zwischen Wohnungsfinder, Wohnungsselektor und Apartment Selector?", "a": "Es handelt sich weitgehend um verschiedene Namen für dasselbe Prinzip: eine interaktive Darstellung eines Gebäudes, in der Einheiten ausgewählt und ihre Daten angezeigt werden. Der Funktionsumfang unterscheidet sich je nach Anbieter." },
+    { "q": "Brauche ich für einen Wohnungsfinder ein 3D-Modell?", "a": "Nicht zwingend. Ein hochwertiges Fassadenrendering oder Foto genügt für den Einstieg über die Fassade. Ein 3D-Modell ist sinnvoll, wenn das Gebäude mehrere Ansichtsseiten hat oder Einheiten von der Straße aus nicht sichtbar sind." },
+    { "q": "Ab wann sollte der Wohnungsfinder online gehen?", "a": "Idealerweise zum Start der Vorvermarktung, spätestens zum Vertriebsstart. In der Phase davor kann eine Warteliste Interesse sammeln, bis die Einheiten freigegeben werden." },
+    { "q": "Kann ich Preise im Wohnungsfinder ausblenden?", "a": "Ja, bei den meisten Lösungen lässt sich je Einheit „Preis auf Anfrage“ setzen. Sichtbare Preise helfen allerdings bei der Vorqualifizierung, weil Interessenten selbst prüfen, ob eine Einheit in ihr Budget passt." },
+    { "q": "Funktioniert ein Wohnungsfinder auch im Verkaufsbüro?", "a": "Ja. Auf einem großen Bildschirm oder Touchscreen wird er zum Beratungswerkzeug, mit demselben Live-Status wie online. Mehr dazu im Artikel zum Touchscreen im Vertriebsbüro." }
+  ],
+  "related": ["wohnungsfinder-anbieter-vergleich", "wohnungsfinder-einbinden-website", "pdf-preisliste-ersetzen"],
+  "cta": {
+    "title": "Den Wohnungsfinder live ausprobieren",
+    "text": "Klicken Sie Wohnungen auf der Fassade an, sehen Sie Live-Status, Grundriss und Sonnenstand und fragen Sie mit Wohnungsnummer an. In der Demo von flatplan.de sehen Sie, wie das in Ihrem Projekt wirkt."
+  }
+}

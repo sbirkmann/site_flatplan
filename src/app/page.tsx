@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
-import { blogPosts, formatDate } from "@/lib/blog";
+import { formatDate, getAllPosts, imageUrl } from "@/lib/posts";
 import { StageHero, HeroStrip } from "@/components/site/StageHero";
 import {
   BrandCard,
@@ -33,14 +33,16 @@ import {
   IconShield,
 } from "@/components/icons";
 
+export const revalidate = 300;
+
 export const metadata: Metadata = {
   ...pageMetadata({
-    title: "flatplan.de | Wohnungsfinder für den Neubau-Vorverkauf",
+    title: "Interaktiver Wohnungsfinder für den Neubau | flatplan.de",
     description:
-      "Käufer wählen die Wohnung direkt auf der Fassade: Grundriss, Preis, Live-Status und 360°-Rundgang. Anfragen kommen mit Wohnungsnummer. Für Bauträger, Projektentwickler und Makler.",
+      "Interaktiver Wohnungsfinder: Wohnungen auf der Fassade wählen, Live-Status, Grundriss, 360° und Anfragen mit Wohnungsnummer. Für Bauträger und Makler.",
     path: "/",
   }),
-  title: { absolute: "flatplan.de | Wohnungsfinder für den Neubau-Vorverkauf" },
+  title: { absolute: "Interaktiver Wohnungsfinder für den Neubau | flatplan.de" },
 };
 
 const softwareSchema = {
@@ -117,6 +119,18 @@ const steps = [
 
 const faq: FaqItem[] = [
   {
+    q: "Was ist ein interaktiver Wohnungsfinder?",
+    a: "Eine Projektansicht im Browser, in der Interessenten jede Wohnung direkt auf der Fassade, im Etagenplan oder über Filter auswählen. Zu jeder Einheit gibt es Grundriss, Fläche, Preis und den aktuellen Status frei, reserviert oder verkauft. ",
+  },
+  {
+    q: "Brauchen wir ein 3D-Modell oder Renderings?",
+    a: "Für die Fassadenansicht braucht es Bilder des Gebäudes. Die Immowoo Group erstellt 3D-Modell und Renderings im Rahmen des Setups. Vorhandene Renderings und Pläne bereiten wir auf, wenn sie sich eignen.",
+  },
+  {
+    q: "Ersetzt der Wohnungsfinder die Musterwohnung?",
+    a: "Er macht den Vertrieb unabhängig von ihr. Fassade, Grundriss, 360°-Rundgang und Sonnenstand zeigen die Wohnung, bevor gebaut ist. Ob zusätzlich eine Musterwohnung sinnvoll ist, hängt vom Projekt ab.",
+  },
+  {
     q: "Was brauchen Sie von uns für den Start?",
     a: "Die Wohnungsliste mit Flächen, Zimmern und Preisen sowie die Pläne. 3D-Modell und Renderings erstellen wir, Grundrisse ebenfalls, wenn sie fehlen. Vorhandenes Material bereiten wir auf.",
   },
@@ -139,7 +153,7 @@ const faq: FaqItem[] = [
 ];
 
 export default function Home() {
-  const [featured, ...rest] = blogPosts;
+  const [featured, ...rest] = getAllPosts();
 
   return (
     <main>
@@ -148,7 +162,7 @@ export default function Home() {
       <StageHero
         id="hero-title"
         size="lg"
-        eyebrow="Wohnungsfinder für den Neubau-Vorverkauf"
+        eyebrow="Interaktiver Wohnungsfinder für den Neubau-Vorverkauf"
         title={
           <>
             Ihre Käufer wählen die Wohnung <span className="text-brand">direkt auf der <span className="mark-brush">Fassade</span>.</span>
@@ -335,6 +349,88 @@ export default function Home() {
         </div>
       </Section>
 
+      {/* Vergleich */}
+      <Section labelledBy="vergleich-title">
+        <PanelHead
+          id="vergleich-title"
+          eyebrow="Statt PDF und Portal-Inserat"
+          title="Was der Wohnungsfinder besser macht als Preisliste und Inserat."
+          aside={<p>Portale bringen Reichweite, PDF-Listen sind schnell verschickt. Beide zeigen aber nicht, welche Wohnung heute noch frei ist und wie sie liegt.</p>}
+        />
+        <div className="panel-body grid grid-3">
+          <article className="card icon-card reveal">
+            <h3 className="type-card" style={{ marginTop: 0 }}>PDF-Preisliste</h3>
+            <p>Ein Stand zum Zeitpunkt des Versands. Nach der nächsten Reservierung kursieren mehrere Fassungen, Rückfragen sind die Folge.</p>
+          </article>
+          <article className="card icon-card reveal">
+            <h3 className="type-card" style={{ marginTop: 0 }}>Portal-Inserat</h3>
+            <p>Gute Reichweite für das Projekt, aber meist ohne Lage der einzelnen Wohnung im Haus. Anfragen kommen oft ohne Bezug zu einer Einheit.</p>
+          </article>
+          <article className="card icon-card reveal" style={{ borderColor: "var(--brand)" }}>
+            <h3 className="type-card" style={{ marginTop: 0 }}>Interaktiver Wohnungsfinder</h3>
+            <p>Jede Wohnung an ihrem Platz auf der Fassade, mit Live-Status, Grundriss und Preis. Portale verlinken auf den Finder, Anfragen tragen die Wohnungsnummer.</p>
+          </article>
+        </div>
+        <div className="section-foot">
+          <p>
+            <strong>Portale bleiben wichtig:</strong> Per OpenImmo-Export gehen dieselben Daten an die Immobilienportale.
+          </p>
+          <ButtonLink href="/blog/pdf-preisliste-ersetzen" variant="text">
+            Warum die PDF-Preisliste veraltet
+          </ButtonLink>
+        </div>
+      </Section>
+
+      {/* Projekttypen */}
+      <Section tone="page" labelledBy="projekttypen-title">
+        <PanelHead
+          id="projekttypen-title"
+          eyebrow="Projekttypen"
+          title="Ein Wohnungsfinder für jede Art von Wohnungsneubau."
+          aside={<p>Ob ein Haus mit wenigen Einheiten oder ein Quartier in Bauabschnitten: Jedes Bauvorhaben bekommt seinen eigenen Finder.</p>}
+        />
+        <div className="panel-body grid grid-3">
+          <ServiceCard
+            title="Mehrfamilienhaus"
+            text="Eine Fassade, mehrere Etagen, klare Übersicht. Häufig der schnellste Weg zum laufenden Finder."
+            image="/images/neubau-fassade-sued.webp"
+            href="/branchen/bautraeger"
+          />
+          <ServiceCard
+            title="Quartier und Bauabschnitte"
+            text="Mehrere Häuser und Ansichten in einem Finder, Status und Preise an einer Stelle gepflegt."
+            image="/images/quartier-luftbild.webp"
+            href="/branchen/projektentwicklung"
+          />
+          <ServiceCard
+            title="Reihen- und Doppelhäuser"
+            text="Auch Häuser statt Wohnungen lassen sich als Einheiten auf der Ansicht auswählen."
+            image="/images/neubau-abendlicht.webp"
+            href="/use-cases/neubauvertrieb"
+          />
+        </div>
+      </Section>
+
+      <SplitImage
+        id="musterwohnung-title"
+        eyebrow="Ohne Musterwohnung"
+        title="Besichtigen lassen, was noch nicht gebaut ist."
+        image="/images/rundgang-tablet-wohnung.webp"
+        imageAlt="Tablet mit 360°-Ansicht einer Wohnung in einem hellen Neubau"
+        reverse
+      >
+        <p>
+          Eine Musterwohnung entsteht meist erst mit dem Rohbau. Der Wohnungsfinder zeigt die Wohnung vorher: Lage auf der Fassade, Grundriss, 360°-Rundgang aus dem
+          3D-Modell und die <Link href="/funktionen/sonnenstand" className="inline-link">Sonnenstand-Simulation</Link> für Licht und Schatten.
+        </p>
+        <CheckList items={["Rund um die Uhr im Browser besichtigen", "Termine direkt in der Wohnungsansicht buchen", "Im Verkaufsbüro auf dem Tablet zeigen"]} />
+        <p>
+          <Link href="/use-cases/virtuelle-besichtigung" className="inline-link">
+            Mehr zum virtuellen Rundgang
+          </Link>
+        </p>
+      </SplitImage>
+
       {/* Zielgruppen */}
       <Section tone="page" labelledBy="zielgruppen-title">
         <PanelHead
@@ -377,7 +473,7 @@ export default function Home() {
         <PanelHead
           id="ablauf-title"
           eyebrow="Ablauf"
-          title="Vom Plan zum laufenden Finder."
+          title="So entsteht Ihr Wohnungsfinder."
           aside={<p>Sie liefern Pläne und Wohnungsliste. Bilder, Modell und Einrichtung übernehmen wir. Die Dauer hängt von der Zahl der Einheiten und Ansichten ab.</p>}
         />
         <div className="panel-body" style={{ marginTop: "3rem" }}>
@@ -405,6 +501,7 @@ export default function Home() {
       </BrandCard>
 
       {/* Blog */}
+      {featured ? (
       <Section labelledBy="blog-title">
         <PanelHead
           id="blog-title"
@@ -419,11 +516,11 @@ export default function Home() {
         <div className="panel-body">
           <Link href={`/blog/${featured.slug}`} className="post-featured reveal">
             <div className="media">
-              <Image src={featured.image} alt={featured.imageAlt} fill sizes="(min-width:1024px) 55vw, 100vw" />
+              <Image src={imageUrl(featured.image)} alt={featured.imageAlt} fill sizes="(min-width:1024px) 55vw, 100vw" />
             </div>
             <div className="body">
               <p className="post-meta">
-                {featured.tag} · {formatDate(featured.date)}
+                {featured.category} · {formatDate(featured.date)}
               </p>
               <h3>{featured.title}</h3>
               <p>{featured.description}</p>
@@ -436,11 +533,11 @@ export default function Home() {
             {rest.slice(0, 3).map((post) => (
               <Link key={post.slug} href={`/blog/${post.slug}`} className="card post-card reveal">
                 <div className="media">
-                  <Image src={post.image} alt={post.imageAlt} fill sizes="(min-width:1024px) 24rem, 100vw" />
+                  <Image src={imageUrl(post.image)} alt={post.imageAlt} fill sizes="(min-width:1024px) 24rem, 100vw" />
                 </div>
                 <div className="body">
                   <p className="post-meta">
-                    {post.tag} · {formatDate(post.date)}
+                    {post.category} · {formatDate(post.date)}
                   </p>
                   <h3>{post.title}</h3>
                 </div>
@@ -449,6 +546,7 @@ export default function Home() {
           </div>
         </div>
       </Section>
+      ) : null}
 
       {/* FAQ */}
       <Section tone="page" labelledBy="faq-title">
@@ -456,14 +554,17 @@ export default function Home() {
           <div>
             <p className="eyebrow">Häufige Fragen</p>
             <h2 id="faq-title" className="type-section">
-              Kurz beantwortet.
+              Fragen zum Wohnungsfinder.
             </h2>
             <p className="text-body" style={{ marginTop: "1rem", lineHeight: 1.7 }}>
               Mehr zu Technik, Datenschutz und Ablauf finden Sie in den{" "}
               <Link href="/faq" className="inline-link">
                 ausführlichen FAQ
               </Link>
-              .
+              . Einen Überblick über Funktionen und Auswahlkriterien gibt der Ratgeber{" "}
+              <Link href="/blog/interaktiver-wohnungsfinder-was-ist-das" className="inline-link">
+                Was ist ein interaktiver Wohnungsfinder?
+              </Link>
             </p>
           </div>
           <Faq items={faq} />

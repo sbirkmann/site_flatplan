@@ -1,0 +1,236 @@
+{
+  "slug": "immobilienportale-neubau-projektinsertion",
+  "title": "Neubauprojekt inserieren: Wann Portale reichen und wann nicht",
+  "seoTitle": "Neubauprojekt inserieren: Portale richtig nutzen",
+  "description": "Neubauprojekt inserieren auf ImmoScout24 und immowelt: Stärken und Grenzen der Projektinsertion, Rolle der Projektseite und eine Kombinationsstrategie.",
+  "date": "2026-05-11",
+  "category": "Marketing",
+  "keyword": "neubauprojekt inserieren",
+  "keywords": [
+    "projektinsertion immoscout24",
+    "immowelt neubau",
+    "neubau inserieren",
+    "immobilienportale neubau",
+    "openimmo export",
+    "projektseite neubau"
+  ],
+  "image": "immobilienportale-neubau-projektinsertion.webp",
+  "imageAlt": "Schreibtisch mit zwei Monitoren, die abstrakte Raster mit Immobilienfotos zeigen, Büro im Hintergrund unscharf",
+  "intro": "Wer ein Neubauprojekt inserieren will, landet fast automatisch bei den großen Immobilienportalen. ImmoScout24 und immowelt bieten eigene Produkte für Bauträger an, mit Projektseiten, Einzelinseraten und Paketen. Die Reichweite bei aktiv Suchenden ist unbestritten.\n\nTrotzdem zeigt sich in vielen Projekten dasselbe Muster: Die Portale liefern Anfragen, aber oft unspezifische. Interessenten vergleichen Ihr Projekt im Listenformat mit Bestandswohnungen, und das, was Ihr Projekt besonders macht, geht im Raster unter. Gleichzeitig steigen die Kosten mit jeder zusätzlichen Einheit und jeder Laufzeitverlängerung.\n\nDieser Artikel ordnet ein, wie Projektinserate funktionieren, wo ihre Stärken und Grenzen liegen und wie Sie Portale und eigene Projektseite so kombinieren, dass beide ihre Aufgabe erfüllen.",
+  "takeaways": [
+    "Portale sind stark bei aktiv Suchenden und in der Phase, in der Interessenten konkret vergleichen.",
+    "Im Listenformat fehlen Lage im Haus, Ausblick, Projektkontext und ein aktueller Gesamtüberblick.",
+    "Die eigene Projektseite sollte das Ziel sein, auf das Portalinserate verweisen.",
+    "Status und Preise sollten aus einer zentralen Quelle per Export an Portale gehen, nicht doppelt gepflegt werden.",
+    "Messen Sie Anfragen je Kanal mit Wohnungsnummer, um Portalbudgets sinnvoll zu steuern."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wie Projektinserate auf Immobilienportalen funktionieren",
+      "body": "Die großen Portale unterscheiden bei Neubau in der Regel zwischen zwei Ebenen. Es gibt eine **Projektdarstellung**, die das Vorhaben als Ganzes vorstellt, mit Beschreibung, Bildern und einer Übersicht der verfügbaren Einheiten. Darunter hängen **Einzelinserate** für Wohnungen oder Wohnungstypen, die in der normalen Suche erscheinen.\n\nBuchbar sind meist Pakete mit einer bestimmten Anzahl an Inseraten und einer Laufzeit, dazu Zusatzleistungen wie hervorgehobene Platzierung oder Unterstützung bei der Gestaltung. Die Konditionen ändern sich regelmäßig und hängen von Region und Projektgröße ab. Prüfen Sie die aktuellen Angebote direkt beim Portal.\n\nTechnisch werden Inserate entweder manuell im Portal angelegt oder über eine Schnittstelle aus dem CRM oder einer anderen Software übertragen. Der Branchenstandard dafür ist [OpenImmo](https://www.openimmo.de), ein XML-Format für den Austausch von Immobiliendaten. Was dabei zu beachten ist, beschreibt der Beitrag [OpenImmo-Schnittstelle erklärt](/blog/openimmo-schnittstelle-erklaert)."
+    },
+    {
+      "type": "cards",
+      "heading": "Stärken: Reichweite bei aktiven Suchenden",
+      "items": [
+        {
+          "title": "Suchende mit konkretem Bedarf",
+          "text": "Wer auf einem Portal einen Suchfilter für Ort, Zimmer und Preis setzt, ist meist schon in der Entscheidungsphase. Diese Menschen erreichen Sie dort ohne eigene Werbeaufbauarbeit."
+        },
+        {
+          "title": "Vertraute Umgebung",
+          "text": "Interessenten kennen Bedienung und Ablauf. Die Schwelle zur ersten Anfrage ist niedrig."
+        },
+        {
+          "title": "Gespeicherte Suchen",
+          "text": "Portale benachrichtigen ihre Nutzer, sobald ein passendes Inserat erscheint. Ein neues Projekt wird so auch ohne Kampagne bemerkt."
+        },
+        {
+          "title": "Regionale Sichtbarkeit",
+          "text": "In Märkten mit vielen Suchenden und wenig Angebot erzeugt bereits ein einfaches Inserat Anfragen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Schwächen: Vergleichbarkeit, Kontext und Kosten",
+      "body": "Die Stärke der Portale ist zugleich ihre Grenze. Sie sind für den Vergleich gebaut, nicht für die Präsentation eines einzelnen Projekts.\n\n- **Vergleich mit Bestand:** Im Suchergebnis steht Ihre Neubauwohnung neben einer gebrauchten Wohnung mit niedrigerem Quadratmeterpreis. Dass dahinter ein anderes Energieniveau, eine Gewährleistung und moderne Grundrisse stehen, erschließt sich im Raster nicht.\n- **Fehlender Kontext im Haus:** Ein Inserat zeigt Bilder und einen Grundriss. Ob die Wohnung zur Straße oder zum Park liegt, welche Nachbarn sie hat, wie die Sonne steht, bleibt offen.\n- **Kein Gesamtüberblick:** Interessenten sehen selten auf einen Blick, welche Einheiten noch frei sind und wie sie sich unterscheiden.\n- **Status-Pflege:** Jede Reservierung muss auch im Portal nachgezogen werden. Bei manueller Pflege entstehen schnell Inserate für Wohnungen, die längst vergeben sind.\n- **Kosten pro Einheit:** Je mehr Einheiten einzeln inseriert werden und je länger die Vermarktung dauert, desto höher die Gesamtkosten.\n- **Anfragequalität:** Anfragen kommen oft mit Standardtext und ohne klaren Bezug. Der Vertrieb muss erst herausfinden, was der Interessent eigentlich sucht."
+    },
+    {
+      "type": "compare",
+      "heading": "Portalinserat und eigene Projektseite im Vergleich",
+      "left": {
+        "title": "Nur Portalinserat",
+        "items": [
+          "Präsentation im einheitlichen Portallayout",
+          "Wohnung erscheint ohne Lage im Gebäude",
+          "Konkurrenzangebote direkt daneben",
+          "Daten und Kontakte liegen beim Portal",
+          "Kosten laufen pro Inserat und Laufzeit"
+        ]
+      },
+      "right": {
+        "title": "Portalinserat plus eigene Projektseite",
+        "items": [
+          "Portal bringt Reichweite, Projektseite erklärt das Projekt",
+          "Interaktive Fassade, Etagenplan, Grundriss und Rundgang",
+          "Keine Ablenkung durch andere Anbieter",
+          "Anfragen kommen direkt beim Bauträger an, mit Wohnungsnummer",
+          "Projektseite bleibt nach Paketende bestehen"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Die eigene Projektseite als Ziel der Portale",
+      "body": "Die sinnvollste Rolle der Portale ist die eines Zubringers. Das Inserat weckt Interesse und beantwortet die Grundfragen. Für die Vertiefung verweist es auf die eigene Projektseite, wo Interessenten das Projekt vollständig erleben: alle Einheiten mit Live-Status, Wohnungen auf der Fassade anklicken, Grundriss, 360°-Rundgang, Sonnenstand und Exposé.\n\nDamit das funktioniert, braucht die Projektseite drei Dinge:\n\n- **Eine einprägsame Adresse**, die im Inserat, auf dem Bauschild und in Anzeigen gleich ist.\n- **Einen schnellen Einstieg**, der direkt zu den verfügbaren Wohnungen führt, nicht zu einem langen Imagetext.\n- **Einen klaren Anfrageweg** je Wohnung, damit der Interessent nicht wieder bei Null anfängt.\n\nWie eine solche Seite aufgebaut ist, beschreibt der Beitrag [Projektwebseite im Neubau](/blog/projektwebseite-neubau). Für Bauträger ist das Thema auch unter [Lösungen für Bauträger](/branchen/bautraeger) zusammengefasst."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Portalrichtlinien beachten",
+      "body": "Portale regeln, welche Links und Kontaktangaben in Inseraten erlaubt sind. Prüfen Sie vorab die Bedingungen Ihres Pakets. Oft ist ein Verweis auf die Projektwebseite in der Projektdarstellung möglich, in Einzelinseraten aber eingeschränkt."
+    },
+    {
+      "type": "steps",
+      "heading": "Status-Abgleich über Export",
+      "intro": "Die größte operative Fehlerquelle bei Portalen ist der doppelte Datenbestand. So halten Sie Inserate automatisch aktuell.",
+      "items": [
+        {
+          "title": "Eine führende Datenquelle festlegen",
+          "text": "Preis, Fläche, Status und Beschreibung jeder Wohnung werden an genau einer Stelle gepflegt, im CRM oder in der Vertriebssoftware."
+        },
+        {
+          "title": "OpenImmo-Export einrichten",
+          "text": "Aus dieser Quelle wird regelmäßig ein OpenImmo-Datensatz erzeugt und per Übertragung an die Portale geliefert."
+        },
+        {
+          "title": "Statusregeln definieren",
+          "text": "Reservierte und verkaufte Einheiten werden automatisch deaktiviert oder als nicht verfügbar markiert. Freigaben aktivieren das Inserat wieder."
+        },
+        {
+          "title": "Bilder und Grundrisse zuordnen",
+          "text": "Jede Einheit bekommt eindeutig benannte Medien, damit der Export die richtigen Dateien mitliefert."
+        },
+        {
+          "title": "Testlauf und Kontrolle",
+          "text": "Vor dem Start einige Inserate im Portal prüfen. Danach Stichproben nach jeder größeren Preis- oder Statusänderung."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Welche Einheiten Sie auf Portalen inserieren sollten",
+      "intro": "Nicht jede Wohnung braucht ein eigenes Inserat. Diese Abwägung hilft bei der Auswahl.",
+      "columns": [
+        "Situation",
+        "Empfehlung",
+        "Begründung"
+      ],
+      "rows": [
+        [
+          "Großes Projekt, viele ähnliche Einheiten",
+          "Je Wohnungstyp ein Inserat, Verweis auf Projektseite",
+          "Spart Kosten, Detailauswahl erfolgt im Wohnungsfinder"
+        ],
+        [
+          "Kleines Projekt mit wenigen Einheiten",
+          "Alle freien Einheiten einzeln",
+          "Jede Wohnung ist eigenständig und gut auffindbar"
+        ],
+        [
+          "Schwer vermarktbare Einheiten",
+          "Gezielt einzeln, mit klaren Vorteilen im Titel",
+          "Eigene Sichtbarkeit für das, was liegen bleibt"
+        ],
+        [
+          "Restvermarktung",
+          "Alle Restwohnungen einzeln, Preisänderungen sichtbar",
+          "Suchende mit gespeicherten Suchen werden erneut erreicht"
+        ],
+        [
+          "Vor dem offiziellen Vertriebsstart",
+          "Projektdarstellung ohne Einzelinserate, Verweis auf Warteliste",
+          "Interesse sammeln, ohne zu früh Preise festzulegen"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Immowelt Neubau, ImmoScout24 und weitere Kanäle",
+      "body": "Ob Sie ein Projekt bei ImmoScout24, bei immowelt oder bei beiden inserieren, hängt vor allem von der Region und der Zielgruppe ab. Fragen Sie in der Vorbereitungsphase konkret nach den Zugriffszahlen für Ihren Standort und vergleichen Sie, wie viele vergleichbare Projekte dort bereits gelistet sind.\n\nNeben den großen Plattformen gibt es spezialisierte Neubauportale und regionale Angebote. Sie liefern oft weniger, aber gezieltere Kontakte. Kapitalanleger erreichen Sie häufig über andere Wege als Eigennutzer, etwa über Vertriebspartner oder Netzwerke.\n\nEntscheidend ist, dass Sie die Kanäle nicht nach Gefühl bewerten, sondern nach Ergebnis. Ein Portal, das viele Anfragen, aber kaum Reservierungen bringt, ist teurer als es auf den ersten Blick wirkt.\n\nEine bewährte Aufteilung nach Vertriebsphase sieht so aus:\n\n- **Vor dem Start:** Projektseite mit Warteliste, Bauschild mit QR-Code, gezielte Anzeigen. Portale höchstens mit einer Projektdarstellung.\n- **Launch:** Projektdarstellung auf den relevanten Portalen, Inserate je Wohnungstyp, Verweis auf die Projektseite. Wartelistenkontakte werden vor den Portalnutzern informiert.\n- **Laufender Vertrieb:** Export hält Inserate aktuell. Budgets wandern zu den Kanälen, die messbar Reservierungen bringen.\n- **Restvermarktung:** Einzelinserate für alle Restwohnungen, Preis-Alarm für vorgemerkte Interessenten, gezielte Reaktivierung.\n\nMehr zu den einzelnen Phasen lesen Sie im [Leitfaden Neubau vermarkten](/blog/neubau-vermarkten-leitfaden)."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste vor dem Inserieren",
+      "items": [
+        "Projektseite mit Live-Status und Anfrage je Wohnung ist online",
+        "Eine zentrale Datenquelle für Preise und Status ist festgelegt",
+        "OpenImmo-Export ist eingerichtet und getestet",
+        "Inseratstitel nennen den wichtigsten Vorteil, nicht nur die Zimmerzahl",
+        "Visualisierungen sind als solche gekennzeichnet, Energiekennwerte vollständig",
+        "Anfragen aus Portalen werden im CRM mit Herkunft erfasst",
+        "Auswertung je Kanal ist vorbereitet: Anfragen, Termine, Reservierungen",
+        "Laufzeiten und Kündigungsfristen der Pakete sind notiert"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Herkunft immer mitführen",
+      "body": "Kennzeichnen Sie Links aus Portalen, Anzeigen und QR-Codes mit UTM-Parametern. So sehen Sie auf der Projektseite, welcher Kanal Besucher bringt, die anschließend eine konkrete Wohnung anfragen. Wie das geht, beschreibt der Beitrag „UTM-Tracking für Neubau-Kampagnen“."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Kosten im Blick behalten",
+      "body": "Pakete laufen oft über feste Zeiträume und verlängern sich je nach Vertrag automatisch. Notieren Sie Laufzeiten und Kündigungsfristen und prüfen Sie vor jeder Verlängerung, wie viele Reservierungen der Kanal im letzten Zeitraum tatsächlich gebracht hat. Inserate für bereits verkaufte Einheiten kosten Geld und schaden der Glaubwürdigkeit."
+    },
+    {
+      "type": "text",
+      "heading": "Gute Portalinserate für Neubauwohnungen",
+      "body": "Wenn Sie inserieren, dann richtig. Ein Neubau-Inserat konkurriert im Suchergebnis mit Bestandsangeboten und muss in wenigen Sekunden zeigen, warum es anders ist.\n\n- **Titel mit Vorteil:** „3 Zimmer mit Südwestloggia, KfW-Standard, Fertigstellung Herbst“ sagt mehr als „Schöne 3-Zimmer-Wohnung“.\n- **Erstes Bild mit Aussage:** Ein Rendering der Fassade oder des Wohnraums, klar als Visualisierung gekennzeichnet. Grundrisse gehören an die zweite oder dritte Stelle.\n- **Neubauvorteile konkret:** Energiestandard, Gewährleistung, moderne Haustechnik, barrierearme Zugänge, jeweils sachlich und belegbar.\n- **Kosten ehrlich:** Kaufpreis, Stellplatzpreis und Hinweis auf Kaufnebenkosten, damit der Vergleich mit Bestand fair ausfällt.\n- **Verweis auf die Projektseite:** sofern das Portal es erlaubt, mit dem Hinweis, dass dort alle Einheiten mit aktuellem Status zu sehen sind.\n\nAktualisieren Sie Inserate nicht nur beim Status, sondern auch beim Baufortschritt. Fotos vom Richtfest oder vom fertigen Rohbau zeigen Suchenden, dass das Projekt real ist. Gerade in späten Vertriebsphasen ist das ein starkes Argument, das im ursprünglichen Inserat noch fehlte."
+    },
+    {
+      "type": "text",
+      "heading": "Portalanbindung mit flatplan.de",
+      "body": "flatplan.de bietet einen OpenImmo-Export, über den Wohnungsdaten aus dem Wohnungsfinder an Portale oder ein CRM übergeben werden können. Wohnungsfinder, Preisliste und Exposé greifen auf denselben Datenbestand zu. Optional ist eine Anbindung an onOffice, Propstack oder Flowfact möglich. Anfragen aus allen Kanälen kommen mit Wohnungsnummer und UTM-Herkunft im Dashboard an. Details finden Sie unter [Integrationen](/funktionen/integrationen)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie kann ich ein Neubauprojekt auf Immobilienportalen inserieren?",
+      "a": "Die großen Portale bieten eigene Produkte für Bauträger mit Projektdarstellung und Einzelinseraten an. Inserate werden manuell angelegt oder per OpenImmo-Schnittstelle aus Ihrer Software übertragen."
+    },
+    {
+      "q": "Reicht eine Projektinsertion auf ImmoScout24 aus?",
+      "a": "Für Reichweite bei aktiven Suchenden oft ja. Für die vollständige Präsentation des Projekts, den Überblick über freie Einheiten und qualifizierte Anfragen ist eine eigene Projektseite in der Regel die bessere Ergänzung."
+    },
+    {
+      "q": "Muss ich jede Wohnung einzeln inserieren?",
+      "a": "Nicht zwingend. Bei großen Projekten genügt oft ein Inserat je Wohnungstyp mit Verweis auf die Projektseite. Kleine Projekte und Restwohnungen profitieren eher von Einzelinseraten."
+    },
+    {
+      "q": "Wie verhindere ich veraltete Inserate?",
+      "a": "Pflegen Sie Status und Preis an einer zentralen Stelle und übertragen Sie die Daten automatisch per OpenImmo-Export an die Portale. Reservierte Einheiten werden so automatisch deaktiviert."
+    },
+    {
+      "q": "Welche Kennzahl ist für die Portalbewertung entscheidend?",
+      "a": "Nicht die Zahl der Anfragen, sondern die Zahl der Reservierungen und Beurkundungen je Kanal im Verhältnis zu den Kosten."
+    },
+    {
+      "q": "Wann sollte ich ein Neubauprojekt auf Portalen inserieren?",
+      "a": "In der Regel mit dem offiziellen Vertriebsstart, wenn Preise feststehen und die Projektseite mit allen Einheiten online ist. Vorher kann eine Projektdarstellung ohne Einzelinserate sinnvoll sein, um auf eine Warteliste zu verweisen. Zu frühe Einzelinserate ohne verbindliche Preise erzeugen Anfragen, die der Vertrieb noch nicht bedienen kann, und verbrauchen Laufzeit aus dem gebuchten Paket, bevor die eigentliche Vermarktung beginnt."
+    }
+  ],
+  "related": [
+    "projektwebseite-neubau",
+    "openimmo-schnittstelle-erklaert",
+    "neubau-vermarkten-leitfaden"
+  ],
+  "cta": {
+    "title": "Portale als Zubringer, Projektseite als Ziel",
+    "text": "Mit flatplan.de erhalten Sie einen Wohnungsfinder mit Live-Status, OpenImmo-Export und Anfragen mit Wohnungsnummer, damit Portalbesucher bei Ihnen ankommen."
+  }
+}

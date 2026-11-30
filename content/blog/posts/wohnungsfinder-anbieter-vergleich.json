@@ -1,0 +1,304 @@
+{
+  "slug": "wohnungsfinder-anbieter-vergleich",
+  "title": "Wohnungsfinder-Anbieter im Vergleich: Kriterien für Bauträger",
+  "seoTitle": "Wohnungsfinder-Anbieter im Vergleich: Kriterien",
+  "description": "Wohnungsfinder-Anbieter vergleichen: Agentur, Plattform oder CRM-Modul, Kosten, Statuspflege, Hosting und Schnittstellen. Mit Fragenkatalog zur Auswahl.",
+  "date": "2026-08-12",
+  "category": "Vorverkauf",
+  "keyword": "wohnungsfinder anbieter",
+  "keywords": [
+    "wohnungsfinder software",
+    "3d wohnungsfinder",
+    "apartment selector software",
+    "wohnungsfinder kosten",
+    "proptech neubau"
+  ],
+  "image": "wohnungsfinder-anbieter-vergleich.webp",
+  "imageAlt": "Zwei Personen in einem Besprechungsraum sehen sich große ausgedruckte Gebäuderenderings auf einem Tisch an, Gesichter nicht sichtbar",
+  "intro": "Wer Wohnungsfinder-Anbieter vergleicht, stößt schnell auf sehr unterschiedliche Angebote: 3D-Studios, die einen individuellen Finder als Teil eines Visualisierungspakets bauen, Software-Plattformen, die den Finder je Projekt als Dienst bereitstellen, und CRM-Systeme, die eine Wohnungsübersicht als Modul mitbringen. Auf den ersten Blick sehen die Ergebnisse ähnlich aus. Im Vertriebsalltag unterscheiden sie sich erheblich.\n\nDieser Artikel hilft Bauträgern, Projektentwicklern und Maklern, die richtigen Kriterien anzulegen. Er erklärt die drei Anbieterarten, die gängigen Kostenmodelle, worauf es bei Datenpflege, Hosting und Schnittstellen ankommt, und endet mit einem Fragenkatalog, den Sie direkt in Ihre Anbieteranfrage übernehmen können.",
+  "takeaways": [
+    "Es gibt drei Anbieterarten: Agentur bzw. 3D-Studio, Software-Plattform je Projekt und CRM-Modul. Jede hat ihre eigene Stärke.",
+    "Vergleichen Sie Kosten über die gesamte Vermarktungsdauer, inklusive Bildmaterial, Pflege, Hosting und Änderungen.",
+    "Das wichtigste Alltagskriterium ist die Statuspflege: Wer ändert den Status, wie schnell, und gilt er überall gleichzeitig?",
+    "Hosting-Standort, Messung ohne Cookie-Banner und Rollenrechte sind Fragen, die vor dem Vertragsschluss geklärt werden sollten.",
+    "Schnittstellen zu CRM, Portalen und Exporten entscheiden, ob der Finder Insel oder Teil des Vertriebsprozesses wird."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Agentur-Lösung, Plattform oder CRM-Modul",
+      "body": "**Agentur oder 3D-Studio:** Viele Visualisierungsstudios bieten neben Renderings und Rundgängen einen interaktiven Wohnungsfinder an. Der Finder wird für das Projekt individuell gebaut und gestalterisch eng mit den Visualisierungen verzahnt. Stärke ist die Inszenierung. Offene Fragen betreffen meist den Betrieb nach dem Start: Statuspflege, Hosting, Updates und Kosten für Änderungen.\n\n**Software-Plattform je Projekt:** Ein Anbieter stellt einen standardisierten Wohnungsfinder als Dienst bereit, der je Projekt mit eigenem Bildmaterial und Daten befüllt wird. Stärke ist der Betrieb: Dashboard für den Vertrieb, laufende Weiterentwicklung, Hosting und Support aus einer Hand, standardisierte Schnittstellen. Die Gestaltung folgt den Möglichkeiten der Plattform.\n\n**CRM- oder Vertriebssoftware-Modul:** Einige Branchenlösungen für Makler und Bauträger enthalten eine Projekt- oder Einheitenübersicht, teils mit grafischer Darstellung. Stärke ist die direkte Verbindung zu Kontakten und Prozessen. Die öffentliche Präsentation für Interessenten ist oft weniger ausgeprägt als bei spezialisierten Anbietern.\n\nDie Grenzen verschwimmen: Agenturen arbeiten mit eigenen Baukästen, Plattformen bieten Visualisierungen über Partner an, CRM-Anbieter binden spezialisierte Finder an. Fragen Sie deshalb immer konkret, was im Angebot enthalten ist."
+    },
+    {
+      "type": "table",
+      "heading": "Wohnungsfinder-Software nach Anbieterart",
+      "intro": "Die Übersicht zeigt typische Merkmale. Einzelne Anbieter können davon abweichen.",
+      "columns": [
+        "Kriterium",
+        "Agentur / 3D-Studio",
+        "Plattform je Projekt",
+        "CRM-Modul"
+      ],
+      "rows": [
+        [
+          "Gestaltungsfreiheit",
+          "Hoch",
+          "Mittel, mit eigenem Bildmaterial",
+          "Gering bis mittel"
+        ],
+        [
+          "Statuspflege durch Vertrieb",
+          "Je nach Umsetzung",
+          "Meist eigenes Dashboard",
+          "Direkt im CRM"
+        ],
+        [
+          "Vorlaufzeit",
+          "Abhängig vom Umfang",
+          "Meist kürzer",
+          "Abhängig von CRM-Einrichtung"
+        ],
+        [
+          "Hosting und Updates",
+          "Separat zu klären",
+          "Im Dienst enthalten",
+          "Im CRM enthalten"
+        ],
+        [
+          "Visualisierungen",
+          "Aus einer Hand",
+          "Teils über Partner",
+          "Meist extern"
+        ],
+        [
+          "Anbindung an CRM",
+          "Projektindividuell",
+          "Standardschnittstellen",
+          "Nativ"
+        ],
+        [
+          "Typisches Kostenmodell",
+          "Festpreis",
+          "Je Projekt oder Laufzeit",
+          "Teil der CRM-Lizenz oder Zusatzmodul"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wohnungsfinder-Kosten: Festpreis, Lizenz, Laufzeit",
+      "body": "Die Angebote lassen sich selten direkt vergleichen, weil die Kosten an unterschiedlichen Stellen anfallen. Drei Modelle sind verbreitet.\n\n**Festpreis:** Einmalige Zahlung für Entwicklung und Einrichtung. Wirkt übersichtlich, aber prüfen Sie, was danach kostet: Hosting, Wartung, Sicherheitsupdates, Statusänderungen durch die Agentur, Anpassungen bei Planänderungen, Abschaltung nach Projektende.\n\n**Lizenz je Projekt:** Ein Betrag je Bauvorhaben, oft mit fester Laufzeit. Enthalten sind typischerweise Hosting, Pflege-Dashboard und Support. Prüfen Sie, wie Verlängerungen abgerechnet werden, falls die Vermarktung länger dauert.\n\n**Laufende Gebühr:** Monatlich oder jährlich, unabhängig von der Zahl der Projekte oder gestaffelt. Passt zu Unternehmen mit vielen parallelen Projekten.\n\nIn allen Modellen kommen häufig Kosten für Bildmaterial hinzu: Fassadenrendering, 3D-Modell, 3D-Grundrisse, Rundgänge. Diese Posten können den größten Teil der Gesamtkosten ausmachen. Was die Visualisierung beeinflusst, beschreibt der Artikel [3D-Visualisierung im Neubau: Kosten](/blog/3d-visualisierung-neubau-kosten)."
+    },
+    {
+      "type": "table",
+      "heading": "Gesamtkosten über die Vermarktungsdauer erfassen",
+      "intro": "Tragen Sie für jedes Angebot alle Posten über die erwartete Vermarktungsdauer ein. So vergleichen Sie Gleiches mit Gleichem.",
+      "columns": [
+        "Kostenposten",
+        "Frage an den Anbieter"
+      ],
+      "rows": [
+        [
+          "Einrichtung",
+          "Was kostet der Start, und was ist enthalten?"
+        ],
+        [
+          "Bildmaterial",
+          "Sind Rendering, 3D-Modell und Grundrisse enthalten oder separat?"
+        ],
+        [
+          "Laufende Gebühr",
+          "Wie hoch, für welchen Zeitraum, mit welcher Kündigungsfrist?"
+        ],
+        [
+          "Hosting und Wartung",
+          "Enthalten oder zusätzlich?"
+        ],
+        [
+          "Statuspflege",
+          "Pflegen wir selbst, oder kostet jede Änderung?"
+        ],
+        [
+          "Änderungen bei Planänderung",
+          "Was kostet eine geänderte Wohnung oder ein neuer Bauabschnitt?"
+        ],
+        [
+          "Schnittstellen",
+          "Kostet die CRM-Anbindung oder ein Export extra?"
+        ],
+        [
+          "Verlängerung",
+          "Was passiert, wenn die Vermarktung länger dauert?"
+        ],
+        [
+          "Projektende",
+          "Archivierung, Datenexport, Abschaltung: wie und zu welchen Kosten?"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Der günstige Start ist nicht immer günstig",
+      "body": "Ein niedriger Festpreis kann teuer werden, wenn jede Statusänderung ein Ticket bei der Agentur ist oder Hosting separat berechnet wird. Rechnen Sie die erwartete Vermarktungsdauer durch, inklusive Änderungen, bevor Sie Angebote vergleichen."
+    },
+    {
+      "type": "text",
+      "heading": "Datenpflege und Statuspflege im Alltag",
+      "body": "Im Vertriebsalltag ist die Statuspflege der Punkt, an dem sich Lösungen am deutlichsten unterscheiden. In einem laufenden Projekt ändern sich Status und Preise häufig: Reservierung, Rücktritt, Notartermin, Preisanpassung, Freigabe eines neuen Hauses. Jede Verzögerung erzeugt Anfragen zu vergebenen Einheiten oder, schlimmer, doppelte Zusagen.\n\nFragen Sie deshalb sehr konkret:\n\n- Wer kann den Status ändern, und wie viele Klicks braucht es?\n- Ist die Änderung sofort überall sichtbar, auch im eingebetteten Finder und im Verkaufsbüro?\n- Können Makler und Vertriebspartner eigene Zugänge mit eingeschränkten Rechten erhalten?\n- Wird protokolliert, wer wann welchen Status geändert hat?\n- Lassen sich Preise gesammelt importieren, etwa aus einer Excel-Datei?\n- Kann der Status aus dem CRM übernommen werden, damit er nur an einer Stelle gepflegt wird?\n\nLassen Sie sich die Pflege in einer Demo zeigen, nicht nur die Ansicht für Interessenten. Ideal ist, wenn die Person, die später pflegt, an der Demo teilnimmt."
+    },
+    {
+      "type": "text",
+      "heading": "Hosting, Datenschutz und Cookie-Banner",
+      "body": "Der Wohnungsfinder verarbeitet Anfragen mit personenbezogenen Daten. Damit gehören Datenschutzfragen in jede Anbieterauswahl.\n\n**Hosting-Standort:** Wo stehen die Server, und welche Unterauftragnehmer sind beteiligt, etwa für E-Mail-Versand? Hosting in Deutschland oder der EU vermeidet Fragen des Drittlandtransfers.\n\n**Auftragsverarbeitung:** Der Anbieter sollte einen Vertrag zur Auftragsverarbeitung bereitstellen und seine technischen und organisatorischen Maßnahmen beschreiben.\n\n**Messung und Cookie-Banner:** Setzt der Finder Cookies oder bindet er Dienste ein, die eine Einwilligung erfordern? Ein eingebetteter Finder kann ein Banner auf Ihrer ganzen Projektseite nötig machen. Datensparsame Messung ohne Cookies ist eine Alternative.\n\n**Sicherheit:** Zwei-Faktor-Anmeldung für das Dashboard, Rollen und Rechte, regelmäßige Sicherungen. Hintergründe im Artikel [DSGVO im Immobilienmarketing](/blog/dsgvo-immobilienmarketing). Dieser Abschnitt ist keine Rechtsberatung."
+    },
+    {
+      "type": "table",
+      "heading": "Schnittstellen und Exporte",
+      "intro": "Ein Wohnungsfinder sollte sich in die vorhandene Systemlandschaft einfügen. Diese Schnittstellen sind im Neubau besonders relevant.",
+      "columns": [
+        "Schnittstelle",
+        "Wofür",
+        "Worauf achten"
+      ],
+      "rows": [
+        [
+          "CRM-Anbindung",
+          "Anfragen und Status mit dem Maklersystem abgleichen",
+          "Welche Systeme? Etwa onOffice, Propstack, Flowfact. In welche Richtung?"
+        ],
+        [
+          "OpenImmo-Export",
+          "Einheiten an Portale oder andere Systeme übergeben",
+          "Welche Felder, wie oft, für welche Empfänger?"
+        ],
+        [
+          "Webhook",
+          "Andere Systeme bei neuen Anfragen oder Statusänderungen benachrichtigen",
+          "Welche Ereignisse werden gesendet?"
+        ],
+        [
+          "REST-API",
+          "Daten programmatisch abfragen, etwa für Berichte oder eigene Anwendungen",
+          "Lesend oder schreibend? Dokumentation vorhanden?"
+        ],
+        [
+          "Preisliste als CSV/Excel",
+          "Auswertung, Bankberichte, Abstimmung mit Partnern",
+          "Aktueller Stand jederzeit abrufbar?"
+        ],
+        [
+          "Einbettung",
+          "Finder in die Projektseite integrieren",
+          "Per iframe oder eigene Domain, mobil voll nutzbar?"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "3D-Wohnungsfinder: Bildmaterial und Visualisierung",
+      "body": "Ein Wohnungsfinder ist nur so überzeugend wie sein Bildmaterial. Klären Sie früh, wer Fassadenansicht, 3D-Modell, Grundrisse und Rundgänge liefert. Manche Anbieter erstellen alles selbst, andere übernehmen vorhandenes Material, wieder andere arbeiten mit Partnern. Bei flatplan.de kommen 3D-Modelle und Renderings auf Wunsch von der Immowoo Group.\n\nWichtig ist, ob vorhandenes Material verwendet werden kann. Wenn ein Architekturbüro bereits Renderings erstellt hat, sollte der Finder darauf aufsetzen können. Fragen Sie auch nach den Nutzungsrechten am erstellten Material, falls Sie es in Exposés, Anzeigen und am Bauzaun einsetzen wollen."
+    },
+    {
+      "type": "text",
+      "heading": "Typische Fehler bei der Wahl der Wohnungsfinder-Software",
+      "body": "Der häufigste Fehler ist, nach der schönsten Präsentation zu entscheiden. Eine aufwendige Kamerafahrt beeindruckt in der Präsentation, hilft aber wenig, wenn der Status zwei Tage hinterherhinkt oder der Finder auf dem Smartphone kaum bedienbar ist. Bewerten Sie zuerst die Pflichtfunktionen und den Pflegealltag, dann die Inszenierung.\n\nDer zweite Fehler ist, die Laufzeit zu unterschätzen. Neubauvermarktung dauert häufig länger als geplant, etwa wenn sich Baugenehmigung oder Fertigstellung verschieben oder einzelne Einheiten lange frei bleiben. Ein Angebot, das nach zwölf Monaten teuer verlängert werden muss oder bei dem Hosting plötzlich separat berechnet wird, verändert die Rechnung.\n\nDer dritte Fehler betrifft Insellösungen. Wenn Anfragen aus dem Finder per E-Mail kommen, der Status im CRM gepflegt wird und die Preisliste in Excel liegt, entstehen drei Wahrheiten. Klären Sie vor der Entscheidung, welches System führend ist und wie die anderen davon erfahren.\n\nDer vierte Fehler: Partner vergessen. Arbeiten Sie mit mehreren Maklern, brauchen alle denselben Stand und eigene Zugänge. Ein Finder ohne Rollenkonzept führt dazu, dass Zugangsdaten geteilt werden oder Partner mit veralteten Listen arbeiten."
+    },
+    {
+      "type": "steps",
+      "heading": "Wohnungsfinder-Anbieter auswählen: der Ablauf",
+      "intro": "Ein strukturierter Auswahlprozess spart Diskussionen und macht Angebote vergleichbar.",
+      "items": [
+        {
+          "title": "Anforderungen klären",
+          "text": "Projektgröße, Vermarktungsdauer, vorhandenes Bildmaterial, eingesetztes CRM, Vertriebspartner, Budgetrahmen."
+        },
+        {
+          "title": "Muss und Kann trennen",
+          "text": "Pflichtfunktionen wie Live-Status, Grundriss, Filter und Anfrage mit Wohnungsnummer von Zusatzfunktionen trennen."
+        },
+        {
+          "title": "Drei Anbieter anfragen",
+          "text": "Möglichst je eine Anbieterart, mit demselben Fragenkatalog."
+        },
+        {
+          "title": "Live-Demo verlangen",
+          "text": "Interessentenansicht auf dem Smartphone und Pflegeoberfläche im Dashboard."
+        },
+        {
+          "title": "Referenzen ansehen",
+          "text": "Laufende Projekte im Netz öffnen und selbst ausprobieren."
+        },
+        {
+          "title": "Gesamtkosten rechnen",
+          "text": "Alle Posten über die erwartete Vermarktungsdauer, inklusive Bildmaterial und Änderungen."
+        },
+        {
+          "title": "Vertrag prüfen",
+          "text": "Laufzeit, Kündigung, AV-Vertrag, Nutzungsrechte, Datenexport bei Projektende."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Fragenkatalog für die Anbieterauswahl",
+      "items": [
+        "Gibt es eine öffentliche Live-Demo, die ich auf dem Smartphone testen kann?",
+        "Wie wird der Status gepflegt, und ist er sofort überall aktuell?",
+        "Gibt es Rollen für Vertriebspartner, Makler und Agenturen?",
+        "Wird jede Änderung protokolliert?",
+        "Enthält jede Anfrage automatisch die Wohnungsnummer?",
+        "Welche CRM-Systeme werden angebunden, und in welche Richtung fließen Daten?",
+        "Gibt es OpenImmo-Export, Webhook, API und Preislisten-Export?",
+        "Wo wird gehostet, welche Unterauftragnehmer gibt es, liegt ein AV-Vertrag vor?",
+        "Braucht der Finder ein Cookie-Banner?",
+        "Gibt es Zwei-Faktor-Anmeldung und tägliche Sicherungen?",
+        "Wer liefert Renderings und 3D-Modelle, und wer hält die Nutzungsrechte?",
+        "Welche Kosten fallen über die gesamte Laufzeit an, inklusive Änderungen?",
+        "Was passiert mit Daten und Finder nach Projektende?"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Den Vertrieb mitentscheiden lassen",
+      "body": "Die Entscheidung für einen Wohnungsfinder fällt oft im Marketing oder in der Geschäftsführung. Genutzt wird er aber täglich vom Vertrieb. Beziehen Sie die Person ein, die Status pflegt und Anfragen bearbeitet. Sie erkennt Schwächen in der Pflegeoberfläche schneller als jede Präsentation."
+    },
+    {
+      "type": "text",
+      "heading": "Wo flatplan.de einzuordnen ist",
+      "body": "flatplan.de ist eine Plattform, die den Wohnungsfinder je Projekt als Dienst bereitstellt: Wohnungen auf der Fassade oder im 3D-Modell anklicken, Live-Status, Etagenplan, Grundriss, 360°-Rundgang und Sonnenstand-Simulation, Anfragen mit Wohnungsnummer, Dashboard mit Rollen und Änderungsprotokoll, Hosting in Deutschland, Messung ohne Cookie-Banner. CRM-Anbindung an onOffice, Propstack oder Flowfact ist optional, dazu kommen OpenImmo-Export, Webhook und lesende REST-API. Was ein Projekt kostet, sehen Sie unter [Preise](/preise), den vollen Funktionsumfang unter [Features](/features). Wie der Wohnungsfinder grundsätzlich funktioniert, erklärt der Artikel [Was ist ein interaktiver Wohnungsfinder?](/blog/interaktiver-wohnungsfinder-was-ist-das)"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was kostet ein Wohnungsfinder?",
+      "a": "Das hängt stark von Anbieterart, Projektgröße und Bildmaterial ab. Vergleichen Sie immer die Gesamtkosten über die Vermarktungsdauer, einschließlich Renderings, Hosting, Pflege und Änderungen, nicht nur den Einstiegspreis."
+    },
+    {
+      "q": "Ist ein individuell gebauter Wohnungsfinder besser als eine Plattform?",
+      "a": "Nicht grundsätzlich. Individuelle Lösungen bieten mehr Gestaltungsfreiheit, Plattformen in der Regel einfachere Pflege, laufende Weiterentwicklung und standardisierte Schnittstellen. Entscheidend ist, was für Ihr Projekt und Ihren Vertriebsalltag wichtiger ist."
+    },
+    {
+      "q": "Kann ich vorhandene Renderings verwenden?",
+      "a": "Bei vielen Anbietern ja. Fragen Sie nach den Anforderungen an Auflösung und Perspektive. Für den Einstieg über die Fassade braucht es eine Ansicht, auf der alle Einheiten erkennbar sind."
+    },
+    {
+      "q": "Brauche ich ein CRM, um einen Wohnungsfinder zu nutzen?",
+      "a": "Nein. Viele Lösungen bringen ein eigenes Dashboard für Status und Anfragen mit. Eine CRM-Anbindung ist sinnvoll, wenn Ihr Vertrieb bereits mit einem CRM arbeitet und Daten nicht doppelt pflegen soll."
+    },
+    {
+      "q": "Wie lange dauert die Einführung?",
+      "a": "Das hängt vor allem davon ab, ob Bildmaterial vorhanden ist. Mit fertigen Renderings und Plänen geht es deutlich schneller als mit einem Finder, für den erst ein 3D-Modell erstellt werden muss."
+    }
+  ],
+  "related": [
+    "interaktiver-wohnungsfinder-was-ist-das",
+    "3d-visualisierung-neubau-kosten",
+    "crm-integration-neubauvertrieb"
+  ],
+  "cta": {
+    "title": "flatplan.de mit Ihren Kriterien prüfen",
+    "text": "Testen Sie die Live-Demo auf dem Smartphone, lassen Sie sich die Statuspflege im Dashboard zeigen und stellen Sie Ihre Fragen aus dem Katalog. Wir beantworten sie konkret für Ihr Projekt."
+  }
+}
