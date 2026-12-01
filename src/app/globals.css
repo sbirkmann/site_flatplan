@@ -2874,3 +2874,40 @@ a.thumb-row:hover .thumb img {
   max-height: calc(100vh - 22rem);
   overflow-y: auto;
 }
+
+/* Demo-Umschalter */
+.demo-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+.demo-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  text-align: left;
+  font-size: 0.8rem;
+  color: var(--body);
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.demo-tab strong {
+  font-family: var(--font-head);
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+.demo-tab[aria-selected="true"] {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 1px var(--brand);
+}
+.demo-text {
+  margin: 0 0 1rem;
+  max-width: 60ch;
+  color: var(--body);
+}

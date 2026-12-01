@@ -23,7 +23,7 @@ export default function ReferenzenPage() {
       <PageHead
         crumbs={t.visible}
         title="Referenzen und Beispiele: der Wohnungsfinder im Einsatz."
-        lead="Ein Bauträgerprojekt in München-Riem, ein Sparkassen-Vertrieb und ein Maklerbüro. Dazu eine Live-Demo, in der Sie den Wohnungsfinder selbst ausprobieren."
+        lead="Ein Bauträgerprojekt in München-Riem, ein Sparkassen-Vertrieb und ein Maklerbüro. Dazu zwei Live-Demos, in denen Sie den Wohnungsfinder selbst ausprobieren."
       />
 
       <Section labelledBy="demo-title">
