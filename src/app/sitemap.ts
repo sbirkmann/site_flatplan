@@ -28,13 +28,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/kontakt", priority: 0.8, changeFrequency: "monthly" },
   ];
 
+  const posts = getAllPosts();
+  const newest = posts.map((p) => p.updated ?? p.date).sort().at(-1);
+
   return [
     ...staticRoutes.map((route) => ({
       url: `${site.url}${route.path}`,
+      ...(route.path === "/blog" && newest ? { lastModified: new Date(`${newest}T12:00:00Z`) } : {}),
       changeFrequency: route.changeFrequency,
       priority: route.priority,
     })),
-    ...getAllPosts().map((post) => ({
+    ...posts.map((post) => ({
       url: `${site.url}/blog/${post.slug}`,
       lastModified: new Date(`${post.updated ?? post.date}T12:00:00Z`),
       changeFrequency: "monthly" as const,

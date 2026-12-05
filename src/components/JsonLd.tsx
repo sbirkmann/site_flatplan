@@ -1,8 +1,10 @@
+import { site } from "@/lib/site";
+
 export default function JsonLd({ data }: { data: object | object[] }) {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
     />
   );
 }
@@ -16,7 +18,7 @@ export function breadcrumbs(items: { name: string; path: string }[]) {
       "@type": "ListItem",
       position: i + 1,
       name: item.name,
-      item: `https://flatplan.de${item.path}`,
+      item: `${site.url}${item.path === "/" ? "" : item.path}`,
     })),
   };
 }

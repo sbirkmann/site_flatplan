@@ -27,20 +27,6 @@ export const metadata: Metadata = {
     template: "%s | flatplan.de",
   },
   description: site.description,
-  keywords: [
-    "Wohnungsfinder",
-    "interaktive Fassade",
-    "Neubau Vorverkauf Software",
-    "Bauträger Vertriebssoftware",
-    "digitaler Neubauvertrieb",
-    "Vorverkaufsquote",
-    "3D Grundriss online",
-    "virtueller Rundgang Neubau",
-    "Reservierungsmanagement Immobilien",
-    "Exposé Generator",
-    "OpenImmo Schnittstelle",
-    "QR Code Bauzaun",
-  ],
   applicationName: site.name,
   verification: {
     google: "bpJ2DiIH1PxIhuL_ZejfuBQMhhCfFQlal6QK9UD2ZQw",
@@ -66,6 +52,7 @@ const organizationSchema = {
       name: site.company.brand,
       legalName: site.company.legalName,
       url: site.url,
+      logo: `${site.url}/logo.png`,
       email: site.company.email,
       telephone: site.company.phone,
       address: {

@@ -39,19 +39,30 @@ export const site = {
   ],
 } as const;
 
+export const ogImage = {
+  url: "/images/og-flatplan.jpg",
+  width: 1200,
+  height: 630,
+  alt: "3D-Ansicht eines Wohnprojekts im flatplan.de Wohnungsfinder",
+};
+
 /** Einheitliche Page-Metadata mit Canonical & Open Graph. */
 export function pageMetadata({
   title,
   description,
   path,
+  image = ogImage,
 }: {
   title: string;
   description: string;
   path: string;
+  image?: { url: string; width?: number; height?: number; alt: string };
 }): Metadata {
   const url = `${site.url}${path}`;
+  // Marken-Suffix nur anhängen, solange der Titel in rund 60 Zeichen passt.
+  const fits = title.length + " | flatplan.de".length <= 60;
   return {
-    title,
+    title: fits ? title : { absolute: title },
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -61,11 +72,13 @@ export function pageMetadata({
       siteName: site.name,
       locale: "de_DE",
       type: "website",
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [image],
     },
   };
 }

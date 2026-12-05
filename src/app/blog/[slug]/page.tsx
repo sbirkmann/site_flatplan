@@ -23,7 +23,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  const meta = pageMetadata({ title: post.seoTitle ?? post.title, description: post.description, path: `/blog/${post.slug}` });
+  const image = { url: imageUrl(post.image), alt: post.imageAlt };
+  const meta = pageMetadata({ title: post.seoTitle ?? post.title, description: post.description, path: `/blog/${post.slug}`, image });
   return {
     ...meta,
     keywords: [post.keyword, ...(post.keywords ?? [])],
@@ -32,7 +33,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       type: "article",
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
-      images: [{ url: imageUrl(post.image), alt: post.imageAlt }],
     },
   };
 }

@@ -92,7 +92,7 @@ const features = [
     title: "Sonnenstand",
     text: "Uhrzeit und Jahreszeit einstellen, der Schatten liegt auf Fassade und Loggia.",
     image: "/images/neubau-abendlicht.webp",
-    href: "/funktionen/3d-grundrisse",
+    href: "/funktionen/sonnenstand",
   },
   {
     title: "QR-Code am Bauzaun",
