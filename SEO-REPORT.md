@@ -173,7 +173,21 @@ Alle Seiten zusätzlich: Organization, WebSite. Impressum und Datenschutz stehen
 FAQPage erzeugt für diese Art Website in der Regel kein Rich Result bei Google. SoftwareApplication ohne Preis und Bewertung ebenfalls nicht; beides wurde nicht erfunden.
 
 ## Messwerte
-@@PERF@@
+Lighthouse 12, mobil, headless Chrome auf dem Entwicklungsrechner gegen die Live-Seite, Einzelläufe (Startseite zweimal mit gleichem Ergebnis). INP ist im Labor nicht messbar; TBT als Näherung.
+
+| Seite | | Perf. | A11y | Best Pr. | SEO | LCP | CLS | TBT | FCP |
+|---|---|---|---|---|---|---|---|---|---|
+| / | vorher | 96 | 97 | 100 | 100 | 2,6 s | 0 | 100 ms | 1,1 s |
+| / | nachher | 97 | 100 | 100 | 100 | 2,5 s | 0 | 0 ms | 1,1 s |
+| /preise | vorher | 97 | 100 | 100 | 92 | 2,4 s | 0 | 140 ms | 1,3 s |
+| /preise | nachher | 99 | 100 | 100 | 100 | 2,2 s | 0 | 0 ms | 1,0 s |
+| /blog/neubau-vermarkten-leitfaden | vorher | 55 | 100 | 100 | 92 | 9,3 s | 0,006 | 20 ms | 9,3 s |
+| /blog/neubau-vermarkten-leitfaden | nachher | 100 | 100 | 100 | 100 | 1,6 s | – | 0 ms | 1,0 s |
+
+Die Vorher-Messung lief, während andere Builds den Rechner und die Leitung belasteten. Der Blog-Ausreißer (Antwortzeit des HTML 2,6 s und mehr) und die TBT-Unterschiede sind deshalb kein Effekt der Optimierung. Die SEO-Werte 92 kamen von einem fehlgeschlagenen robots.txt-Abruf.
+
+## Live-Prüfung nach dem Deployment (Commit 26e78a1) [T]
+60 Sitemap-URLs erreichbar, jede mit genau einer H1, Canonical und og:image; keine doppelten Titles oder Descriptions; 64 interne Link-Ziele ohne Fehler; 404 korrekt; www leitet mit gültigem Zertifikat per 308 weiter; Kontakt-API weist leere Anfragen mit 400 ab. TypeScript, ESLint und Production Build fehlerfrei. Automatisierte Tests gibt es im Projekt nicht. Mobil (390 px) und Desktop (1440 px) lokal per Screenshot geprüft, kein horizontales Scrollen.
 
 ## Verbleibende Probleme und manuelle Schritte
 - **[E] Datenschutzerklärung prüfen:** Abschnitt 5 beschreibt ein eigenes cookiefreies Analyseverfahren. Im Code dieser Website ist keine Messung eingebaut. Text oder Technik anpassen.
