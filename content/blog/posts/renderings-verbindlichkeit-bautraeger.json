@@ -1,119 +1,121 @@
 {
   "slug": "renderings-verbindlichkeit-bautraeger",
-  "title": "„Unverbindliche Visualisierung“: Was Renderings im Neubauvertrieb versprechen",
-  "seoTitle": "Renderings im Neubau: wie verbindlich sind sie?",
-  "description": "Wann Visualisierungen und Prospektangaben für Bauträger Folgen haben, was der Hinweis „unverbindlich“ leisten kann und wie man Bilder sauber freigibt.",
-  "category": "Recht",
-  "keyword": "visualisierung neubau verbindlich",
+  "title": "Welches Bild ist das gültige? Visualisierungen im Neubauvertrieb verwalten",
+  "seoTitle": "Renderings im Neubauvertrieb richtig verwalten",
+  "description": "Wie Bauträgerteams Visualisierungen benennen, versionieren, freigeben und an Makler, Portale und Käufer weitergeben, damit überall derselbe Stand läuft.",
+  "category": "Visualisierung",
+  "keyword": "visualisierungen neubauvertrieb verwalten",
   "keywords": [
-    "rendering abweichung bauträger",
-    "prospekthaftung bauträger",
-    "unverbindliche illustration hinweis",
-    "baubeschreibung vertragsinhalt bauträger",
-    "exposé angaben haftung"
+    "renderings versionieren",
+    "freigabeprozess visualisierung bauträger",
+    "vertriebsunterlagen neubau aktuell halten",
+    "renderings an makler weitergeben",
+    "planänderung exposé aktualisieren"
   ],
   "imageAlt": "Tablet mit der Visualisierung einer fertigen Fassade vor dem Rohbau desselben Gebäudes mit Gerüst",
-  "intro": "Unter fast jedem Rendering steht eine Zeile in Hellgrau: „Unverbindliche Illustration“. Der Käufer sieht darüber bodentiefe Fenster, eine Holzfassade und einen ausgewachsenen Baum. Zwei Jahre später steht er vor Fenstern mit Brüstung, Putz und einem Strauch.\n\nWas dann gilt, lässt sich mit der hellgrauen Zeile allein nicht beantworten. Es kommt darauf an, was beurkundet wurde, was die Baubeschreibung sagt und welche Eigenschaften der Verkäufer für den Käufer erkennbar wichtig gemacht hat.",
+  "intro": "Die Fassade wurde vor drei Wochen von Holz auf Putz umgeplant. Auf der Website steht das neue Bild, im PDF-Exposé eines Maklers das alte, und das Bauschild zeigt noch den Entwurf davor. Der Interessent, der alle drei gesehen hat, fragt am Telefon, welches stimmt.\n\nSolche Fälle entstehen selten beim Visualisierer. Sie entstehen im Vertrieb, wo Bilddateien kopiert, weitergeleitet und in Unterlagen eingebaut werden, ohne dass jemand weiß, wo sie überall liegen.",
   "takeaways": [
-    "Vorvertraglich beschriebene Eigenschaften ohne Niederschlag in der notariellen Urkunde führen laut BGH in aller Regel nicht zur Beschaffenheitsvereinbarung.",
-    "Das ist kein Freibrief: Irreführende Werbung, Aufklärungspflichten und die Auslegung des Vertrags bleiben eigene Prüfsteine.",
-    "Die sicherste Visualisierung ist die, die zum Planstand passt und deren Abweichungen konkret benannt sind."
+    "Jedes Rendering braucht eine Kennung, einen Planstand und eine verantwortliche Person.",
+    "Ein führender Ablageort mit Kanalliste zeigt, wo ein Bild bei einer Änderung ersetzt werden muss.",
+    "Alte Stände werden aus dem Vertrieb genommen, aber mit Zeitraum archiviert."
   ],
   "sections": [
     {
       "type": "text",
-      "heading": "Der Ausgangspunkt: die notarielle Urkunde",
-      "body": "Der V. Zivilsenat des Bundesgerichtshofs hat im [Urteil vom 6. November 2015 (V ZR 78/14)](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2014/V_ZR__78-14.pdf?__blob=publicationFile) einen klaren Leitsatz formuliert: Eine Beschreibung von Eigenschaften eines Grundstücks oder Gebäudes vor Vertragsschluss, die in der notariellen Urkunde keinen Niederschlag findet, führt in aller Regel nicht zu einer Beschaffenheitsvereinbarung nach § 434 Absatz 1 Satz 1 BGB.\n\nDer Fall betraf den Verkauf eines gut sechs Jahre alten Hauses, beworben mit einer Wohnflächenangabe in Exposé und Internet. Es war also ein Kauf eines bestehenden Gebäudes, kein Bauträgervertrag. Auf den Neubau vom Reißbrett lässt sich das nur mit Vorsicht übertragen, denn dort kann sich der Käufer nichts ansehen außer Plänen und Bildern.\n\nFür Bauträger gibt es eine ältere Linie, nach der auch Prospektangaben und Begleitumstände bei der Auslegung der geschuldeten Leistung eine Rolle spielen können, etwa im Urteil VII ZR 205/06 vom 25. Oktober 2007 zu einer im Prospekt als Wohnraum beworbenen Dachfläche ([Fundstellen bei dejure](https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=25.10.2007&Aktenzeichen=VII%20ZR%20205%2F06)). Wie ein Gericht ein bestimmtes Bild bewertet, ist eine Einzelfallfrage."
-    },
-    {
-      "type": "text",
-      "heading": "Die Baubeschreibung und eine Besonderheit beim Bauträger",
-      "body": "Vor dem Verbraucherbauvertrag ist eine Baubeschreibung zu übergeben. [Artikel 249 § 2 EGBGB](https://www.gesetze-im-internet.de/bgbeg/art_249__2.html) nennt Mindestinhalte, darunter Gebäudedaten, Pläne mit Raum- und Flächenangaben sowie Ansichten, Grundrisse und Schnitte. Außerdem muss sie verbindliche Angaben zur Fertigstellung enthalten.\n\nHäufig wird dann [§ 650k Absatz 1 BGB](https://www.gesetze-im-internet.de/bgb/__650k.html) zitiert, wonach die vorvertragliche Baubeschreibung Vertragsinhalt wird. Für den Bauträgervertrag ist genau dieser Absatz jedoch ausgenommen, so steht es in [§ 650u Absatz 2 BGB](https://www.gesetze-im-internet.de/bgb/__650u.html). Dort wird die Leistung über den notariellen Vertrag bestimmt. Die Absätze 2 und 3 des § 650k sind von der Ausnahme nicht genannt: Unklarheiten über die geschuldete Leistung gehen danach zulasten des Unternehmers.\n\nFür die Praxis heißt das: Was in der Urkunde und ihren Anlagen steht, trägt. Und was darin unklar ist, hilft dem Bauträger nicht."
-    },
-    {
-      "type": "text",
-      "heading": "Werbung ist ein eigenes Thema",
-      "body": "Neben dem Vertragsrecht steht das Wettbewerbsrecht. Nach [§ 5 UWG](https://www.gesetze-im-internet.de/uwg_2004/__5.html) handelt unlauter, wer eine irreführende geschäftliche Handlung vornimmt, die geeignet ist, den Verbraucher zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte. Dazu gehören zur Täuschung geeignete Angaben über wesentliche Merkmale wie Art und Ausführung.\n\nDiese Prüfung setzt nicht erst beim Kaufvertrag an. Ein Bild, das eine Aussicht zeigt, die es nicht geben wird, kann in der Anzeige problematisch sein, auch wenn der Vertrag später alles richtig beschreibt. Wer von einem Mangel der Umgebung weiß und ihn wegretuschiert, etwa eine Trafostation vor der Terrasse, bewegt sich zusätzlich in Richtung Aufklärungspflichten. Das sollte kein Vertrieb austesten."
-    },
-    {
-      "type": "text",
-      "heading": "Maßstab und Weitwinkel: die leise Übertreibung",
-      "body": "Selten ist ein Rendering offen falsch. Häufiger ist es geschickt gewählt. Eine virtuelle Kamera mit sehr kurzer Brennweite lässt ein Wohnzimmer von 22 m² wie eine Halle wirken. Möbel in kleinerem Maßstab, ein schmaleres Sofa oder ein Bett ohne Seitenabstand tun ein Übriges. Draußen rückt der Nachbarbau durch den Blickwinkel aus dem Bild.\n\nRechtlich ist die Bewertung offen und vom Einzelfall abhängig. Für die Kundenbeziehung ist sie klar: Wer die Wohnung nach den Bildern größer erwartet hat, fühlt sich bei der ersten Baustellenbegehung getäuscht, auch wenn jede Zahl stimmt. Drei Gewohnheiten beugen dem vor. Innenansichten werden aus einer Standhöhe und mit einem Bildwinkel erzeugt, die dem Eindruck im Raum nahekommen. Möblierung wird in handelsüblichen Maßen gesetzt. Und neben jeder Innenansicht steht der bemaßte Grundriss mit eingezeichnetem Blickpunkt.\n\nBei Außenansichten hilft mindestens eine Darstellung, die die tatsächliche Umgebung zeigt, etwa eine Einpassung in eine Fotografie des Grundstücks oder ein Blick aus Fußgängerhöhe mit den vorhandenen Nachbarhäusern."
+      "heading": "Eine Kennung für jedes Bild",
+      "body": "Dateinamen wie „Ansicht_final_neu_2.jpg“ sind der Anfang des Problems. Brauchbar ist ein Name, der ohne Öffnen der Datei vier Dinge verrät: Projekt, Motiv, Planstand und Version. Zum Beispiel „WG_Aussen-Sued_PlanC_v02“. Das Kürzel für den Planstand sollte dasselbe sein, das die Architektur auf ihren Plänen führt, damit niemand übersetzen muss.\n\nDazu gehört eine schlichte Liste, eine Tabelle genügt. Je Bild steht dort, auf welchen Plänen es beruht, welche Wohnungen oder Gebäudeteile es zeigt, wer es freigegeben hat und wann. Die Spalte mit den gezeigten Einheiten spart später die meiste Zeit: Ändert sich der Grundriss von WE 07, lässt sich filtern, welche Ansichten betroffen sind."
     },
     {
       "type": "table",
-      "heading": "Wo Bilder und Realität typischerweise auseinandergehen",
+      "heading": "Vier Zustände, die jeder im Team kennt",
       "columns": [
-        "Bildelement",
-        "Frage vor der Freigabe"
+        "Status",
+        "Wer darf das Bild verwenden",
+        "Was als Nächstes passiert"
       ],
       "rows": [
         [
-          "Fassadenmaterial und Farbton",
-          "Entspricht beides der Bemusterung oder nur dem Entwurf?"
+          "Entwurf",
+          "Projektleitung, Planung, Visualisierung",
+          "Korrekturen sammeln"
         ],
         [
-          "Fensterformate und Brüstungen",
-          "Stimmt das Bild mit den Genehmigungsplänen überein?"
+          "In Prüfung",
+          "Prüfende aus Planung und Vertrieb",
+          "Freigabe oder Rückgabe mit Anmerkungen"
         ],
         [
-          "Aussicht und Nachbarschaft",
-          "Sind bestehende und bekannte künftige Gebäude dargestellt?"
+          "Freigegeben",
+          "Vertrieb, Marketing, beauftragte Makler",
+          "In die Kanalliste eintragen und ausspielen"
         ],
         [
-          "Bepflanzung",
-          "Zeigt das Bild Pflanzen in einer Größe, die erst nach Jahren erreicht wird?"
-        ],
-        [
-          "Möblierung und Küche",
-          "Ist erkennbar, dass sie nicht zum Kaufgegenstand gehören?"
-        ],
-        [
-          "Technik an Fassade und Dach",
-          "Fehlen Lüftungsauslässe, Fallrohre, Außengeräte?"
-        ],
-        [
-          "Licht",
-          "Entspricht der Sonnenstand der tatsächlichen Ausrichtung?"
+          "Zurückgezogen",
+          "Niemand im Vertrieb",
+          "Ersetzen und mit Zeitraum archivieren"
         ]
       ]
     },
     {
       "type": "text",
-      "heading": "Wenn sich nach dem Verkauf etwas ändert",
-      "body": "Planänderungen kommen vor: ein anderes Fassadensystem, weil ein Produkt nicht lieferbar ist, ein zusätzlicher Schacht, eine Auflage der Behörde. Ob der Bauträger so etwas einseitig umsetzen darf, richtet sich nach dem Vertrag und den gesetzlichen Grenzen für Änderungsvorbehalte. Das ist keine Entscheidung für Vertrieb oder Bauleitung.\n\nOrganisatorisch lässt sich trotzdem viel richtig machen. Käufer werden schriftlich und früh informiert, nicht durch ein neues Bild auf der Website. Die Mitteilung nennt, was sich ändert, warum und was gleich bleibt. Betroffene Visualisierungen werden gleichzeitig ersetzt, damit noch nicht verkaufte Einheiten nicht mit dem alten Stand beworben werden. Wer die Änderung erst bei der Übergabe offenbart, verliert die Chance auf eine einvernehmliche Lösung."
+      "heading": "Freigabe mit verteilten Rollen",
+      "body": "Ein Bild kann schön sein und trotzdem falsch. Deshalb prüfen verschiedene Personen verschiedene Dinge. Die Architektur schaut auf Öffnungen, Geländeverlauf, Dachaufbauten und sichtbare Technik. Wer die Bemusterung betreut, prüft Materialien und Farbtöne. Der Vertrieb prüft, ob das Motiv die Fragen der Zielgruppe beantwortet und ob Möblierung und Ausstattung richtig eingeordnet sind.\n\nSinnvoll ist eine Frist und eine einzige Sammelstelle für Anmerkungen. Kommentare, die auf E-Mails, Chatnachrichten und Ausdrucke verteilt sind, gehen verloren. Am Ende bestätigt eine benannte Person den Stand. Welche Hinweise am Bild stehen sollten und was eine Abweichung rechtlich bedeuten kann, ist eine eigene Frage, die der Beitrag von Maxvisions zu [Rendering-Abweichungen, Baubeschreibung und Haftung](https://maxvisions.de/blog/rendering-abweichung-baubeschreibung-haftung/) behandelt. Die Formulierungen für Ihr Projekt gehören anwaltlich geprüft und dann als fester Textbaustein in die Bildliste."
     },
     {
       "type": "text",
-      "heading": "Hinweise, die etwas sagen",
-      "body": "Der pauschale Satz „unverbindlich“ erklärt nicht, was abweichen kann. Aussagekräftiger ist ein Hinweis, der am Bild steht und konkret wird: „Möblierung und Küche sind nicht Bestandteil des Kaufpreises. Bepflanzung im Zustand nach mehreren Jahren Wachstum. Fassadenfarbton vorbehaltlich Bemusterung. Maßgeblich sind Kaufvertrag und Baubeschreibung.“\n\nAuch ein guter Hinweis repariert kein falsches Bild. Er kann Erwartungen einordnen, aber nicht ins Gegenteil verkehren, was drei Quadratmeter Bildfläche darüber behaupten. Ob eine Formulierung im konkreten Vertrag und in der Werbung trägt, sollte anwaltlich geprüft werden."
+      "heading": "Ein führender Ort, viele Kopien",
+      "body": "Freigegebene Bilder liegen an genau einer Stelle. Von dort werden sie bezogen, nicht aus alten E-Mail-Anhängen oder aus dem Download-Ordner einer Kollegin. Daneben steht eine Kanalliste: Website, Portale, PDF-Exposé, Preisliste, Bauschild, Anzeigen, Messewand, Makler.\n\nJe Kanal wird notiert, welche Bildkennung dort aktuell läuft, wer sie austauschen kann und wie lange das dauert. Eine Website ist in Minuten geändert, ein Bauschild braucht eine Druckerei und einen Montagetermin. Wer diese Vorlaufzeiten kennt, kann bei einer Planänderung die Reihenfolge festlegen, statt überall gleichzeitig zu improvisieren."
+    },
+    {
+      "type": "text",
+      "heading": "Ein Motiv, viele Formate",
+      "body": "Aus einem freigegebenen Rendering werden schnell sechs Dateien: ein breiter Ausschnitt für die Startseite, ein Quadrat für soziale Netze, eine hochauflösende Fassung für das Bauschild, eine kleine für das Portal. Jede dieser Ableitungen sollte die Kennung des Ursprungsbilds im Namen behalten und nur um das Format ergänzt werden. Sonst weiß beim nächsten Austausch niemand, dass das Quadrat aus der zurückgezogenen Südansicht stammt.\n\nLegen Sie die benötigten Formate einmal je Projekt fest und lassen Sie sie bei jeder neuen Version vollständig erzeugen. Zuschnitte verdienen einen eigenen Blick: Fällt am Rand das Nachbarhaus oder die Tiefgaragenzufahrt weg, zeigt der Ausschnitt etwas anderes als das geprüfte Bild.\n\nAuch der Hinweistext wandert mit. Er gehört als Feld in die Bildliste, in einer langen Fassung für Exposé und Website und in einer kurzen für Anzeigen. Wer ihn jedes Mal neu tippt, bekommt nach wenigen Wochen mehrere Varianten, die sich in Kleinigkeiten widersprechen."
+    },
+    {
+      "type": "text",
+      "heading": "Makler und externe Partner versorgen",
+      "body": "Sobald ein Makler mitvermarktet, verlässt das Material das eigene Haus. Verschicken Sie dann möglichst keinen Ordner mit allem, was je entstanden ist, sondern ein Paket mit freigegebenen Dateien, Datum, Hinweistexten und einer kurzen Regel: Zuschnitte sind in Ordnung, Retuschen und eigene Bildbearbeitung nur nach Rücksprache.\n\nVereinbaren Sie außerdem, wie ein Austausch läuft. Eine Nachricht „Bitte ersetzen“ mit alter und neuer Kennung, Frist und Rückmeldung ist schnell geschrieben. Ohne Rückmeldung bleibt offen, ob das alte Bild noch in einem Portalinserat steckt. Ein kurzer Kontrollgang durch die Inserate einige Tage später schließt diese Lücke."
     },
     {
       "type": "steps",
-      "heading": "Freigabe in vier Schritten",
+      "heading": "Wenn sich die Planung ändert",
       "items": [
         {
-          "title": "Planstand notieren",
-          "text": "Jedes Rendering erhält Datum und Planindex, auf dem es beruht."
+          "title": "Betroffene Bilder filtern",
+          "text": "Anhand von Planstand und gezeigten Einheiten festlegen, welche Motive nicht mehr stimmen."
         },
         {
-          "title": "Gegenlesen durch Planung",
-          "text": "Architektur prüft Öffnungen, Materialien, Geländeverlauf und Anschlüsse, nicht nur die Vertriebsleitung die Stimmung."
+          "title": "Sofort sperren",
+          "text": "Status auf „Zurückgezogen“ setzen, auch wenn der Ersatz noch nicht fertig ist. Bis dahin hilft ein Grundriss oder eine neutrale Ansicht."
         },
         {
-          "title": "Abweichungen benennen",
-          "text": "Alles Dargestellte, das nicht geschuldet ist, kommt in den Hinweistext."
+          "title": "Kanäle abarbeiten",
+          "text": "Nach der Kanalliste ersetzen, zuerst dort, wo neue Interessenten das Bild sehen."
         },
         {
-          "title": "Bei Änderungen zurückziehen",
-          "text": "Ändert sich die Planung, wird das Bild auf Website, Portalen, Bauschild und im Exposé ersetzt."
+          "title": "Vertrieb und Käufer informieren",
+          "text": "Das Team bekommt eine kurze Änderungsnotiz. Bei bereits verkauften Einheiten stimmt die Projektleitung Inhalt und Form der Mitteilung ab."
+        },
+        {
+          "title": "Nachkontrolle",
+          "text": "Portale, Makler und gedruckte Auslagen stichprobenartig prüfen."
         }
       ]
     },
     {
       "type": "text",
+      "heading": "Im Beratungsgespräch",
+      "body": "Auch das freigegebene Bild braucht Einordnung. Wer berät, sollte zu jeder Innenansicht den bemaßten Grundriss zur Hand haben und sagen können, was Ausstattung, was Möblierungsbeispiel und was noch nicht entschieden ist. Eine halbe Seite Gesprächshilfe je Projekt reicht: die häufigsten Rückfragen, die richtige Antwort und die Stelle in den Unterlagen.\n\nFragen, die niemand sicher beantworten kann, werden notiert und mit Termin beantwortet. Mündlich improvisierte Zusagen zu einem Bilddetail sind die Stelle, an der aus einer Visualisierung ein Streit wird. Sammeln Sie diese Fragen: Wiederholt sich eine, fehlt meist eine Ansicht oder ein Satz in den Unterlagen. Das gilt ebenso für den [virtuellen Rundgang](/blog/virtueller-rundgang-neubau), in dem Interessenten viel mehr Details entdecken als auf einem Standbild."
+    },
+    {
+      "type": "text",
+      "heading": "Klein anfangen",
+      "body": "Für ein Projekt mit zwölf Wohnungen braucht es keine Bilddatenbank. Ein Ordner „Freigegeben“, ein Ordner „Zurückgezogen“ und eine Tabelle mit Kennung, Planstand, gezeigten Einheiten, Freigabedatum, Hinweistext und Kanälen reichen für den Start. Entscheidend ist, dass eine Person die Tabelle führt und eine Vertretung hat.\n\nNehmen Sie den Bildstand als festen Punkt in die wöchentliche Vertriebsrunde auf. Zwei Fragen genügen: Hat sich an der Planung etwas geändert, und ist irgendwo noch ein altes Motiv aufgetaucht? Wer das ab der ersten Visualisierung so hält, muss kurz vor Vertriebsstart nichts rekonstruieren. Bei mehreren parallelen Projekten lohnt sich dieselbe Namensregel und dieselbe Spaltenfolge überall, damit neue Kolleginnen und externe Partner sich nur einmal einarbeiten müssen."
+    },
+    {
+      "type": "text",
       "heading": "Archivieren, was Käufer gesehen haben",
-      "body": "Kommt Jahre später die Frage auf, welches Bild beim Kauf online war, hilft nur ein Archiv. Speichern Sie je Veröffentlichungsstand Bilder, Hinweistexte und Datum. Das kostet wenig und ersetzt Vermutungen durch Belege.\n\nIm [Wohnungsfinder](/features) sind Fassade, Grundrisse und Rundgänge an die einzelne Wohnung gebunden, und die Immowoo Group erstellt die Modelle auf Basis der Pläne. Verbindlich bleiben Baubeschreibung und Vertragsunterlagen; ein entsprechender Hinweis kann im Finder angezeigt werden. Was ein [virtueller Rundgang](/blog/virtueller-rundgang-neubau) zeigt, sollte nach denselben Regeln freigegeben werden wie ein Standbild. Dieser Beitrag ist keine Rechtsberatung."
+      "body": "Zurückgezogen heißt nicht gelöscht. Speichern Sie je Veröffentlichungsstand Bilder, Hinweistexte, Kanäle und den Zeitraum, in dem sie sichtbar waren. Von Webseiten und Portalinseraten hilft ein datiertes PDF oder ein Bildschirmfoto. Kommt Jahre später die Frage auf, was beim Kauf online war, liegt die Antwort in diesem Ordner und nicht in der Erinnerung einzelner Personen.\n\nBestimmen Sie auch, wer das Archiv nach Projektende übernimmt. Vertriebsteams wechseln, Agenturen werden ausgetauscht, und mit ihnen verschwinden oft die Zugänge.\n\nIm [Wohnungsfinder](/features) sind Fassade, Grundrisse und Rundgänge an die einzelne Wohnung gebunden, und die Immowoo Group erstellt die Modelle auf Basis der Pläne. Verbindlich bleiben Baubeschreibung und Vertragsunterlagen; ein entsprechender Hinweis kann im Finder angezeigt werden."
     }
   ],
   "related": [
