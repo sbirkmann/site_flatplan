@@ -151,7 +151,7 @@
     {
       "type": "text",
       "heading": "Suchagent und Status nutzen: die letzten Wohnungen verkaufen",
-      "body": "Ein unterschätzter Hebel in der Restvermarktung sind geplatzte Reservierungen. Wenn eine Reservierung nicht zur Beurkundung führt, wird die Wohnung wieder frei. Interessenten, die sich für genau diesen Typ einen Suchagenten oder Preis-Alarm eingerichtet haben, sollten das sofort erfahren. Wer zuerst informiert wird, entscheidet sich oft schnell.\n\nWichtig ist dafür ein verlässlicher Live-Status. Wenn Preisliste, Portal und Projektseite unterschiedliche Stände zeigen, gehen gerade in der Spätphase Anfragen verloren. In flatplan.de werden Statusänderungen zentral gepflegt, Interessenten mit Suchagent oder Preis-Alarm werden benachrichtigt, und jede Anfrage trägt die Wohnungsnummer. Mehr dazu unter [Neubauvertrieb](/use-cases/neubauvertrieb) und im Beitrag zu [Suchagent und Nachrückern](/blog/suchagent-neubau-nachruecker)."
+      "body": "Ein unterschätzter Hebel in der Restvermarktung sind geplatzte Reservierungen. Wenn eine Reservierung nicht zur Beurkundung führt, wird die Wohnung wieder frei. Interessenten, die sich für genau diesen Typ einen Suchagenten oder Preis-Alarm eingerichtet haben, sollten das sofort erfahren. Wer zuerst informiert wird, entscheidet sich oft schnell.\n\nWichtig ist dafür ein verlässlicher Live-Status. Wenn Preisliste, Portal und Projektseite unterschiedliche Stände zeigen, gehen gerade in der Spätphase Anfragen verloren. In flatplan.de werden Statusänderungen zentral gepflegt, Interessenten mit Suchagent oder Preis-Alarm werden benachrichtigt, und jede Anfrage trägt die Wohnungsnummer. Mehr dazu unter [Neubauvertrieb](/use-cases/neubauvertrieb) und im Beitrag zu [Suchagent und Nachrückern](/blog/suchagent-neubau-nachruecker).\n\nBleiben am Ende vor allem Parkplätze übrig, hilft der Blick auf [Rechtsform und Preisangabe von Stellplätzen](/blog/stellplaetze-neubau-verkaufen)."
     },
     {
       "type": "steps",
@@ -236,5 +236,6 @@
   "cta": {
     "title": "Restbestände gezielt sichtbar machen",
     "text": "flatplan.de zeigt Abrufe und Anfragen je Wohnung, informiert Interessenten per Suchagent und Preis-Alarm und hält den Status überall aktuell. So finden auch die letzten Einheiten ihre Käufer."
-  }
+  },
+  "updated": "2026-12-05"
 }

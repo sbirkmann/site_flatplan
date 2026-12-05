@@ -153,7 +153,7 @@
     {
       "type": "text",
       "heading": "Baubeschreibung online bereitstellen",
-      "body": "Die Baubeschreibung als PDF per E-Mail hat dieselben Schwächen wie die klassische Preisliste: Sie wird weitergeleitet, alte Fassungen bleiben im Umlauf, und niemand weiß, welche Version der Käufer gerade liest. Ändert sich ein Detail, etwa ein Fensterhersteller oder ein Bodenbelag, entsteht Klärungsbedarf.\n\nStellen Sie die jeweils gültige Fassung an einer festen Stelle bereit, mit Versionsdatum auf der ersten Seite. Verweisen Sie in Exposé und Wohnungsfinder auf diese Stelle statt auf Anhänge. Halten Sie fest, welche Fassung ein Käufer zum Zeitpunkt der Reservierung erhalten hat, denn diese Fassung wird später mit dem Vertragsentwurf abgeglichen.\n\nEine Ausstattungsübersicht pro Wohnung direkt im Wohnungsfinder ergänzt das Dokument. Käufer sehen so zuerst das Wesentliche und öffnen die vollständige Bau- und Leistungsbeschreibung, wenn sie in die Tiefe gehen wollen."
+      "body": "Die Baubeschreibung als PDF per E-Mail hat dieselben Schwächen wie die klassische Preisliste: Sie wird weitergeleitet, alte Fassungen bleiben im Umlauf, und niemand weiß, welche Version der Käufer gerade liest. Ändert sich ein Detail, etwa ein Fensterhersteller oder ein Bodenbelag, entsteht Klärungsbedarf.\n\nStellen Sie die jeweils gültige Fassung an einer festen Stelle bereit, mit Versionsdatum auf der ersten Seite. Verweisen Sie in Exposé und Wohnungsfinder auf diese Stelle statt auf Anhänge. Halten Sie fest, welche Fassung ein Käufer zum Zeitpunkt der Reservierung erhalten hat, denn diese Fassung wird später mit dem Vertragsentwurf abgeglichen.\n\nEine Ausstattungsübersicht pro Wohnung direkt im Wohnungsfinder ergänzt das Dokument. Käufer sehen so zuerst das Wesentliche und öffnen die vollständige Bau- und Leistungsbeschreibung, wenn sie in die Tiefe gehen wollen.\n\nZwei Punkte führen besonders oft zu Rückfragen: wie [Balkon und Terrasse in die Wohnfläche](/blog/wohnflaeche-balkon-neubau) zählen und was [Renderings neben der Baubeschreibung versprechen](/blog/renderings-verbindlichkeit-bautraeger)."
     },
     {
       "type": "steps",
@@ -231,5 +231,6 @@
   "cta": {
     "title": "Ausstattung je Wohnung zeigen",
     "text": "Grundriss, 3D-Ansicht und Exposé in einem Wohnungsfinder: Sehen Sie in der Demo, wie Käufer die Ausstattung ihrer Wohnung direkt nachvollziehen."
-  }
+  },
+  "updated": "2026-12-05"
 }

@@ -1,0 +1,108 @@
+{
+  "slug": "aufteilungsplan-wohnungsnummern",
+  "title": "WE 07 oder Nr. 12? Wie Aufteilungsplan, Preisliste und Grundbuch zur selben Wohnung finden",
+  "seoTitle": "Wohnungsnummern: Aufteilungsplan und Preisliste",
+  "description": "Warum Wohnungsnummern im Neubau auseinanderlaufen, was § 7 WEG zum Aufteilungsplan verlangt und wie Vertrieb, Notar und Bauleitung dieselbe Einheit meinen.",
+  "category": "Vorverkauf",
+  "keyword": "wohnungsnummer aufteilungsplan",
+  "keywords": [
+    "aufteilungsplan neubau",
+    "teilungserklärung wohnungsnummer",
+    "we nummer bedeutung",
+    "wohnungsnummerierung mehrfamilienhaus",
+    "teileigentum nummer"
+  ],
+  "imageAlt": "Grundrissplan mit farbig markierten Wohnungen, Nummernstempel und neuen Schlüsseln mit leeren Anhängern auf einem Holztisch",
+  "intro": "Im Reservierungsformular steht „WE 07“, im Notarentwurf „Wohnung Nr. 12 laut Aufteilungsplan“, auf dem Bauschild „Haus B, 2. OG links“ und später auf der Klingel ein Familienname. Alle vier meinen dieselbe Wohnung. Hoffentlich.\n\nVerwechslungen dieser Art entstehen selten durch Nachlässigkeit einzelner. Sie entstehen, weil Architektur, Vertrieb und Grundbuch zu unterschiedlichen Zeitpunkten nummerieren und jeder seine Zählung für die naheliegende hält.",
+  "takeaways": [
+    "Der Aufteilungsplan kennzeichnet alle Räume und Flächen eines Wohnungseigentums mit derselben Nummer.",
+    "Nummern in der Eintragungsbewilligung sollen mit denen des Plans übereinstimmen.",
+    "Eine Zuordnungstabelle zwischen Vertriebsnummer und Planverzeichnis kostet eine Stunde und erspart Korrekturbeurkundungen."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Die Nummer, die rechtlich zählt",
+      "body": "Wohnungseigentum entsteht im Grundbuch. Für jeden Miteigentumsanteil wird nach [§ 7 WEG](https://www.gesetze-im-internet.de/woeigg/__7.html) ein eigenes Wohnungs- oder Teileigentumsgrundbuch angelegt. Der Eintragungsbewilligung muss ein Aufteilungsplan beiliegen: eine von der Baubehörde mit Unterschrift und Siegel oder Stempel versehene Bauzeichnung, aus der Aufteilung, Lage und Größe der im Sondereigentum und im gemeinschaftlichen Eigentum stehenden Teile hervorgehen.\n\nDort steht auch der entscheidende Satzteil: Alle zu demselben Wohnungseigentum gehörenden Einzelräume und Grundstücksteile sind mit der jeweils gleichen Nummer zu kennzeichnen. Gibt die Eintragungsbewilligung selbst Nummern an, sollen sie mit denen des Plans übereinstimmen.\n\nEine Wohnung mit der Plannummer 12 trägt diese Zahl also in Wohnzimmer, Bad, Flur und gegebenenfalls im zugehörigen Kellerraum, sofern dieser zum Sondereigentum gehört. Zusätzlich verlangt § 7 eine Bescheinigung der Baubehörde, dass die Voraussetzungen nach [§ 3 Absatz 3 WEG]({W}/woeigg/__3.html) vorliegen, also Abgeschlossenheit und bei Stellplätzen oder Außenflächen die Bestimmung durch Maßangaben."
+    },
+    {
+      "type": "text",
+      "heading": "Warum der Vertrieb trotzdem anders zählt",
+      "body": "Plannummern folgen oft einer Logik, die für Käufer wenig hilft. Sie laufen über mehrere Häuser hinweg, beginnen im Kellergeschoss bei den Stellplätzen oder springen, weil während der Planung zwei Einheiten zusammengelegt wurden. Der Vertrieb möchte dagegen Kennungen, die man sich merkt: A.2.03 für Haus A, zweites Obergeschoss, dritte Wohnung.\n\nDas ist vernünftig. Problematisch wird es erst, wenn die Vertriebskennung ohne Übersetzung in Dokumente wandert, die später neben dem Aufteilungsplan liegen. Eine Reservierung über „Wohnung 7“ kann dann zwei verschiedene Einheiten meinen, je nachdem, wer sie liest."
+    },
+    {
+      "type": "table",
+      "heading": "Vier Zählungen, die in einem Projekt nebeneinander vorkommen",
+      "columns": [
+        "Kennung",
+        "Wer sie vergibt",
+        "Wofür sie taugt",
+        "Typische Falle"
+      ],
+      "rows": [
+        [
+          "Plannummer",
+          "Architekt im Aufteilungsplan",
+          "Notar, Grundbuch",
+          "ändert sich mit Planfassungen"
+        ],
+        [
+          "Vertriebsnummer",
+          "Vertrieb",
+          "Preisliste, Anfragen, Schilder",
+          "wird für verbindlich gehalten"
+        ],
+        [
+          "Lagebezeichnung",
+          "Bauleitung",
+          "Baustelle, Mängelaufnahme",
+          "„links“ hängt vom Standpunkt ab"
+        ],
+        [
+          "Postalische Angabe",
+          "später Verwaltung und Bewohner",
+          "Zustellung, Abrechnung",
+          "entsteht erst zum Einzug"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Die Zuordnungstabelle",
+      "body": "Die Lösung ist unspektakulär: eine Tabelle, die je Einheit alle Kennungen nebeneinander führt, mit Stand und Planindex. Sie gehört zu den Stammdaten des Projekts und wird bei jeder Planänderung mitgeführt.\n\n- Vertriebsnummer\n- Nummer laut Aufteilungsplan, mit Datum der Planfassung\n- Haus, Geschoss, Lage vom Treppenhaus aus gesehen\n- Wohnfläche und Zimmerzahl\n- zugeordnete Stellplätze und Abstellräume mit eigenen Nummern\n- Miteigentumsanteil laut Teilungserklärung\n\nZwei Spalten werden gern vergessen. Der Planindex zeigt, auf welche Fassung sich eine Nummer bezieht. Und die Nebenflächen brauchen eigene Zeilen oder Spalten, weil ein Tiefgaragenplatz als [Teileigentum oder Sondernutzungsrecht](/blog/stellplaetze-neubau-verkaufen) ganz unterschiedlich ins Grundbuch gelangt."
+    },
+    {
+      "type": "text",
+      "heading": "Keller, Stellplatz, Garten: die Nebenflächen",
+      "body": "Die meisten Verwechslungen betreffen gar nicht die Wohnung selbst. Sie betreffen den Kellerraum, den Stellplatz und die Gartenfläche, die zu ihr gehören sollen. Im Verkaufsgespräch heißt es „der Keller gleich neben dem Aufzug“, im Plan trägt dieser Raum womöglich die Nummer einer anderen Einheit.\n\nDabei ist zu unterscheiden, in welcher Form die Fläche zugeordnet wird. Gehört ein Kellerraum zum Sondereigentum, trägt er nach § 7 Absatz 4 WEG dieselbe Nummer wie die Wohnung. Wird er nur zur Nutzung zugewiesen, steht das in der Teilungserklärung oder Gemeinschaftsordnung, und die Kennzeichnung im Plan folgt deren Systematik. Außerhalb des Gebäudes liegende Grundstücksteile können nach [§ 3 Absatz 2 WEG](https://www.gesetze-im-internet.de/woeigg/__3.html) in das Sondereigentum einbezogen werden, solange die Wohnung wirtschaftlich die Hauptsache bleibt; sie müssen dann durch Maßangaben bestimmt sein.\n\nFür den Vertrieb folgt daraus eine einfache Gewohnheit: Nie eine Nebenfläche mit Worten beschreiben, wenn es eine Nummer gibt. „Kellerraum K12 laut Plan vom 3. März“ lässt sich prüfen, „der große hinten“ nicht. Und weil Käufer gern tauschen möchten, braucht auch der Tausch zweier Keller einen dokumentierten Weg und die Rückfrage beim Notar."
+    },
+    {
+      "type": "text",
+      "heading": "Wenn sich der Plan nach dem Vertriebsstart ändert",
+      "body": "Zwei kleine Wohnungen werden zu einer großen, ein Abstellraum wandert, ein Grundriss wird gespiegelt. Für den Vertrieb ist das eine Aktualisierung, für die Aufteilung kann es eine Änderung der Teilungsunterlagen bedeuten. Ob und wie nachbeurkundet werden muss, entscheidet sich am Einzelfall und gehört früh auf den Tisch des Notars, besonders wenn bereits Kaufverträge geschlossen sind.\n\nEine Regel hilft im Alltag: Eine einmal veröffentlichte Vertriebsnummer wird nicht neu vergeben. Entfällt A.2.04 durch eine Zusammenlegung, bleibt die Nummer leer. Sonst zeigen alte Exposés, QR-Codes und gespeicherte Merklisten plötzlich auf eine andere Wohnung.\n\nDasselbe gilt für Zahlungen. Raten nach Baufortschritt beziehen sich auf einen konkreten Vertrag über eine konkrete Einheit. Der Ablauf dazu steht im Beitrag zum [MaBV-Ratenplan](/blog/mabv-ratenplan-erklaert)."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Probe vor dem Notartermin",
+      "body": "Eine Person, die an der Reservierung nicht beteiligt war, sucht allein anhand des Vertragsentwurfs die Wohnung im Aufteilungsplan und gleicht sie mit der Preisliste ab. Weichen Fläche, Geschoss oder Lage ab, ist das der günstigste Moment, es zu merken."
+    },
+    {
+      "type": "text",
+      "heading": "Von der Baustelle bis zur Klingel",
+      "body": "Nach dem Verkauf wandert die Kennung weiter. Handwerker beschriften Türzargen, die Bauleitung führt Mängellisten, der Messdienst montiert Zähler, die Verwaltung legt Konten an. Jede dieser Stellen übernimmt irgendeine der vorhandenen Zählungen, meist die, die ihr zuerst begegnet ist.\n\nEs lohnt, die Zuordnungstabelle zur Übergabe an alle Beteiligten weiterzugeben und eine Nummer als Referenz zu benennen. Besonders bei Zählern ist die Verwechslung zweier spiegelgleicher Wohnungen unangenehm, weil sie oft erst mit der ersten Abrechnung auffällt. Ein Rundgang mit der Tabelle vor der Übergabe, bei dem je Wohnung Türbeschriftung, Zähler, Kellerraum und Stellplatz abgehakt werden, dauert in einem kleinen Haus einen Vormittag.\n\nBei mehreren Häusern oder Bauabschnitten sollte die Hauskennung Teil jeder Nummer sein. Eine „Wohnung 4“, die es dreimal gibt, ist spätestens im Postfach des Vertriebs nicht mehr zuzuordnen. Das gilt ebenso für Betreffzeilen, Dateinamen von Exposés und Verwendungszwecke bei Überweisungen."
+    },
+    {
+      "type": "text",
+      "heading": "Wie das digital aussieht",
+      "body": "Im [Wohnungsfinder](/features) ist jede Einheit ein Datensatz, der auf der Fassade, im Etagenplan, im Exposé und in der Preisliste erscheint. Wer eine Anfrage stellt, tut das aus genau dieser Einheit heraus, sodass die Kennung nicht abgetippt wird. Welche Nummernlogik er anzeigen soll, gehört in die Abstimmung beim Einrichten. Die Zuordnung zum Aufteilungsplan bleibt Aufgabe des Projektteams, denn nur dort ist bekannt, welche Planfassung eingereicht wurde.\n\nBewährt hat sich als Grundsatz, die Vertriebsnummer sichtbar zu führen und die Plannummer in Reservierung und Notarauftrag zusätzlich zu nennen, etwa „Wohnung A.2.03 (Nr. 12 des Aufteilungsplans)“. Wie eine Reservierung insgesamt aufgebaut sein kann, beschreibt der [Leitfaden zum Reservierungsablauf](/blog/reservierung-neubauwohnung-ablauf). Rechtliche Fragen zur Teilungserklärung beantwortet der Notar; dieser Text ersetzt das nicht."
+    }
+  ],
+  "related": [
+    "stellplaetze-neubau-verkaufen",
+    "reservierung-neubauwohnung-ablauf",
+    "etagenplan-online-darstellen"
+  ],
+  "date": "2026-12-05",
+  "image": "aufteilungsplan-wohnungsnummern.webp"
+}

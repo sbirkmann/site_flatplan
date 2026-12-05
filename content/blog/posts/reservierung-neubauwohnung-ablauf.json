@@ -152,7 +152,7 @@
     {
       "type": "text",
       "heading": "Die Reservierung aus Sicht der Käufer erklären",
-      "body": "Viele Erstkäufer kennen den Ablauf beim Bauträgerkauf nicht. Sie verwechseln die Reservierung mit dem Kauf, fürchten versteckte Verpflichtungen oder gehen umgekehrt davon aus, eine Reservierung lasse sich beliebig verlängern. Je klarer der Vertrieb den Ablauf erklärt, desto weniger Reibung entsteht später.\n\nBewährt hat sich eine kurze schriftliche Übersicht, die mit der Reservierungsbestätigung verschickt wird. Sie beantwortet die Fragen, die fast immer kommen:\n\n- Was genau ist reserviert, und bis wann?\n- Welche Unterlagen brauche ich bis wann, etwa Finanzierungsbestätigung und Ausweisdokument?\n- Wann erhalte ich den Vertragsentwurf, und wie lange habe ich Zeit zur Prüfung?\n- Was passiert, wenn meine Bank länger braucht?\n- Wer ist mein Ansprechpartner?\n\nErklären Sie auch, wie der Zahlungsplan nach der Beurkundung aussieht. Käufer im Neubau zahlen nicht den gesamten Kaufpreis auf einmal, sondern in Raten nach Baufortschritt. Wie diese Raten nach der Makler- und Bauträgerverordnung aufgebaut sind, erläutert der Beitrag [MaBV-Ratenplan erklärt](/blog/mabv-ratenplan-erklaert).\n\nEine solche Übersicht reduziert Rückfragen, beschleunigt die Finanzierung und sorgt dafür, dass Reservierungen seltener ohne Ergebnis auslaufen. Sie ist zugleich ein Signal an die Käufer, dass der Bauträger professionell arbeitet."
+      "body": "Viele Erstkäufer kennen den Ablauf beim Bauträgerkauf nicht. Sie verwechseln die Reservierung mit dem Kauf, fürchten versteckte Verpflichtungen oder gehen umgekehrt davon aus, eine Reservierung lasse sich beliebig verlängern. Je klarer der Vertrieb den Ablauf erklärt, desto weniger Reibung entsteht später.\n\nBewährt hat sich eine kurze schriftliche Übersicht, die mit der Reservierungsbestätigung verschickt wird. Sie beantwortet die Fragen, die fast immer kommen:\n\n- Was genau ist reserviert, und bis wann?\n- Welche Unterlagen brauche ich bis wann, etwa Finanzierungsbestätigung und Ausweisdokument?\n- Wann erhalte ich den Vertragsentwurf, und wie lange habe ich Zeit zur Prüfung?\n- Was passiert, wenn meine Bank länger braucht?\n- Wer ist mein Ansprechpartner?\n\nErklären Sie auch, wie der Zahlungsplan nach der Beurkundung aussieht. Käufer im Neubau zahlen nicht den gesamten Kaufpreis auf einmal, sondern in Raten nach Baufortschritt. Wie diese Raten nach der Makler- und Bauträgerverordnung aufgebaut sind, erläutert der Beitrag [MaBV-Ratenplan erklärt](/blog/mabv-ratenplan-erklaert).\n\nEine solche Übersicht reduziert Rückfragen, beschleunigt die Finanzierung und sorgt dafür, dass Reservierungen seltener ohne Ergebnis auslaufen. Sie ist zugleich ein Signal an die Käufer, dass der Bauträger professionell arbeitet.\n\nDamit Reservierung und Vertragsentwurf dieselbe Einheit meinen, lohnt der Abgleich der [Wohnungsnummern mit dem Aufteilungsplan](/blog/aufteilungsplan-wohnungsnummern)."
     },
     {
       "type": "checklist",
@@ -216,5 +216,6 @@
   "cta": {
     "title": "Reservierungen sauber führen",
     "text": "Status einmal setzen, überall aktuell: Sehen Sie in der Demo, wie frei, reserviert und verkauft auf Fassade, Liste und Exposé zusammenspielen."
-  }
+  },
+  "updated": "2026-12-05"
 }

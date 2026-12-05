@@ -244,7 +244,7 @@
     {
       "type": "text",
       "heading": "MaBV-Ratenplan und digitale Vertriebsunterlagen",
-      "body": "Der Ratenplan steht im Vertrag, aber die Fragen dazu entstehen viel früher, oft schon beim ersten Blick auf Preis und Grundriss. Je besser die Unterlagen aufbereitet sind, desto konzentrierter verläuft das Beratungsgespräch.\n\nEin Exposé je Wohnung mit aktuellem Preis, Grundriss und Hinweis auf den Zahlungsablauf hilft Käufern, ihre Finanzierung vorzubereiten. flatplan.de erzeugt ein solches [Exposé je Wohnung](/funktionen/pdf-expose) nach Bestätigung der E-Mail-Adresse, sodass Käufer mit aktuellen Daten zur Bank gehen. Wie der weitere Weg bis zur Beurkundung aussieht, beschreibt der Beitrag [Vom Interessenten zum Notartermin](/blog/bautraegervertrag-ablauf-notar)."
+      "body": "Der Ratenplan steht im Vertrag, aber die Fragen dazu entstehen viel früher, oft schon beim ersten Blick auf Preis und Grundriss. Je besser die Unterlagen aufbereitet sind, desto konzentrierter verläuft das Beratungsgespräch.\n\nEin Exposé je Wohnung mit aktuellem Preis, Grundriss und Hinweis auf den Zahlungsablauf hilft Käufern, ihre Finanzierung vorzubereiten. flatplan.de erzeugt ein solches [Exposé je Wohnung](/funktionen/pdf-expose) nach Bestätigung der E-Mail-Adresse, sodass Käufer mit aktuellen Daten zur Bank gehen. Wie der weitere Weg bis zur Beurkundung aussieht, beschreibt der Beitrag [Vom Interessenten zum Notartermin](/blog/bautraegervertrag-ablauf-notar).\n\nWie Aufpreise für Käuferwünsche organisiert werden, beschreibt der Beitrag über [Sonderwünsche im Neubau](/blog/sonderwuensche-neubau)."
     }
   ],
   "faq": [
@@ -277,5 +277,6 @@
   "cta": {
     "title": "Käufer informiert durch den Vorverkauf führen",
     "text": "Grundriss, Exposé und Status je Wohnung an einer Stelle: So bleiben Beratungsgespräche konzentriert auf die Fragen, die wirklich zählen."
-  }
+  },
+  "updated": "2026-12-05"
 }

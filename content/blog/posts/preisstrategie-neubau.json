@@ -201,7 +201,7 @@
     {
       "type": "text",
       "heading": "Preisstaffelung für Projektentwickler: Unterlagen und Abstimmung",
-      "body": "Die Preisliste ist nicht nur ein Vertriebsdokument. Sie fließt in Gespräche mit der finanzierenden Bank, in Exposés und in die Unterlagen für Käufer und deren Finanzierungsberater. Jede Änderung muss deshalb überall nachgezogen werden.\n\nEin digitales [Exposé je Wohnung](/funktionen/pdf-expose), das Preis und Eckdaten direkt aus dem aktuellen Bestand zieht, verhindert widersprüchliche Angaben. Für [Projektentwickler](/branchen/projektentwicklung) mit mehreren Bauabschnitten lohnt es sich zudem, die Preislogik als festes Modell zu dokumentieren, damit spätere Abschnitte konsistent bepreist werden.\n\nWer die Preisstaffelung sauber aufbaut, kann sie im Bankgespräch erklären. Wie die Preisstrategie die Vorverkaufsquote beeinflusst, beschreibt unser Beitrag [Vorverkaufsquote steigern](/blog/vorverkaufsquote-steigern)."
+      "body": "Die Preisliste ist nicht nur ein Vertriebsdokument. Sie fließt in Gespräche mit der finanzierenden Bank, in Exposés und in die Unterlagen für Käufer und deren Finanzierungsberater. Jede Änderung muss deshalb überall nachgezogen werden.\n\nEin digitales [Exposé je Wohnung](/funktionen/pdf-expose), das Preis und Eckdaten direkt aus dem aktuellen Bestand zieht, verhindert widersprüchliche Angaben. Für [Projektentwickler](/branchen/projektentwicklung) mit mehreren Bauabschnitten lohnt es sich zudem, die Preislogik als festes Modell zu dokumentieren, damit spätere Abschnitte konsistent bepreist werden.\n\nWer die Preisstaffelung sauber aufbaut, kann sie im Bankgespräch erklären. Wie die Preisstrategie die Vorverkaufsquote beeinflusst, beschreibt unser Beitrag [Vorverkaufsquote steigern](/blog/vorverkaufsquote-steigern).\n\nBevor Quadratmeterpreise verglichen werden, sollte feststehen, wie [Außenflächen in die Wohnfläche eingerechnet](/blog/wohnflaeche-balkon-neubau) werden."
     },
     {
       "type": "checklist",
@@ -257,5 +257,6 @@
   "cta": {
     "title": "Preisliste mit Live-Status",
     "text": "Pflegen Sie Preise und Verfügbarkeiten an einer Stelle, sehen Sie Anfragen je Wohnung und exportieren Sie die Preisliste bei Bedarf als CSV oder Excel. Sprechen Sie uns an."
-  }
+  },
+  "updated": "2026-12-05"
 }
