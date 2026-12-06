@@ -228,6 +228,13 @@ export default function ProjektentwicklungPage() {
           </Link>
           .
         </p>
+        <p>
+          Für das Verkaufsbüro gibt es das Quartier auch als gedrucktes Modell: Die Immowoo-Marke{" "}
+          <a href="https://formfuge.de/immobilienmodelle" className="inline-link">
+            Formfuge
+          </a>{" "}
+          bietet 3D-Druck von Immobilienmodellen an.
+        </p>
       </SplitImage>
 
       <Section tone="page" labelledBy="daten-title">
