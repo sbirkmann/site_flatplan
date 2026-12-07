@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { createInquiryTask } from "@/lib/clickup";
+import { sendConfirmation } from "@/lib/confirmation";
 import { channels, dateProblem, durations, formatDate, slotParts } from "@/lib/demo";
 
 export const runtime = "nodejs";
@@ -167,6 +168,22 @@ export async function POST(request: Request) {
     message: clean(data.nachricht, 3000),
     fields,
   }).catch(() => undefined);
+
+  await sendConfirmation({
+    kind: "demo",
+    name,
+    email,
+    rows: [
+      ["Firma", firma],
+      ["Projekt", clean(p.projektname, 200)],
+      ["Ort / PLZ", clean(p.ort, 200)],
+      ["Dauer", `${dauer} Minuten`],
+      ["Kanal", kanal],
+      ["Telefon", clean(data.telefon, 60)],
+      ["Nachricht", clean(data.nachricht, 3000)],
+    ],
+    slots,
+  });
 
   return NextResponse.json({ ok: true });
 }

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { createInquiryTask } from "@/lib/clickup";
+import { sendConfirmation } from "@/lib/confirmation";
 
 export const runtime = "nodejs";
 
@@ -117,6 +118,19 @@ export async function POST(request: Request) {
     subject: data.projekt,
     message: data.nachricht,
     fields: { Projekt: data.projekt, Einheiten: data.einheiten },
+  });
+
+  await sendConfirmation({
+    kind: "kontakt",
+    name,
+    email,
+    rows: [
+      ["Firma", data.firma],
+      ["Telefon", data.telefon],
+      ["Projekt", data.projekt],
+      ["Einheiten", data.einheiten],
+      ["Nachricht", data.nachricht],
+    ],
   });
 
   return NextResponse.json({ ok: true });
