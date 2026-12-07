@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import JsonLd from "@/components/JsonLd";
+import Script from 'next/script';
 import { site } from "@/lib/site";
 
 const inter = Inter({
@@ -87,6 +88,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body suppressHydrationWarning>
+        <Script defer data-domain="flatplan.de" src="https://s.immowoo-group.de/js/script.js" strategy="afterInteractive" />
         <JsonLd data={organizationSchema} />
         <Header />
         <div id="main" tabIndex={-1}>
