@@ -1852,7 +1852,11 @@ a.thumb-row:hover .thumb img {
     gap: 1.25rem;
   }
 }
+.cta-row {
+  flex-wrap: wrap;
+}
 .cta-row .hint {
+  flex-basis: 100%;
   font-size: 0.875rem;
   color: var(--body);
 }

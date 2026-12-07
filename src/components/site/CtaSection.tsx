@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { ButtonLink, CheckList } from "./blocks";
+import { site } from "@/lib/site";
+import { ButtonLink, CheckList, ExternalButton } from "./blocks";
 
 const defaultPoints = [
   "ein laufender Wohnungsfinder an einem echten Projekt",
@@ -33,6 +34,7 @@ export function CtaSection({
           <CheckList items={points} />
           <div className="cta-row">
             <ButtonLink href="/demo">{cta}</ButtonLink>
+            <ExternalButton href={site.demoUrl}>Demo-Projekt selbst ausprobieren</ExternalButton>
             <p className="hint">kostenfrei · unverbindlich · Antwort meist am nächsten Werktag</p>
           </div>
         </div>

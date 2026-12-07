@@ -1,10 +1,11 @@
+import { softwareSchema } from "@/lib/software-schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
-import { pageMetadata } from "@/lib/site";
+import { pageMetadata, site } from "@/lib/site";
 import { trail } from "@/lib/crumbs";
 import { faqSchema, type FaqItem } from "@/lib/faq";
-import { ButtonLink, CheckList, IconCard, PageHead, PanelHead, Section } from "@/components/site/blocks";
+import { ButtonLink, CheckList, ExternalButton, IconCard, PageHead, PanelHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
 import { IconCrm, IconDatabase, IconFacade, IconLayers, IconLeads, IconShield } from "@/components/icons";
@@ -44,14 +45,15 @@ const faqs: FaqItem[] = [
 export default function Page() {
   return (
     <main>
-      <JsonLd data={[t.schema, faqSchema(faqs)]} />
+      <JsonLd data={[t.schema, softwareSchema("/wohnungsfinder-fuer-bautraeger"), faqSchema(faqs)]} />
       <PageHead
         crumbs={t.visible}
         title="Interaktiver Wohnungsfinder für Bauträger: der Vorverkauf ohne PDF-Preisliste."
         lead="Wohnungen auf der Fassade wählen, Status live sehen, Anfragen mit Wohnungsnummer erhalten. Aus denselben Daten entstehen Exposé, Preisliste und QR-Code."
       >
-        <div style={{ marginTop: "1.5rem" }}>
+        <div style={{ marginTop: "1.5rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
           <ButtonLink href="/demo">Demo anfragen</ButtonLink>
+          <ExternalButton href={site.demoUrl}>Demo-Projekt selbst ausprobieren</ExternalButton>
         </div>
       </PageHead>
 
