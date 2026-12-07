@@ -79,8 +79,47 @@ export async function createInquiryTask(input: InquiryInput): Promise<void> {
       }),
       signal: AbortSignal.timeout(5000),
     });
+    let taskId: string | undefined;
     if (!res.ok) console.error(`ClickUp: Aufgabe nicht angelegt (HTTP ${res.status}).`);
+    else taskId = ((await res.json().catch(() => null)) as { id?: string } | null)?.id;
+    await sendToCrm(input, taskId);
   } catch (err) {
     console.error("ClickUp: Anlegen fehlgeschlagen.", err instanceof Error ? err.name : "Fehler");
+    await sendToCrm(input);
+  }
+}
+
+// Lead-CRM (fotoestate-mini-crm): zusaetzlich nach Mail und ClickUp, nie blockierend, Fehler nur loggen.
+async function sendToCrm(input: InquiryInput, taskId?: string): Promise<void> {
+  const key = process.env.CRM_INGEST_KEY;
+  const base = process.env.CRM_INGEST_URL;
+  if (!key || !base) return;
+  try {
+    const email = input.email?.trim();
+    const validEmail = email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? email : undefined;
+    const phone = input.phone?.trim() || undefined;
+    if (!validEmail && !phone) return;
+    const pageUrl = input.pageUrl && /^https?:\/\//.test(input.pageUrl) ? input.pageUrl : undefined;
+    const res = await fetch(`${base.replace(/\/$/, "")}/api/v1/ingest/lead`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        brand: input.brand.toLowerCase(),
+        externalId: taskId || crypto.randomUUID(),
+        name: input.name?.trim() || undefined,
+        email: validEmail,
+        phone,
+        organization: input.company?.trim() || undefined,
+        message: input.message?.trim() || input.subject?.trim() || undefined,
+        pageUrl,
+        form: input.formName,
+        source: "website-formular",
+        receivedAt: new Date().toISOString(),
+      }),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!res.ok) console.error(`CRM: Anfrage nicht uebergeben (HTTP ${res.status}).`);
+  } catch (err) {
+    console.error("CRM: Uebergabe fehlgeschlagen.", err instanceof Error ? err.name : "Fehler");
   }
 }
