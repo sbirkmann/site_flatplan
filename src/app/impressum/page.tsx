@@ -61,9 +61,7 @@ export default function Impressum() {
             <p>
               Wir verfügen über eine Erlaubnis nach § 34c Gewerbeordnung (Immobilienmakler).
               <br />
-              Zuständige Aufsichtsbehörde: Landratsamt München.
-              <br />
-              Zuständige Industrie- und Handelskammer: IHK für München und Oberbayern.
+              Zuständige Aufsichtsbehörde: Industrie- und Handelskammer für München und Oberbayern.
             </p>
 
             <h2>Haftung für Inhalte</h2>
