@@ -172,6 +172,13 @@ export default function ProjektentwicklungPage() {
           Im Dashboard ergibt sich der Stand aus dem Status jeder Wohnung. Den Wochenbericht lesen Sie direkt, die Preisliste mit Status geht als CSV oder Excel in Ihre
           Berichte.
         </p>
+        <p>
+          Wer den Vertrieb ganz auslagern möchte, findet bei der Immowoo Group den{" "}
+          <a href="https://immowoo-group.de/de/bautraegervertrieb" className="inline-link">
+            Bauträgervertrieb für Neubauprojekte
+          </a>
+          .
+        </p>
         <CheckList items={["Verkaufsstand je Haus und Abschnitt", "Kanäle über UTM-Auswertung", "Preisliste als CSV oder Excel, lesende REST-API"]} />
         <p>
           Welche Zahlen wirklich gefragt sind, steht im Artikel{" "}
