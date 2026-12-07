@@ -20,6 +20,7 @@ export const produktNav: NavGroup = {
     text: "Modelle, Renderings und Software aus einer Hand. Live, sobald Pläne und Wohnungsliste vorliegen.",
     links: [
       { href: "/features", label: "Alle Funktionen im Überblick" },
+      { href: "/wohnungsfinder-fuer-bautraeger", label: "Wohnungsfinder für Bauträger" },
       { href: "/use-cases/neubauvertrieb", label: "So läuft die Einführung" },
       { href: "/preise", label: "Wie sich der Preis bildet" },
     ],

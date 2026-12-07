@@ -138,7 +138,7 @@ export default function IntegrationenPage() {
           Arbeitet Ihr Vertrieb in onOffice, landen die Anfragen aus dem Wohnungsfinder dort mit allen Angaben. Ihr Team bleibt in seinem gewohnten System und muss
           keine Kontakte von Hand übertragen.
         </p>
-        <p>Die Anbindung ist optional. Welche Angaben in welchen Feldern ankommen, stimmen wir bei der Einrichtung mit Ihnen ab.</p>
+        <p>Die Anbindung ist optional. Welche Angaben in welchen Feldern ankommen, stimmen wir bei der Einrichtung mit Ihnen ab. Mehr dazu: <Link href="/integrationen/onoffice" className="inline-link">Wohnungsfinder mit onOffice</Link>.</p>
       </CrmSection>
 
       <CrmSection id="propstack" title="Wohnungsfinder mit Propstack verbinden.">
@@ -146,7 +146,7 @@ export default function IntegrationenPage() {
           Für Teams mit Propstack gilt dasselbe: Jede Anfrage aus dem Finder wird mit allen Angaben übergeben. Der
           Vertrieb arbeitet weiter in Propstack.
         </p>
-        <p>Auch hier gilt: optional, und die Abstimmung der Felder ist Teil der Einrichtung.</p>
+        <p>Auch hier gilt: optional, und die Abstimmung der Felder ist Teil der Einrichtung. Mehr dazu: <Link href="/integrationen/propstack" className="inline-link">Wohnungsfinder mit Propstack</Link>.</p>
       </CrmSection>
 
       <CrmSection id="flowfact" tone="page" title="Wohnungsfinder mit Flowfact verbinden.">
@@ -155,7 +155,7 @@ export default function IntegrationenPage() {
           zu, statt eine zweite Kontaktliste aufzubauen.
         </p>
         <p>
-          Wie sich Wohnungsfinder und CRM im Neubauvertrieb ergänzen, beschreibt der Artikel{" "}
+          Mehr dazu: <Link href="/integrationen/flowfact" className="inline-link">Wohnungsfinder mit Flowfact</Link>. Wie sich Wohnungsfinder und CRM im Neubauvertrieb ergänzen, beschreibt der Artikel{" "}
           <Link href="/blog/crm-integration-neubauvertrieb" className="inline-link">
             CRM-Integration im Neubauvertrieb
           </Link>
@@ -192,7 +192,11 @@ export default function IntegrationenPage() {
               getrennt zu bearbeiten.
             </p>
             <p>
-              Was hinter dem Standard steckt, erklärt{" "}
+              Mehr dazu:{" "}
+              <Link href="/integrationen/openimmo" className="inline-link">
+                OpenImmo-Export
+              </Link>
+              . Was hinter dem Standard steckt, erklärt{" "}
               <Link href="/blog/openimmo-schnittstelle-erklaert" className="inline-link">
                 OpenImmo-Schnittstelle erklärt
               </Link>

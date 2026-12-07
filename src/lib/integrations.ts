@@ -1,0 +1,147 @@
+import type { FaqItem } from "@/lib/faq";
+
+export type Integration = {
+  slug: "onoffice" | "propstack" | "flowfact" | "openimmo";
+  name: string;
+  kind: "crm" | "standard";
+  title: string;
+  description: string;
+  h1: string;
+  lead: string;
+  /** Belegte Aussagen über das Fremdsystem, jeweils mit Quelle. */
+  facts: { text: string; source: { label: string; url: string } }[];
+  /** Was flatplan tut, formuliert ohne Zusage über Zertifizierung oder Partnerschaft. */
+  flow: string[];
+  status: string;
+  faq: FaqItem[];
+};
+
+export const integrationNotice =
+  "flatplan ist kein zertifizierter Partner und kein Marktplatz-Anbieter der genannten Hersteller. Die Anbindung richten wir projektbezogen ein. Produkt- und Markennamen gehören ihren Inhabern.";
+
+export const integrations: Integration[] = [
+  {
+    slug: "onoffice",
+    name: "onOffice",
+    kind: "crm",
+    title: "Wohnungsfinder mit onOffice verbinden",
+    description:
+      "Anfragen aus dem Wohnungsfinder in onOffice übernehmen: Was die onOffice-API bietet, wie wir die Anbindung einrichten und was vorab zu klären ist.",
+    h1: "Wohnungsfinder und onOffice: Anfragen dort, wo Ihr Vertrieb arbeitet.",
+    lead: "Nutzt Ihr Vertrieb onOffice, richten wir auf Wunsch die Übergabe der Anfragen aus dem Wohnungsfinder ein. Die Anbindung ist optional und wird je Projekt abgestimmt.",
+    facts: [
+      {
+        text: "onOffice stellt eine API zum Lesen und Schreiben von Daten wie Adressen, Immobilien, Aufgaben und Kalender bereit, dokumentiert öffentlich in der API-Dokumentation.",
+        source: { label: "onOffice API-Dokumentation", url: "https://apidoc.onoffice.de/" },
+      },
+      {
+        text: "Der Zugriff setzt einen API-Benutzer in onOffice enterprise voraus. Die Produktseite verweist auf Anfrage und eine siebentägige Testmöglichkeit; Kosten nennt sie nicht.",
+        source: { label: "onOffice: API", url: "https://onoffice.com/en/real-estate-software/api" },
+      },
+    ],
+    flow: [
+      "Anfrage im Wohnungsfinder mit Wohnungsnummer, Kontaktdaten und Nachricht",
+      "Übergabe an Ihr onOffice, soweit Ihr Zugang es erlaubt",
+      "Abstimmung, welche Angaben in welchen Feldern landen, bei der Einrichtung",
+    ],
+    status: "Einrichtung auf Anfrage, je Projekt abgestimmt. Zeitplan und Aufwand klären wir in der Demo.",
+    faq: [
+      { q: "Ist die onOffice-Anbindung Pflicht?", a: "Nein. Das Dashboard des Wohnungsfinders deckt Anfragen und Auswertung ab. Die Anbindung lohnt sich, wenn Ihr Vertrieb ohnehin in onOffice arbeitet." },
+      { q: "Brauche ich dafür etwas von onOffice?", a: "Laut onOffice braucht der API-Zugriff einen API-Benutzer in onOffice enterprise. Welche Freischaltungen in Ihrem Vertrag nötig sind, klären Sie mit onOffice. Wir stimmen die Einrichtung mit Ihnen ab." },
+      { q: "Sind Sie onOffice-Partner?", a: "Nein, wir behaupten keine Partnerschaft oder Zertifizierung. Wir binden an die öffentlich dokumentierte Schnittstelle an." },
+    ],
+  },
+  {
+    slug: "propstack",
+    name: "Propstack",
+    kind: "crm",
+    title: "Wohnungsfinder mit Propstack verbinden",
+    description:
+      "Anfragen aus dem Wohnungsfinder an Propstack übergeben: Wie Propstack Anfragen von Websites entgegennimmt und wie wir die Anbindung einrichten.",
+    h1: "Wohnungsfinder und Propstack: Anfragen ohne Abtippen im CRM.",
+    lead: "Arbeitet Ihr Team mit Propstack, richten wir auf Wunsch die Übergabe der Anfragen aus dem Wohnungsfinder ein. Optional, je Projekt abgestimmt.",
+    facts: [
+      {
+        text: "Propstack dokumentiert eine öffentliche API; Zugriff erfolgt mit einem API-Schlüssel, der unter Verwaltung, API-Schlüssel angelegt wird.",
+        source: { label: "Propstack API-Dokumentation", url: "https://docs.propstack.de" },
+      },
+      {
+        text: "Anfragen von Websites lassen sich laut Propstack per API übergeben: Kontakt anlegen und eine Notiz mit der Kontaktquelle erzeugen, was eine Portalanfrage-Automatisierung auslöst.",
+        source: { label: "Propstack API-Dokumentation", url: "https://docs.propstack.de" },
+      },
+    ],
+    flow: [
+      "Anfrage im Wohnungsfinder mit Wohnungsnummer, Kontaktdaten und Nachricht",
+      "Übergabe an Ihr Propstack nach dem von Propstack beschriebenen Weg",
+      "Abstimmung von Kontaktquelle und Feldern bei der Einrichtung",
+    ],
+    status: "Einrichtung auf Anfrage, je Projekt abgestimmt. Den API-Schlüssel legen Sie in Ihrem Propstack an.",
+    faq: [
+      { q: "Ist die Propstack-Anbindung Pflicht?", a: "Nein. Sie ist optional und sinnvoll, wenn Ihr Vertrieb in Propstack arbeitet." },
+      { q: "Was brauchen Sie von uns?", a: "Einen API-Schlüssel aus Ihrem Propstack und Angaben, wie Anfragen dort zugeordnet werden sollen. Den Rest stimmen wir bei der Einrichtung ab." },
+      { q: "Sind Sie Propstack-Partner?", a: "Nein, wir behaupten keine Partnerschaft oder Zertifizierung." },
+    ],
+  },
+  {
+    slug: "flowfact",
+    name: "Flowfact",
+    kind: "crm",
+    title: "Wohnungsfinder mit Flowfact verbinden",
+    description:
+      "Anfragen aus dem Wohnungsfinder in Flowfact übernehmen: Was Flowfact öffentlich zu seiner API sagt und wie wir die Anbindung auf Anfrage einrichten.",
+    h1: "Wohnungsfinder und Flowfact: ein Bestand statt zwei Kontaktlisten.",
+    lead: "Nutzt Ihr Vertrieb Flowfact, klären wir in der Demo, wie Anfragen aus dem Wohnungsfinder dorthin gelangen. Die Anbindung ist optional und wird je Projekt geprüft.",
+    facts: [
+      {
+        text: "Flowfact nennt auf seiner Website ein Entwicklerportal und eine API; die Dokumentation liegt unter developers.flowfact.com. Zugangsbedingungen nennt die Seite nicht.",
+        source: { label: "Flowfact Entwicklerportal", url: "https://flowfact.de/entwicklerportal/" },
+      },
+    ],
+    flow: [
+      "Anfrage im Wohnungsfinder mit Wohnungsnummer, Kontaktdaten und Nachricht",
+      "Prüfung des Zugangs und der Übergabe gemeinsam mit Ihnen",
+      "Alternativ Webhook oder E-Mail-Weiterleitung, falls ein direkter Weg nicht passt",
+    ],
+    status: "Einrichtung auf Anfrage nach Prüfung Ihres Zugangs. Wir sagen vorab, was in Ihrem Fall geht.",
+    faq: [
+      { q: "Ist die Flowfact-Anbindung Pflicht?", a: "Nein. Das Dashboard deckt Anfragen ab. Die Anbindung ist optional." },
+      { q: "Was ist, wenn der API-Zugang fehlt?", a: "Dann prüfen wir gemeinsam Alternativen wie den Webhook. Zugangsdaten für die Flowfact-API klären Sie mit Flowfact." },
+      { q: "Sind Sie Flowfact-Partner?", a: "Nein, wir behaupten keine Partnerschaft oder Zertifizierung." },
+    ],
+  },
+  {
+    slug: "openimmo",
+    name: "OpenImmo",
+    kind: "standard",
+    title: "OpenImmo-Export für Neubauprojekte",
+    description:
+      "OpenImmo-Export aus dem Wohnungsfinder: Was der Standard ist, wer ihn pflegt und wie Wohnungsdaten aus dem Finder an Portale und Software gehen.",
+    h1: "OpenImmo-Export: Wohnungsdaten aus dem Finder an Portale und Software.",
+    lead: "Der Wohnungsfinder kann dieselben Wohnungsdaten als OpenImmo-XML ausgeben. Sie pflegen die Einheiten einmal im Dashboard.",
+    facts: [
+      {
+        text: "OpenImmo ist ein Standard für den Datenaustausch in der Immobilienwirtschaft zwischen Maklersoftware und Internetportalen. Gepflegt wird er vom OpenImmo e.V.",
+        source: { label: "OpenImmo e.V.", url: "https://www.openimmo.de" },
+      },
+      {
+        text: "Die XML-Version ist weit verbreitet; als Nachfolger ist OpenImmo 2.x mit JSON und REST-API in Entwicklung, die endgültige Fassung wird laut Verein Ende 2026 erwartet.",
+        source: { label: "OpenImmo e.V.", url: "https://www.openimmo.de" },
+      },
+    ],
+    flow: [
+      "Einheiten, Preise und Status einmal im Dashboard pflegen",
+      "Export als OpenImmo-XML aus denselben Daten wie im Finder",
+      "Welche Portale oder Systeme die Datei annehmen, klären Sie mit dem jeweiligen Anbieter",
+    ],
+    status: "Export verfügbar. Welche Version und welche Felder Ihr Zielsystem erwartet, stimmen wir vorab ab.",
+    faq: [
+      { q: "Wohin kann ich den Export senden?", a: "An Portale und Software, die OpenImmo annehmen. Ob und wie ein bestimmtes Portal Dateien akzeptiert, bestimmt das Portal." },
+      { q: "Ist der Export zertifiziert?", a: "Wir behaupten keine Zertifizierung. Wir geben die Daten im OpenImmo-Format aus und stimmen Version und Felder mit Ihnen ab." },
+      { q: "Was ist mit OpenImmo 2.0?", a: "Laut OpenImmo e.V. ist die endgültige 2.0 für Ende 2026 erwartet. Wir sagen in der Demo, was heute unterstützt wird." },
+    ],
+  },
+];
+
+export function getIntegration(slug: string) {
+  return integrations.find((i) => i.slug === slug);
+}
