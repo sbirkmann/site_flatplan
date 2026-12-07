@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { site } from "@/lib/site";
+import { track } from "@/lib/track";
 
 /** Live-Demos im Browserrahmen. Umschalter zwischen den Demo-Projekten;
     Click-to-load: Der iframe lädt erst nach Klick, bis dahin zeigt ein
@@ -49,7 +50,10 @@ export default function DemoFrame() {
         {loaded ? (
           <iframe key={demo.slug} src={demo.url} title={`Live-Demo ${demo.name} im flatplan.de Wohnungsfinder`} allow="fullscreen" />
         ) : (
-          <button type="button" onClick={() => setLoaded(true)} className="demo-start">
+          <button type="button" onClick={() => {
+              setLoaded(true);
+              track("Demo-Projekt geöffnet", { seite: "/referenzen", quelle: "Einbettung", projekt: demo.slug });
+            }} className="demo-start">
             <Image src={demo.poster} alt={demo.posterAlt} fill sizes="(min-width:1024px) 70rem, 100vw" />
             <span className="play">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8">

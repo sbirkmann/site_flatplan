@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { track } from "@/lib/track";
 import { useEffect, useRef, useState } from "react";
 import { IconCheck, IconLoader } from "@/components/icons";
 import { channels, crms, currentSheets, dateProblem, documents, durations, features, formatDate, forms, roles, slotParts, stages, todayBerlin } from "@/lib/demo";
@@ -120,6 +121,7 @@ export default function DemoFunnel() {
         const body = await res.json().catch(() => null);
         throw new Error(body?.error ?? "Der Versand ist fehlgeschlagen.");
       }
+      track("Demo angefragt", { kanal: v.kanal });
       setStatus("sent");
     } catch (err) {
       setStatus("error");

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { IconCheck, IconLoader } from "@/components/icons";
+import { track } from "@/lib/track";
 
 export default function LeadForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -25,6 +26,7 @@ export default function LeadForm() {
         const body = await res.json().catch(() => null);
         throw new Error(body?.error ?? "Der Versand ist fehlgeschlagen.");
       }
+      track("Kontakt gesendet");
       setStatus("sent");
       form.reset();
     } catch (err) {
