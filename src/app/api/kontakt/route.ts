@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+import { createInquiryTask } from "@/lib/clickup";
 
 export const runtime = "nodejs";
 
@@ -103,6 +104,20 @@ export async function POST(request: Request) {
       { status: 502 }
     );
   }
+
+  await createInquiryTask({
+    brand: "Flatplan",
+    domain: "flatplan.de",
+    formName: "Lead-Formular",
+    pageUrl: request.headers.get("referer") || undefined,
+    name,
+    email,
+    phone: data.telefon,
+    company: data.firma,
+    subject: data.projekt,
+    message: data.nachricht,
+    fields: { Projekt: data.projekt, Einheiten: data.einheiten },
+  });
 
   return NextResponse.json({ ok: true });
 }
