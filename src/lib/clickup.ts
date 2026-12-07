@@ -71,6 +71,8 @@ export async function createInquiryTask(input: InquiryInput): Promise<void> {
         markdown_description: lines.join("\n"),
         assignees: [105728690],
         status: "new request",
+        // Standard-Aufgabentyp: benutzerdefinierter Typ der Liste hat das Plan-Limit erreicht (ITEM_246)
+        custom_item_id: 0,
         tags: [input.brand.toLowerCase()],
         custom_fields: customFields,
       }),
