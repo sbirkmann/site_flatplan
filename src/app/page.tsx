@@ -176,7 +176,7 @@ export default function Home() {
         }
         actions={
           <>
-            <ButtonLink href="/kontakt">Demo anfragen</ButtonLink>
+            <ButtonLink href="/demo">Demo anfragen</ButtonLink>
             <Link href="#live-demo" className={btnClass("secondary")}>
               <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" className="text-brand">
                 <circle cx="12" cy="12" r="9" />

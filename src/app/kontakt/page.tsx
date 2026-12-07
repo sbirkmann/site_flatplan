@@ -50,6 +50,9 @@ export default function Kontakt() {
             <a href={site.company.phoneHref} className="btn btn-secondary">
               <IconPhone size={18} className="text-brand" /> {site.company.phone}
             </a>
+            <a href="/demo" className="btn btn-secondary">
+              Terminwunsch in vier Schritten
+            </a>
           </>
         }
         scene="/images/verkaufsgespraech-tablet.webp"

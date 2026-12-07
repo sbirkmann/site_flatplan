@@ -32,7 +32,7 @@ export function CtaSection({
           <p>{text}</p>
           <CheckList items={points} />
           <div className="cta-row">
-            <ButtonLink href="/kontakt">{cta}</ButtonLink>
+            <ButtonLink href="/demo">{cta}</ButtonLink>
             <p className="hint">kostenfrei · unverbindlich · Antwort meist am nächsten Werktag</p>
           </div>
         </div>

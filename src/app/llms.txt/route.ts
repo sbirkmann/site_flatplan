@@ -19,6 +19,7 @@ export function GET() {
     "",
     `- [Preise](${site.url}/preise)`,
     `- [Referenzen](${site.url}/referenzen)`,
+    `- [Demo-Termin](${site.url}/demo)`,
     `- [Kontakt](${site.url}/kontakt)`,
     "",
     "## Ratgeber",

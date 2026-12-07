@@ -142,7 +142,7 @@ export default function Header() {
         </nav>
 
         <div className="header-cta">
-          <Link href="/kontakt" className="btn btn-primary btn-sm">
+          <Link href="/demo" className="btn btn-primary btn-sm">
             Demo anfragen <span aria-hidden="true" className="arrow-nudge">→</span>
           </Link>
         </div>
@@ -179,7 +179,7 @@ export default function Header() {
               {i.label}
             </Link>
           ))}
-          <Link href="/kontakt" className="btn btn-primary">
+          <Link href="/demo" className="btn btn-primary">
             Demo anfragen <span aria-hidden="true">→</span>
           </Link>
         </nav>

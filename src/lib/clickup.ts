@@ -12,6 +12,7 @@ export type InquiryInput = {
   company?: string;
   subject?: string;
   message?: string;
+  titleOverride?: string;
   fields?: Record<string, unknown>;
 };
 
@@ -62,7 +63,7 @@ export async function createInquiryTask(input: InquiryInput): Promise<void> {
     if (phone) customFields.push({ id: "66bb7b79-df01-458a-a7ad-08846e723fb2", value: phone });
     if (input.company?.trim()) customFields.push({ id: "2f7512d8-6c6c-4a6d-afa9-3a541d5c68f4", value: input.company.trim() });
 
-    const title = (input.name?.trim() || input.subject?.trim() || "Neue Anfrage").slice(0, 200);
+    const title = (input.titleOverride?.trim() || input.name?.trim() || input.subject?.trim() || "Neue Anfrage").slice(0, 200);
     const res = await fetch(`https://api.clickup.com/api/v2/list/${listId}/task`, {
       method: "POST",
       headers: { Authorization: token, "Content-Type": "application/json" },

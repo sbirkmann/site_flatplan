@@ -21,7 +21,7 @@ export default function Footer() {
             <Logo />
           </Link>
           <p>Der Wohnungsfinder für den Neubau-Vorverkauf. Ein Produkt der {site.company.legalName}, mit Hosting in Deutschland.</p>
-          <Link href="/kontakt" className="btn btn-text">
+          <Link href="/demo" className="btn btn-text">
             <span className="link-underline">Demo anfragen</span>
             <span aria-hidden="true" className="arrow-nudge">
               →

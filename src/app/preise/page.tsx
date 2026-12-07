@@ -100,7 +100,7 @@ export default function PreisePage() {
               <p className="meta">{p.meta}</p>
               <p className="desc">{p.desc}</p>
               <CheckList items={p.items} />
-              <ButtonLink href="/kontakt" variant={p.featured ? "primary" : "secondary"} className="btn-block">
+              <ButtonLink href="/demo" variant={p.featured ? "primary" : "secondary"} className="btn-block">
                 {p.cta}
               </ButtonLink>
             </article>
