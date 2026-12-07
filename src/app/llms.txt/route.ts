@@ -18,6 +18,8 @@ export function GET() {
     "## Angebot",
     "",
     `- [Preise](${site.url}/preise)`,
+    `- [Ablauf und Unterlagen](${site.url}/ablauf)`,
+    `- [Wohnungsfinder auswählen](${site.url}/wohnungsfinder-auswaehlen)`,
     `- [Referenzen](${site.url}/referenzen)`,
     `- [Demo-Termin](${site.url}/demo)`,
     `- [Kontakt](${site.url}/kontakt)`,

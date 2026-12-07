@@ -9,7 +9,7 @@ import { IconCalendar, IconMail, IconPhone, IconPin } from "@/components/icons";
 export const metadata: Metadata = pageMetadata({
   title: "Kontakt: Demo des Wohnungsfinders anfragen",
   description:
-    "Demo des Wohnungsfinders anfragen: etwa 30 Minuten per Video oder in Grünwald, an einem laufenden Projekt. Telefon, E-Mail oder Formular, Antwort meist am nächsten Werktag.",
+    "Demo des Wohnungsfinders anfragen: etwa 30 Minuten per Video oder in Grünwald. Per Telefon, E-Mail oder Formular, Antwort meist am nächsten Werktag.",
   path: "/kontakt",
 });
 

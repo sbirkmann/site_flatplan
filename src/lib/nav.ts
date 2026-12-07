@@ -21,7 +21,8 @@ export const produktNav: NavGroup = {
     links: [
       { href: "/features", label: "Alle Funktionen im Überblick" },
       { href: "/wohnungsfinder-fuer-bautraeger", label: "Wohnungsfinder für Bauträger" },
-      { href: "/use-cases/neubauvertrieb", label: "So läuft die Einführung" },
+      { href: "/ablauf", label: "So kommt Ihr Projekt in den Finder" },
+      { href: "/use-cases/neubauvertrieb", label: "Neubau-Vorverkauf" },
       { href: "/preise", label: "Wie sich der Preis bildet" },
     ],
   },
@@ -47,6 +48,7 @@ export const wissenNav: NavGroup = {
   items: [
     { href: "/blog", label: "Blog", desc: "Praxisartikel zum Neubauvertrieb" },
     { href: "/faq", label: "Häufige Fragen", desc: "Technik, Ablauf, Datenschutz" },
+    { href: "/wohnungsfinder-auswaehlen", label: "Finder auswählen", desc: "Kriterien und Checkliste" },
     { href: "/wissen/glossar", label: "Glossar", desc: "Begriffe von WE bis OpenImmo" },
     { href: "/ueber-uns", label: "Über uns", desc: "Immowoo Group GmbH, Grünwald" },
   ],
@@ -59,7 +61,7 @@ export const wissenNav: NavGroup = {
 
 export const navGroups = [produktNav, zielgruppenNav, wissenNav];
 export const directNav: NavItem[] = [
-  { href: "/use-cases/neubauvertrieb", label: "Ablauf" },
+  { href: "/ablauf", label: "Ablauf" },
   { href: "/preise", label: "Preise" },
   { href: "/referenzen", label: "Referenzen" },
 ];

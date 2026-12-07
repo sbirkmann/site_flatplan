@@ -2,7 +2,7 @@
   "slug": "bautraegerfinanzierung-grundlagen",
   "title": "Bauträgerfinanzierung: Eigenkapital, Vorverkauf und was die Bank sehen will",
   "seoTitle": "Bauträgerfinanzierung: Eigenkapital, Vorverkauf, Bank",
-  "description": "Bauträgerfinanzierung erklärt: Bausteine, Eigenkapital, Vorverkaufsquote, Auszahlung nach Baufortschritt und welche Nachweise Banken oft verlangen.",
+  "description": "Bauträgerfinanzierung erklärt: Bausteine, Eigenkapital, Vorverkaufsquote, Auszahlung nach Baufortschritt und Nachweise, die Banken oft verlangen. Mit Hinweisen.",
   "date": "2026-09-21",
   "category": "Finanzierung",
   "keyword": "bauträgerfinanzierung",
@@ -16,7 +16,7 @@
   ],
   "image": "bautraegerfinanzierung-grundlagen.webp",
   "imageAlt": "Moderner Besprechungsraum einer Bank mit Blick auf eine Stadt mit Baukränen, leerer Tisch mit Unterlagen",
-  "intro": "Die Bauträgerfinanzierung ist das Rückgrat jedes Neubauprojekts. Ohne sie gibt es weder Grundstückskauf noch Baubeginn. Gleichzeitig ist sie für viele Beteiligte außerhalb der Finanzabteilung eine Blackbox: Warum verlangt die Bank eine bestimmte Vorverkaufsquote, was zählt als Eigenkapital, und wie hängen Kaufpreisraten der Erwerber mit der Kreditlinie zusammen?\n\nDieser Artikel erklärt die Grundlagen der Projektfinanzierung von Immobilien aus Bauträgersicht: die typischen Bausteine, die Rolle von Eigenkapital und Vorverkauf, die Auszahlung nach Baufortschritt und das laufende Reporting. Ein eigener Abschnitt zeigt, was strukturierte Vertriebsdaten dazu beitragen können.\n\nWichtig vorab: Konditionen und Anforderungen unterscheiden sich stark je nach Bank, Projekt, Region und Marktlage. Die folgenden Ausführungen sind allgemeine Orientierung und keine Finanzierungs- oder Rechtsberatung.",
+  "intro": "**Kurz erklärt:** Eine Bauträgerfinanzierung besteht typischerweise aus Eigenkapital, Grundstücks- und Baukredit, oft ergänzt um Nachrangkapital und Bürgschaftslinien. Die Bank zahlt nach Baufortschritt aus und achtet auf einen nachgewiesenen Vorverkauf.\n\nDie Bauträgerfinanzierung ist das Rückgrat jedes Neubauprojekts. Ohne sie gibt es weder Grundstückskauf noch Baubeginn. Gleichzeitig ist sie für viele Beteiligte außerhalb der Finanzabteilung eine Blackbox: Warum verlangt die Bank eine bestimmte Vorverkaufsquote, was zählt als Eigenkapital, und wie hängen Kaufpreisraten der Erwerber mit der Kreditlinie zusammen?\n\nDieser Artikel erklärt die Grundlagen der Projektfinanzierung von Immobilien aus Bauträgersicht: die typischen Bausteine, die Rolle von Eigenkapital und Vorverkauf, die Auszahlung nach Baufortschritt und das laufende Reporting. Ein eigener Abschnitt zeigt, was strukturierte Vertriebsdaten dazu beitragen können.\n\nWichtig vorab: Konditionen und Anforderungen unterscheiden sich stark je nach Bank, Projekt, Region und Marktlage. Die folgenden Ausführungen sind allgemeine Orientierung und keine Finanzierungs- oder Rechtsberatung.",
   "takeaways": [
     "Eine Bauträgerfinanzierung besteht typischerweise aus Eigenkapital, Grundstücks- und Baukredit, oft ergänzt um Nachrangkapital und Bürgschaftslinien.",
     "Eigenkapital und ein nachgewiesener Vorverkauf gehören zu den zentralen Voraussetzungen, die konkrete Höhe ist Verhandlungssache.",
@@ -199,7 +199,7 @@
     {
       "type": "text",
       "heading": "Vertriebsdaten für Bank und Geschäftsführung mit flatplan.de",
-      "body": "flatplan.de führt Status und Preise je Wohnung zentral und zeigt sie im Wohnungsfinder live an. Preislisten lassen sich als CSV oder Excel exportieren, ein Änderungsprotokoll dokumentiert jeden Statuswechsel, Anfragen tragen die Wohnungsnummer. Das Dashboard bietet Rollen für Vertrieb und Geschäftsführung. Daten werden in Deutschland gehostet und täglich gesichert. Mehr für Bauträger unter [Bauträger](/branchen/bautraeger) und zum Vertriebsprozess unter [Neubauvertrieb](/use-cases/neubauvertrieb)."
+      "body": "flatplan.de führt Status und Preise je Wohnung zentral und zeigt sie im Wohnungsfinder live an. Preislisten lassen sich als CSV oder Excel exportieren, ein Änderungsprotokoll dokumentiert jeden Statuswechsel, Anfragen tragen die Wohnungsnummer. Das Dashboard bietet Rollen für Vertrieb und Geschäftsführung. Daten werden in Deutschland gehostet und täglich gesichert. Mehr für Bauträger unter [Bauträger](/branchen/bautraeger) und zum Vertriebsprozess unter [Neubauvertrieb](/use-cases/neubauvertrieb).\n\nWie sich Preisliste, Exposé und Status aus denselben Daten erzeugen lassen, zeigt die Seite [Exposé, Preisliste und QR](/funktionen/pdf-expose). Den Wohnungsfinder an einem laufenden Projekt sehen Sie in einer [Demo](/demo)."
     }
   ],
   "faq": [
@@ -236,5 +236,6 @@
   "cta": {
     "title": "Verkaufsstand jederzeit nachweisen",
     "text": "Mit zentralem Live-Status, Export als CSV oder Excel und Änderungsprotokoll unterstützt flatplan.de Ihr Reporting gegenüber Bank und Geschäftsführung."
-  }
+  },
+  "updated": "2026-12-07"
 }

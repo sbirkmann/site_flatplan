@@ -13,7 +13,7 @@ import { IconBuilding, IconCalendar, IconClock, IconFacade, IconLeads, IconNorth
 export const metadata: Metadata = pageMetadata({
   title: "Sonnenstand-Simulation für Neubauprojekte",
   description:
-    "Sonnenstand und Schattenwurf je Wohnung zeigen, bevor gebaut ist: Uhrzeit und Jahreszeit einstellen, Licht auf Fassade und Loggia sehen. Teil des Wohnungsfinders.",
+    "Sonnenstand und Schattenwurf je Wohnung zeigen, bevor gebaut ist: Uhrzeit und Jahreszeit einstellen, Licht auf Fassade und Loggia sehen.",
   path: "/funktionen/sonnenstand",
 });
 

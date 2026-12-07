@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import DemoFunnel from "@/components/DemoFunnel";
 import { pageMetadata, site } from "@/lib/site";
@@ -9,7 +10,7 @@ import { IconPhone } from "@/components/icons";
 export const metadata: Metadata = pageMetadata({
   title: "Demo-Termin wünschen: Wohnungsfinder live erleben",
   description:
-    "Terminwunsch für eine Live-Demo des Wohnungsfinders in vier kurzen Schritten. Projektdaten sind freiwillig. Wir bestätigen den Termin persönlich. Oder das Demo-Projekt direkt ausprobieren.",
+    "Terminwunsch für eine Live-Demo des Wohnungsfinders in vier kurzen Schritten. Wir bestätigen persönlich. Oder das Demo-Projekt direkt ausprobieren.",
   path: "/demo",
 });
 
@@ -63,7 +64,8 @@ export default function Demo() {
           Terminwunsch in vier Schritten.
         </h2>
         <p style={{ marginTop: "1rem", maxWidth: "46rem" }}>
-          Das Formular ist ein Terminwunsch, keine Buchung. Wir prüfen Ihre Vorschläge und bestätigen den Termin persönlich.
+          Das Formular ist ein Terminwunsch, keine Buchung. Wir prüfen Ihre Vorschläge und bestätigen den Termin persönlich. Welche Unterlagen später helfen, steht unter{" "}
+          <Link href="/ablauf" className="inline-link">Ablauf und Unterlagen</Link>.
         </p>
         <div className="split" style={{ marginTop: "2.5rem", alignItems: "start" }}>
           <DemoFunnel />

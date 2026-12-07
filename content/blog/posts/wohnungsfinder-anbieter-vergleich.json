@@ -267,7 +267,7 @@
     {
       "type": "text",
       "heading": "Wo flatplan.de einzuordnen ist",
-      "body": "flatplan.de ist eine Plattform, die den Wohnungsfinder je Projekt als Dienst bereitstellt: Wohnungen auf der Fassade oder im 3D-Modell anklicken, Live-Status, Etagenplan, Grundriss, 360°-Rundgang und Sonnenstand-Simulation, Anfragen mit Wohnungsnummer, Dashboard mit Rollen und Änderungsprotokoll, Hosting in Deutschland, Messung ohne Cookie-Banner. CRM-Anbindung an onOffice, Propstack oder Flowfact ist optional, dazu kommen OpenImmo-Export, Webhook und lesende REST-API. Was ein Projekt kostet, sehen Sie unter [Preise](/preise), den vollen Funktionsumfang unter [Features](/features). Wie der Wohnungsfinder grundsätzlich funktioniert, erklärt der Artikel [Was ist ein interaktiver Wohnungsfinder?](/blog/interaktiver-wohnungsfinder-was-ist-das)"
+      "body": "flatplan.de ist eine Plattform, die den Wohnungsfinder je Projekt als Dienst bereitstellt: Wohnungen auf der Fassade oder im 3D-Modell anklicken, Live-Status, Etagenplan, Grundriss, 360°-Rundgang und Sonnenstand-Simulation, Anfragen mit Wohnungsnummer, Dashboard mit Rollen und Änderungsprotokoll, Hosting in Deutschland, Messung ohne Cookie-Banner. CRM-Anbindung an onOffice, Propstack oder Flowfact ist optional, dazu kommen OpenImmo-Export, Webhook und lesende REST-API. Was ein Projekt kostet, sehen Sie unter [Preise](/preise), den vollen Funktionsumfang unter [Features](/features). Wie der Wohnungsfinder grundsätzlich funktioniert, erklärt der Artikel [Was ist ein interaktiver Wohnungsfinder?](/blog/interaktiver-wohnungsfinder-was-ist-das) Eine kompakte Kriterien-Tabelle mit Checkliste finden Sie unter [Wohnungsfinder auswählen](/wohnungsfinder-auswaehlen)."
     }
   ],
   "faq": [
@@ -300,5 +300,6 @@
   "cta": {
     "title": "flatplan.de mit Ihren Kriterien prüfen",
     "text": "Testen Sie die Live-Demo auf dem Smartphone, lassen Sie sich die Statuspflege im Dashboard zeigen und stellen Sie Ihre Fragen aus dem Katalog. Wir beantworten sie konkret für Ihr Projekt."
-  }
+  },
+  "updated": "2026-12-07"
 }

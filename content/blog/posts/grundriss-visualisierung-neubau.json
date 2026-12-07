@@ -1,0 +1,105 @@
+{
+  "slug": "grundriss-visualisierung-neubau",
+  "title": "Grundriss-Visualisierung im Neubau: vom Plan zur Wohnungsentscheidung",
+  "seoTitle": "Grundriss-Visualisierung im Neubau: 2D, 3D, interaktiv",
+  "description": "Wie Grundriss-Visualisierungen im Neubauvertrieb wirken, welche Form zu welchem Zweck passt und wie Grundrisse je Wohnung mit Status und Preis verknüpft werden.",
+  "date": "2026-12-07",
+  "category": "Visualisierung",
+  "keyword": "grundriss visualisierung",
+  "keywords": [
+    "grundriss visualisieren neubau",
+    "3d grundriss neubau",
+    "grundriss je wohnung",
+    "interaktiver grundriss"
+  ],
+  "image": "etagenplan-online-darstellen.webp",
+  "imageAlt": "Grundrisse und Pläne eines Neubauprojekts auf einem Tisch",
+  "intro": "Vor Baubeginn gibt es nichts zu besichtigen. Käufer müssen sich eine Wohnung vorstellen, die nur als Plan existiert. Ein technischer 2D-Grundriss mit Wandstärken und Maßketten hilft dabei nur begrenzt. Eine Grundriss-Visualisierung übersetzt die Werkplanung in ein Bild, das ohne Vorkenntnisse lesbar ist.\n\nDieser Ratgeber ordnet die Formen ein, zeigt, was Käufer aus dem Grundriss lesen wollen, und erklärt, warum der Grundriss im Vertrieb mit den Wohnungsdaten verbunden sein sollte. Wie ein 3D-Grundriss entsteht, steht im Ratgeber [3D-Grundriss erstellen lassen](/blog/3d-grundriss-erstellen).",
+  "takeaways": [
+    "Ein Werkplan verkauft nicht: Käufer brauchen ein Bild, das sie ohne Vorkenntnisse lesen.",
+    "Die Form richtet sich nach dem Zweck: 2D für Maße, 3D-Draufsicht und isometrische Ansicht für den Raumeindruck, interaktive Varianten für die Entscheidung.",
+    "Im Wohnungsfinder ist jeder Grundriss mit der Wohnung verknüpft: Fläche, Status und Anfrage hängen an derselben Einheit.",
+    "Planänderungen brauchen von Anfang an eine Versionierung und eine klare Zuständigkeit."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Welche Formen der Grundriss-Visualisierung es gibt",
+      "body": "**2D-Grundriss:** Die klassische Draufsicht, im Vertrieb meist vereinfacht und farbig, mit Möbelsymbolen. Er ist präzise und eignet sich für Maße, wirkt auf viele Käufer aber abstrakt.\n\n**3D-Grundriss in Draufsicht:** Die Wohnung ohne Decke, mit Wandhöhe, Bodenbelägen und Schatten. Raum und Material sind deutlich besser zu erfassen.\n\n**Isometrischer 3D-Grundriss:** Die Wohnung schräg von oben wie ein aufgeschnittenes Modell. Er vermittelt Raumtiefe am besten.\n\n**Interaktive Varianten:** Ein drehbares Modell oder ein 360°-Rundgang gehen noch weiter. Die Unterschiede im Detail erklärt der Ratgeber zum [3D-Grundriss](/blog/3d-grundriss-erstellen)."
+    },
+    {
+      "type": "text",
+      "heading": "Was Käufer aus dem Grundriss lesen wollen",
+      "body": "Passt das Sofa an diese Wand? Wie groß wirkt das Bad? Wo liegt der Balkon im Verhältnis zur Küche? Eine gute Visualisierung beantwortet diese Fragen, bevor sie das Beratungsgespräch füllen.\n\nMöblierung muss maßstäblich sein und darf keine Ausstattung suggerieren, die nicht im Preis enthalten ist. Wie die Fläche von Balkon und Loggia in die Wohnfläche eingeht, erklärt der Beitrag [Wohnfläche und Balkon im Neubau](/blog/wohnflaeche-balkon-neubau)."
+    },
+    {
+      "type": "text",
+      "heading": "Grundriss und Datensatz gehören zusammen",
+      "body": "Im Wohnungsfinder ist jeder Grundriss mit der Wohnung verknüpft: Fläche, Zimmerzahl, Geschoss, Preis und Status (frei, reserviert, verkauft). Wer auf der Fassade eine Wohnung anklickt, sieht im Grundriss und im Rundgang dieselbe Einheit. Weil alle Ebenen auf dieselben Wohnungsdaten zugreifen, pflegen Sie Änderungen nur an einer Stelle.\n\nDie Zuordnung funktioniert nur mit sauberen Wohnungsnummern. Wie sie aus dem Aufteilungsplan entstehen, beschreibt der Beitrag [Aufteilungsplan und Wohnungsnummern](/blog/aufteilungsplan-wohnungsnummern)."
+    },
+    {
+      "type": "text",
+      "heading": "Grundriss je Wohnung statt PDF-Sammlung",
+      "body": "Eine Mappe mit Einzelplänen veraltet mit jeder Reservierung. Im Wohnungsfinder zeigen die Grundrisse den aktuellen Stand, und Anfragen erreichen den Vertrieb mit der Wohnungsnummer statt als Interesse am Projekt. Wie der Etagenplan online funktioniert, steht im Beitrag [Etagenplan online darstellen](/blog/etagenplan-online-darstellen); die Funktionsseite [3D-Grundrisse](/funktionen/3d-grundrisse) zeigt die Darstellung im Finder."
+    },
+    {
+      "type": "list",
+      "heading": "Welche Unterlagen für die Visualisierung nötig sind",
+      "intro": "Sie müssen nichts selbst modellieren. Hilfreich sind:",
+      "items": [
+        "Grundrisse und Schnitte als PDF oder CAD (Werkplanung oder Vertriebsgrundrisse)",
+        "Ansichten und Materialangaben",
+        "Wohnungsliste mit Nummer, Fläche, Zimmern, Geschoss und, wenn gewünscht, Preis"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wenn sich die Planung ändert",
+      "body": "Planänderungen kommen im Neubau vor. Eine Versionierung der Pläne und eine klare Zuständigkeit, wer Updates liefert, verhindern, dass Grundrisse und Preisliste auseinanderlaufen."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste vor dem Auftrag",
+      "items": [
+        "Aktuelle Pläne liegen als DWG oder PDF vor.",
+        "Wohnungsnummern entsprechen dem Aufteilungsplan.",
+        "Der Möblierungsstil ist abgestimmt.",
+        "Ausgabeformate (Web, Exposé, Druck) sind festgelegt.",
+        "Der Änderungsprozess ist geklärt."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Weiterführend",
+      "body": "Wer Grundrisse und Ansichten als reine Grafik ohne Wohnungsfinder benötigt, findet Visualisierungen bei den Schwesterprojekten der Immowoo Group, etwa bei [fotoestate.de](https://fotoestate.de/?utm_source=flatplan&utm_medium=referral&utm_campaign=blog-grundriss-visualisierung-neubau) (Projekt der Immowoo Group). Wie Grundrisse im Wohnungsfinder in den Vertrieb eingebunden sind, zeigt die [Funktionsübersicht](/features), eine Einordnung des Vertriebs die Seite [Neubau-Vorverkauf digital](/use-cases/neubauvertrieb)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Grundriss-Visualisierung und 3D-Grundriss?",
+      "a": "Grundriss-Visualisierung ist der Oberbegriff für jede aufbereitete Darstellung eines Grundrisses, von der farbigen 2D-Ansicht bis zum interaktiven Modell. Der 3D-Grundriss ist eine Variante davon, die Raum und Wandhöhe zeigt."
+    },
+    {
+      "q": "Welche Unterlagen brauche ich für die Visualisierung?",
+      "a": "Grundrisse und Schnitte als PDF oder CAD, Ansichten, Materialangaben und eine Wohnungsliste mit Nummer, Fläche, Zimmern und Geschoss."
+    },
+    {
+      "q": "Wie bleiben Grundrisse bei Planänderungen aktuell?",
+      "a": "Mit einer Versionierung der Pläne und einer klaren Zuständigkeit für Updates. Im Wohnungsfinder hängen Grundriss, Fläche und Status an derselben Wohnung, sodass Änderungen an einer Stelle erfolgen."
+    },
+    {
+      "q": "Was kostet eine Grundriss-Visualisierung?",
+      "a": "Das hängt von Zahl der Wohnungen, Detailgrad und Ausgabeformaten ab. Bei flatplan.de sind die Preise individuell und entstehen nach der Demo, sobald Einheiten und Ansichten klar sind."
+    }
+  ],
+  "related": [
+    "3d-grundriss-erstellen",
+    "etagenplan-online-darstellen",
+    "aufteilungsplan-wohnungsnummern",
+    "interaktiver-wohnungsfinder-was-ist-das"
+  ],
+  "cta": {
+    "title": "Grundrisse je Wohnung im Finder sehen",
+    "text": "Öffnen Sie das Demo-Projekt oder lassen Sie sich den Finder in einer Demo an einem laufenden Projekt zeigen."
+  }
+}

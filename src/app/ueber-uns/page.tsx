@@ -11,7 +11,7 @@ import { IconBuilding, IconCalendar, IconChart, IconCode, IconMail, IconPhone, I
 export const metadata: Metadata = pageMetadata({
   title: "Über uns: Immowoo Group GmbH, Grünwald",
   description:
-    "Die Immowoo Group GmbH in Grünwald baut den Wohnungsfinder für den Neubau-Vorverkauf: 3D-Modelle, Renderings, Grundrisse, Software und Betrieb, mit Hosting in Deutschland.",
+    "Die Immowoo Group GmbH in Grünwald baut den Wohnungsfinder für den Neubau-Vorverkauf: Modelle, Renderings, Software und Betrieb, Hosting in Deutschland.",
   path: "/ueber-uns",
 });
 

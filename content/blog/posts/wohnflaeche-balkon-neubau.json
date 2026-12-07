@@ -2,7 +2,7 @@
   "slug": "wohnflaeche-balkon-neubau",
   "title": "Balkon und Terrasse in der Wohnfläche: ein Viertel, die Hälfte oder gar nichts?",
   "seoTitle": "Balkon in der Wohnfläche: Anrechnung im Neubau",
-  "description": "Wie Balkon, Loggia und Terrasse im Neubau in die Wohnfläche zählen, was die Wohnflächenverordnung sagt und was in Preisliste und Exposé stehen sollte.",
+  "description": "Wohnfläche im Neubau: Wie Balkon, Loggia und Terrasse nach WoFlV zählen, was für den Verkauf gilt und was in Preisliste und Exposé stehen sollte.",
   "category": "Recht",
   "keyword": "balkon wohnfläche neubau",
   "keywords": [
@@ -13,7 +13,7 @@
     "quadratmeterpreis balkon"
   ],
   "imageAlt": "Balkon einer neu gebauten Wohnung mit Zollstock und Laser-Entfernungsmesser auf dem Fliesenboden",
-  "intro": "Eine Wohnung mit 78 m² Innenfläche und 12 m² Dachterrasse kann in der Preisliste mit 81 m² oder mit 84 m² stehen. Beide Zahlen lassen sich rechnerisch begründen. Bei einem angenommenen Quadratmeterpreis von 7.000 Euro liegen zwischen ihnen 21.000 Euro Vergleichswert, und genau darüber streiten Käufer und Verkäufer später.\n\nDie Ursache ist ein Halbsatz in der Wohnflächenverordnung und die verbreitete Annahme, dass diese Verordnung beim Verkauf ohnehin automatisch gelte. Beides lohnt einen genauen Blick, bevor die erste Preisliste das Haus verlässt.",
+  "intro": "**Kurz erklärt:** Nach § 4 WoFlV zählen Balkone, Loggien, Dachgärten und Terrassen in der Regel zu einem Viertel, höchstens zur Hälfte, in die Wohnfläche. Die Verordnung ist für die Wohnraumförderung geschrieben, im Bauträgervertrag sollte die Berechnungsmethode deshalb benannt sein.\n\nEine Wohnung mit 78 m² Innenfläche und 12 m² Dachterrasse kann in der Preisliste mit 81 m² oder mit 84 m² stehen. Beide Zahlen lassen sich rechnerisch begründen. Bei einem angenommenen Quadratmeterpreis von 7.000 Euro liegen zwischen ihnen 21.000 Euro Vergleichswert, und genau darüber streiten Käufer und Verkäufer später.\n\nDie Ursache ist ein Halbsatz in der Wohnflächenverordnung und die verbreitete Annahme, dass diese Verordnung beim Verkauf ohnehin automatisch gelte. Beides lohnt einen genauen Blick, bevor die erste Preisliste das Haus verlässt.",
   "takeaways": [
     "Nach § 4 WoFlV zählen Balkone, Loggien, Dachgärten und Terrassen in der Regel zu einem Viertel, höchstens zur Hälfte.",
     "Die Verordnung ist ausdrücklich für die Wohnraumförderung geschrieben. Im Bauträgervertrag sollte die Berechnungsmethode deshalb benannt werden.",
@@ -106,7 +106,7 @@
     {
       "type": "text",
       "heading": "Was Käufer im Exposé sehen sollten",
-      "body": "Eine Zeile reicht: „Wohnfläche ca. 78 m² nach WoFlV, darin 3 m² Terrasse (12 m² zu 25 %).“ Sie beantwortet die Rückfrage, bevor sie gestellt wird, und erlaubt den fairen Vergleich mit anderen Angeboten. Wer den Quadratmeterpreis ausweist, sollte ihn auf dieselbe Zahl beziehen.\n\nIm [Wohnungsfinder](/features) stehen Fläche und Balkonanrechnung bei der einzelnen Wohnung, und der [Exposé-Generator](/funktionen/pdf-expose) greift auf die im Dashboard gepflegten Werte zu. Das verhindert Abschreibfehler. Es ersetzt weder die Flächenberechnung durch Planer noch die Prüfung der Vertragsklausel durch Notar oder Anwalt. Dieser Beitrag ist eine redaktionelle Einordnung und keine Rechtsberatung.\n\nOffene Punkte gehören vor den Vertriebsstart geklärt, vor allem bei Gartenanteilen, Loggien mit Verglasung und Galerien. Wie die Angaben mit der Baubeschreibung zusammenspielen, erklärt der Beitrag [Baubeschreibung verständlich machen](/blog/baubeschreibung-verstaendlich)."
+      "body": "Eine Zeile reicht: „Wohnfläche ca. 78 m² nach WoFlV, darin 3 m² Terrasse (12 m² zu 25 %).“ Sie beantwortet die Rückfrage, bevor sie gestellt wird, und erlaubt den fairen Vergleich mit anderen Angeboten. Wer den Quadratmeterpreis ausweist, sollte ihn auf dieselbe Zahl beziehen.\n\nIm [Wohnungsfinder](/features) stehen Fläche und Balkonanrechnung bei der einzelnen Wohnung, und der [Exposé-Generator](/funktionen/pdf-expose) greift auf die im Dashboard gepflegten Werte zu. Das verhindert Abschreibfehler. Es ersetzt weder die Flächenberechnung durch Planer noch die Prüfung der Vertragsklausel durch Notar oder Anwalt. Dieser Beitrag ist eine redaktionelle Einordnung und keine Rechtsberatung.\n\nOffene Punkte gehören vor den Vertriebsstart geklärt, vor allem bei Gartenanteilen, Loggien mit Verglasung und Galerien. Wie die Angaben mit der Baubeschreibung zusammenspielen, erklärt der Beitrag [Baubeschreibung verständlich machen](/blog/baubeschreibung-verstaendlich).\n\nWie dieselbe Fläche in Exposé und Wohnungsfinder konsistent erscheint, zeigt eine [Demo](/demo) des Finders."
     }
   ],
   "faq": [
@@ -125,5 +125,6 @@
     "aufteilungsplan-wohnungsnummern"
   ],
   "date": "2026-12-05",
-  "image": "wohnflaeche-balkon-neubau.webp"
+  "image": "wohnflaeche-balkon-neubau.webp",
+  "updated": "2026-12-07"
 }

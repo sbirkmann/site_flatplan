@@ -19,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/use-cases/neubauvertrieb", priority: 0.8, changeFrequency: "monthly" },
     { path: "/use-cases/virtuelle-besichtigung", priority: 0.8, changeFrequency: "monthly" },
     { path: "/preise", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/ablauf", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/wohnungsfinder-auswaehlen", priority: 0.7, changeFrequency: "monthly" },
     { path: "/wohnungsfinder-fuer-bautraeger", priority: 0.9, changeFrequency: "monthly" },
     { path: "/integrationen/onoffice", priority: 0.7, changeFrequency: "monthly" },
     { path: "/integrationen/propstack", priority: 0.7, changeFrequency: "monthly" },

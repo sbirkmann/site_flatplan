@@ -1,3 +1,4 @@
+import { softwareSchema } from "@/lib/software-schema";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
@@ -108,7 +109,7 @@ function Feature({ id, title, lead, children, tone }: { id: string; title: strin
 export default function FeaturesPage() {
   return (
     <main>
-      <JsonLd data={[t.schema, faqSchema(faqs)]} />
+      <JsonLd data={[t.schema, softwareSchema("/features"), faqSchema(faqs)]} />
       <StageHero
         id="features-title"
         crumbs={t.visible}
@@ -420,7 +421,11 @@ export default function FeaturesPage() {
               Fragen zur Wohnungsfinder-Software.
             </h2>
             <p className="text-body" style={{ marginTop: "1rem" }}>
-              Weitere Antworten im{" "}
+              Kriterien zur Auswahl:{" "}
+              <Link href="/wohnungsfinder-auswaehlen" className="inline-link">
+                Wohnungsfinder auswählen
+              </Link>
+              . Weitere Antworten im{" "}
               <Link href="/blog/wohnungsfinder-anbieter-vergleich" className="inline-link">
                 Anbietervergleich
               </Link>

@@ -1,3 +1,4 @@
+import { softwareSchema as buildSoftwareSchema } from "@/lib/software-schema";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -45,17 +46,7 @@ export const metadata: Metadata = {
   title: { absolute: "Interaktiver Wohnungsfinder für den Neubau | flatplan.de" },
 };
 
-const softwareSchema = {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  name: "flatplan.de Wohnungsfinder",
-  applicationCategory: "BusinessApplication",
-  operatingSystem: "Web",
-  url: site.url,
-  description:
-    "Wohnungsfinder für den Vorverkauf: Fassade mit Live-Status, 3D-Grundrisse, 360°-Rundgänge, Anfragen mit Wohnungsnummer. Dashboard für Pflege und Auswertung, CRM-Anbindung optional.",
-  publisher: { "@id": `${site.url}/#organization` },
-};
+const softwareSchema = buildSoftwareSchema();
 
 const problems = [
   {

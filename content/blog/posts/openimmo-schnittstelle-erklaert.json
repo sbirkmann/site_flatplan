@@ -2,7 +2,7 @@
   "slug": "openimmo-schnittstelle-erklaert",
   "title": "OpenImmo-Schnittstelle erklärt: Neubauprojekte auf Portale exportieren",
   "seoTitle": "OpenImmo-Schnittstelle: Neubau-Export auf Portale",
-  "description": "OpenImmo-Schnittstelle verständlich erklärt: Aufbau der XML, Neubauprojekt und Einheiten, Bilder, Statusänderungen und typische Fehler beim Portal-Export.",
+  "description": "OpenImmo-Schnittstelle erklärt: Aufbau der XML, Neubauprojekt und Einheiten, Bilder, Statusänderungen und typische Fehler beim Export auf Portale.",
   "date": "2026-09-08",
   "category": "Technik",
   "keyword": "openimmo schnittstelle",
@@ -16,7 +16,7 @@
   ],
   "image": "openimmo-schnittstelle-erklaert.webp",
   "imageAlt": "Abstrakte Nahaufnahme von Serverschränken in einem deutschen Rechenzentrum mit weichem blauem Licht",
-  "intro": "Die OpenImmo-Schnittstelle ist der Standard, über den Immobiliendaten im deutschsprachigen Raum zwischen Softwaresystemen und Immobilienportalen ausgetauscht werden. Wer ein Neubauprojekt auf mehreren Portalen veröffentlicht, kommt an OpenImmo kaum vorbei, auch wenn der Export für Vertrieb und Marketing meist unsichtbar im Hintergrund läuft.\n\nGerade im Neubau zeigen sich die Feinheiten des Formats. Ein Projekt besteht aus vielen Einheiten, die sich laufend ändern: Preise werden angepasst, Wohnungen reserviert und verkauft. Jede dieser Änderungen muss zuverlässig bei den Portalen ankommen, sonst stehen verkaufte Wohnungen noch wochenlang online.\n\nDieser Artikel erklärt ohne Programmierkenntnisse, was OpenImmo ist, wie ein Neubauprojekt abgebildet wird, wie Bilder und Dokumente übertragen werden, was bei Statusänderungen passiert und wie Sie typische Fehler vermeiden.",
+  "intro": "**Kurz erklärt:** Die OpenImmo-Schnittstelle ist ein offener XML-Standard, über den Software wie CRM oder Wohnungsfinder Immobiliendaten an Portale und andere Systeme übergibt. Im Neubau wird ein Projekt meist als Sammlung einzelner Einheiten übertragen.\n\nDie OpenImmo-Schnittstelle ist der Standard, über den Immobiliendaten im deutschsprachigen Raum zwischen Softwaresystemen und Immobilienportalen ausgetauscht werden. Wer ein Neubauprojekt auf mehreren Portalen veröffentlicht, kommt an OpenImmo kaum vorbei, auch wenn der Export für Vertrieb und Marketing meist unsichtbar im Hintergrund läuft.\n\nGerade im Neubau zeigen sich die Feinheiten des Formats. Ein Projekt besteht aus vielen Einheiten, die sich laufend ändern: Preise werden angepasst, Wohnungen reserviert und verkauft. Jede dieser Änderungen muss zuverlässig bei den Portalen ankommen, sonst stehen verkaufte Wohnungen noch wochenlang online.\n\nDieser Artikel erklärt ohne Programmierkenntnisse, was OpenImmo ist, wie ein Neubauprojekt abgebildet wird, wie Bilder und Dokumente übertragen werden, was bei Statusänderungen passiert und wie Sie typische Fehler vermeiden.",
   "takeaways": [
     "OpenImmo ist ein offener XML-Standard für den Austausch von Immobiliendaten zwischen Software und Portalen.",
     "Ein Neubauprojekt wird in der Regel als Sammlung einzelner Einheiten übertragen, die über eine gemeinsame Projektzuordnung verbunden sein können.",
@@ -218,7 +218,7 @@
     {
       "type": "text",
       "heading": "OpenImmo-Export im Neubau mit Wohnungsfinder und CRM",
-      "body": "Ob der Export aus dem CRM oder aus dem Wohnungsfinder kommt, hängt davon ab, wo Status und Preise geführt werden. Entscheidend ist, dass Portale denselben Stand zeigen wie die eigene Projektseite. Mehr zur Aufgabenteilung lesen Sie in unserem Beitrag zum [CRM im Neubauvertrieb](/blog/crm-integration-neubauvertrieb).\n\nflatplan.de bietet einen OpenImmo-Export, der Einheiten mit Preis, Status, Grundriss und Bildern an Portale übergibt. Ergänzend gibt es CRM-Anbindungen, einen Webhook und eine lesende REST-API, beschrieben unter [Integrationen](/funktionen/integrationen). Für Bauträger, die ihr Projekt auf mehreren Kanälen vermarkten, lohnt zudem ein Blick auf unseren Beitrag zur [Projektinsertion auf Immobilienportalen](/blog/immobilienportale-neubau-projektinsertion) und auf den gesamten Ablauf im [Neubauvertrieb](/use-cases/neubauvertrieb)."
+      "body": "Ob der Export aus dem CRM oder aus dem Wohnungsfinder kommt, hängt davon ab, wo Status und Preise geführt werden. Entscheidend ist, dass Portale denselben Stand zeigen wie die eigene Projektseite. Mehr zur Aufgabenteilung lesen Sie in unserem Beitrag zum [CRM im Neubauvertrieb](/blog/crm-integration-neubauvertrieb).\n\nflatplan.de bietet einen OpenImmo-Export, der Einheiten mit Preis, Status, Grundriss und Bildern an Portale übergibt. Ergänzend gibt es CRM-Anbindungen, einen Webhook und eine lesende REST-API, beschrieben unter [Integrationen](/funktionen/integrationen). Für Bauträger, die ihr Projekt auf mehreren Kanälen vermarkten, lohnt zudem ein Blick auf unseren Beitrag zur [Projektinsertion auf Immobilienportalen](/blog/immobilienportale-neubau-projektinsertion) und auf den gesamten Ablauf im [Neubauvertrieb](/use-cases/neubauvertrieb).\n\nWie der Export im Wohnungsfinder in die Systemlandschaft passt, zeigt die [Demo](/demo); die Anbindung an Maklersoftware beschreibt die Seite [OpenImmo-Integration](/integrationen/openimmo)."
     }
   ],
   "faq": [
@@ -255,5 +255,6 @@
   "cta": {
     "title": "Ein Bestand für Website und Portale",
     "text": "Pflegen Sie Wohnungen, Preise und Status an einer Stelle und exportieren Sie per OpenImmo an Portale. Wir zeigen Ihnen, wie der Export mit flatplan.de für Ihr Projekt aussieht."
-  }
+  },
+  "updated": "2026-12-07"
 }

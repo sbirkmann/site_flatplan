@@ -226,7 +226,11 @@ export default function PreisePage() {
           title="Woraus sich der Preis zusammensetzt."
           aside={
             <p>
-              Worauf Sie bei der Auswahl achten sollten:{" "}
+              Was vor dem Angebot zu liefern ist:{" "}
+              <Link href="/ablauf" className="inline-link">
+                Ablauf und Unterlagen
+              </Link>
+              . Worauf Sie bei der Auswahl achten sollten:{" "}
               <Link href="/blog/wohnungsfinder-anbieter-vergleich" className="inline-link">
                 Wohnungsfinder-Anbieter im Vergleich
               </Link>
